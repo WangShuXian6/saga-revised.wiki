@@ -1618,3 +1618,497 @@
 | Quests/131.lua | 实现游戏任务系统中包含多个步骤和相应任务完成条件的任务。              |
 | Quests/192.lua | 实现游戏任务系统中包含多个步骤和相应任务完成条件的任务。              |
 
+
+
+### Saga.Map
+
+| 文件路径                                               | 文件功能                                                     |
+| ------------------------------------------------------ | ------------------------------------------------------------ |
+| Saga.Map/CodeAnalysis.xml          | 存储项目中使用的单词和缩写的定义的XML格式字典文件                    |
+| Saga.Map/ndoc.xml                  | 配置文档生成器以生成各种类型的文档，如帮助文件、API文档等的XML文件     |
+| Saga.Map/Saga.Map.csproj           | C#项目文件，用于构建项目，包含配置文件、编译文件和引用的外部程序集    |
+| Saga.Map/App.config                | 应用程序的运行环境配置文件，定义了各种功能模块的相关配置              |
+| Saga.Map/Properties/SagaMap.sdm    | 用于描述项目中的系统定义的System Definition Model (SDM)文件          |
+| Saga.Map/DelimitedReader.cs        | 定义了一个用于读取分隔符文件的C#类                              |
+| Saga.Map/Program.cs                | 包含入口点Main方法和初始化配置、加载操作的C#程序文件                |
+|--------|---------|
+| Saga.Map/Properties/AssemblyInfo.cs                      | 包含程序集的基本信息和权限设置                      |
+|--------|---------|
+| Saga.Map/PrimaryTypes/Addition.cs  | 定义了一个C#类，用于处理加法运算和加法状态                        |
+| Saga.Map/PrimaryTypes/MapItem.cs   | 定义了一个C#类，表示地图中的物品对象                              |
+| Saga.Map/PrimaryTypes/Zone.cs      | 定义了一个C#类，表示地图中的区域对象                              |
+| Saga.Map/PrimaryTypes/Monster.cs   | 定义了一个C#类，表示游戏中的怪物角色                              |
+| Saga.Map/PrimaryTypes/Character.cs | 定义了一个C#类，表示游戏中的角色对象                              |
+| Saga.Map/PrimaryTypes/Rag2Item.cs  | 定义了一个C#类，表示游戏中的道具物品对象                            |
+| Saga.Map/PrimaryTypes/Weapon.cs    | 定义了一个C#类，表示游戏中的武器对象                                |
+| Saga.Map/PrimaryTypes/Tempalte.BaseNpc.cs | 定义了一个C#抽象类，作为基类用于表示游戏中的NPC角色                      |
+| Saga.Map/PrimaryTypes/BaseMob.cs   | 定义了一个C#抽象类，作为基类用于表示游戏中的怪物角色                    |
+| Saga.Map/PrimaryTypes/LootCollection.cs | 实现物品的拾取功能                                           |
+| Saga.Map/PrimaryTypes/Actor.cs          | 定义角色对象及其属性和方法                                   |
+| Saga.Map/PrimaryTypes/MapObject.cs      | 定义地图对象的基本属性和方法                                 |
+| Saga.Map/PrimaryTypes/Regiontree.cs     | 实现管理地图区域的树结构                                     |
+| Saga.Map/PrimaryTypes/BattleStatus.cs   | 处理战斗状态及相关属性和方法                                 |
+|--------|---------|
+| Saga.Map/World Tasks/Tasks.Corpses.cs   | 处理清理尸体的任务                                           |
+| Saga.Map/World Tasks/Tasks.WorldTime.cs | 处理世界时间的更新和管理                                     |
+| Saga.Map/World Tasks/Tasks.Respawn.cs   | 处理角色复活相关的任务                                       |
+| Saga.Map/World Tasks/Tasks.AI.cs        | 实现生命周期AI的订阅和取消订阅                                 |
+| Saga.Map/World Tasks/Tasks.Battlethread.cs | 实现任务处理的线程池                                         |
+| Saga.Map/World Tasks/Tasks.Shipservice.cs | 处理船只服务相关的任务                                       |
+| Saga.Map/World Tasks/Tasks.Lifecycle.cs | 处理角色生命周期的管理                                       |
+| Saga.Map/World Tasks/Tasks.MailService.cs | 处理邮件服务相关的任务                                       |
+| Saga.Map/World Tasks/Tasks.Maintaince.cs | 处理维护任务相关的检查和处理                                 |
+| Saga.Map/World Tasks/Tasks.RefreshNpc.cs | 处理NPC刷新任务                                               |
+| Saga.Map/World Tasks/Tasks.DynamicWeather.cs | 处理动态天气情况的刷新任务                                   |
+|--------|---------|
+| Saga.Map/Tables/Table ScenarioQuest/ScenarioQuest.QuestComplete.cs | 处理任务的完成和任务奖励                                                                           |
+| Saga.Map/Tables/Table ScenarioQuest/ScenarioQuest.StepComplete.cs | 处理任务的步骤完成                                                                               |
+| Saga.Map/Tables/Table ScenarioQuest/ScenarioQuest.InsertQuest.cs | 将新任务插入到任务列表中                                                                         |
+| Saga.Map/Tables/Table ScenarioQuest/ScenarioQuest.StartEvent.cs | 处理任务开始时的事件                                                                             |
+| Saga.Map/Tables/Table ScenarioQuest/ScenarioQuest.CurrentStep.cs | 获取当前任务的步骤                                                                               |
+| Saga.Map/Tables/Table ScenarioQuest/ScenarioQuest.AddStep.cs | 添加新的任务步骤                                                                                 |
+| Saga.Map/Tables/Table Quest/Quest.NpcGiveItem.cs               | 处理NPC给予角色物品的操作                                                                          |
+| Saga.Map/Tables/Table Quest/Quest.LastDialog.cs               | 获取最后一个对话的对话ID                                                                          |
+| Saga.Map/Tables/Table Quest/Quest.GiveZeny.cs                | 处理任务给予角色金币的操作                                                                          |
+| Saga.Map/Tables/Table Quest/Quest.TakeItem.cs                 | 处理角色取出物品的操作                                                                              |
+| Saga.Map/Tables/Table Quest/Quest.FindQuestItem.cs            | 查找任务中的特定物品                                                                               |
+| Saga.Map/Tables/Table Quest/Quest.InsertQuest.cs              | 将新任务插入到任务列表中                                                                           |
+| Saga.Map/Tables/Table Quest/Quest.Conversation.cs             | 获取任务的对话信息                                                                                 |
+| Saga.Map/Tables/Table Quest/Quest.Stepcomplete.cs            | 处理任务的步骤完成操作                                                                             |
+| Saga.Map/Tables/Table Quest/Quest.FindPosition.cs             | 查找任务的位置信息                                                                                 |
+| Saga.Map/Tables/Table Quest/Quest.Addwapoint.cs              | 添加任务的路径点                                                                                   |
+| Saga.Map/Tables/Table Quest/Quest.FreeInventoryCount.cs | 计算角色背包剩余容量。 |
+| Saga.Map/Tables/Table Quest/Quest.AddStep.cs | 向任务中添加一个步骤。 |
+| Saga.Map/Tables/Table Quest/Quest.UserUpdateActionObjectType.cs | 处理玩家与特定NPC的互动，更新任务目标信息。 |
+| Saga.Map/Tables/Table Quest/Quest.Elemenation.cs | 处理任务中的元素化操作。 |
+| Saga.Map/Tables/Table Quest/Quest.CurrentNPC.cs | 获取当前NPC的信息。 |
+| Saga.Map/Tables/Table Quest/Quest.Questcomplete.cs | 完成一个任务。 |
+| Saga.Map/Tables/Table Quest/Quest.Fail.cs | 在任务失败时执行操作。 |
+| Saga.Map/Tables/Table Quest/Quest.Clearwaypoint.cs | 移除指定任务的所有航点。 |
+| Saga.Map/Tables/Table Quest/Quest.IsSubStepComplete.cs | 判断子步骤是否已完成。 |
+| Saga.Map/Tables/Table Quest/Quest.AddSubStep.cs | 向任务中添加一个子步骤。 |
+| Saga.Map/Tables/Table Quest/Quest.Substepcomplete.cs | 完成子任务的子步骤。 |
+| Saga.Map/Tables/Table Quest/Quest.GetCurrentStep.cs | 获取当前任务的步骤。 |
+| Saga.Map/Tables/Table Quest/Quest.GiveExp.cs | 给角色添加经验值。 |
+| Saga.Map/Tables/Table Quest/Quest.CheckUserInventory.cs | 检查角色的物品容器。 |
+| Saga.Map/Tables/Table Quest/Quest.NpcTakeItem.cs | 从角色的物品容器中移除指定物品。 |
+| Saga.Map/Tables/Table Quest/Quest.RestoreDiscardableItem.cs | 恢复可丢弃物品的状态。 |
+| Saga.Map/Tables/Table Quest/Quest.GiveItem.cs | 实现了任务系统中给角色赠送物品作为奖励的功能                   |
+| Saga.Map/Tables/Table Quest/Quest.NPCDialog.cs | 实现了处理NPC对话的功能，包括注册对话框和处理对话按钮的操作   |
+|--------|---------|
+| Saga.Map/Tables/Table Additions/Addition.Shared.cs | 未提供具体的代码实现，可能是提供了共享的额外功能             |
+| Saga.Map/Tables/Table Additions/Addition.Statpoints.cs | 实现了处理角色属性增加的功能，包括属性点的分配等             |
+| Saga.Map/Tables/Table Additions/Addition.Attack.cs | 实现了处理角色攻击属性加成的功能                             |
+|--------|---------|
+| Saga.Map/Tables/Table Npc Functions/Func.BlackSmith.cs | 实现了黑铁匠的对话和子菜单功能，包括注册对话框和处理按钮的操作 |
+| Saga.Map/Tables/Table Npc Functions/Func.KaftraConversation.cs | 实现了与卡夫特拉对话的功能，包括注册对话框和处理按钮的操作   |
+| Saga.Map/Tables/Table Npc Functions/Func.Auctioneer.cs | 实现了拍卖师对话和子菜单的功能，包括注册对话框和处理按钮的操作 |
+| Saga.Map/Tables/Table Npc Functions/Func.WarperConversation.cs | 实现了传送员对话和子菜单的功能，包括注册对话框和处理按钮的操作 |
+| Saga.Map/Tables/Table Npc Functions/Func.QuestConversation.cs | 实现了处理任务对话的功能，包括注册对话框和处理按钮的操作     |
+| Saga.Map/Tables/Table Npc Functions/Func.CatheleyaConversation.cs | 实现了和Catheleya对话的功能，包括注册对话框和处理按钮的操作  |
+| Saga.Map/Tables/Table Npc Functions/Func.LocationConversation.cs | 实现了处理位置对话框和子菜单的功能，包括注册对话框和处理按钮的操作 |
+| Saga.Map/Tables/Table Npc Functions/Func.SkillMasterConversation.cs | 实现了技能大师对话和子菜单的功能，包括注册对话框和处理按钮的操作 |
+| Saga.Map/Tables/Table Npc Functions/Func.ShopConversation.cs | 实现了商人对话和子菜单的功能，包括注册对话框和处理按钮的操作 |
+| Saga.Map/Tables/Table Npc Functions/Func.EverydayConversation.cs | 实现了每天对话的功能，包括注册对话框和处理按钮的操作         |
+| Saga.Map/Tables/Table Npc Functions/Func.TraderConversation.cs | 实现了交易商对话和子菜单的功能，包括注册对话框和处理按钮的操作 |
+|--------|---------|
+| Saga.Map/Tables/Table Events/Event.RewardList.cs      | 处理事件奖励列表                                 |
+| Saga.Map/Tables/Table Events/Event.Participate.cs     | 处理事件参与逻辑                                 |
+|--------|---------|
+| Saga.Map/Netwok/Internal Client/InternalClient Characters.cs | 处理内部客户端中的角色相关功能             |
+| Saga.Map/Netwok/Internal Client/InternalClient-Core.cs | 处理内部客户端核心功能                         |
+|--------|---------|
+| Saga.Map/Netwok/Client/Client Party.cs                | 处理玩家聚会相关功能                             |
+| Saga.Map/Netwok/Client/Client Scenario.cs             | 处理场景任务相关功能                             |
+| Saga.Map/Netwok/Client/Client Chatting.cs             | 处理客户端聊天功能                               |
+| Saga.Map/Netwok/Client/Client Misc Npc.cs             | 处理NPC相关功能                                 |
+| Saga.Map/Netwok/Client/Client Skill.cs                | 处理技能相关功能                                 |
+| Saga.Map/Netwok/Client/Client Trading.cs              | 处理交易相关功能                                 |
+| Saga.Map/Netwok/Client/Client Market.cs               | 处理市场相关功能                                 |
+| Saga.Map/Netwok/Client/Client-Core.cs                 | 处理客户端核心功能                              |
+| Saga.Map/Netwok/Client/Client Character Movement.cs   | 处理角色移动相关功能                             |
+| Saga.Map/Netwok/Client/Client Questing.cs             | 处理任务相关功能                                 |
+| Saga.Map/Netwok/Client/Client Questing Lua Engine.cs  | 处理任务相关功能(Lua引擎)                       |
+| Saga.Map/Netwok/Client/Client Misc Movement.cs        | 处理角色移动相关功能                             |
+| Saga.Map/Netwok/Client/Client Misc Itemusage.cs          | 管理客户端杂项物品使用的功能                                      |
+| Saga.Map/Netwok/Client/Client Shortcut.cs              | 处理客户端快捷方式的功能                                           |
+| Saga.Map/Netwok/Client/Client Mail.cs                  | 处理客户端邮件收发的功能                                           |
+| Saga.Map/Netwok/Client/Client Friendlist.cs             | 管理客户端好友列表的功能                                          |
+|--------|---------|
+| Saga.Map/Netwok/Internal Packets/SMSG_CHARACTERLOGINREPLY.cs        | 服务器响应角色登录请求的功能                                        |
+| Saga.Map/Netwok/Internal Packets/CMSG_CHARACTERLOGIN.cs          | 客户端发送角色登录请求的功能                                        |
+| Saga.Map/Netwok/Internal Packets/CMSG_SETRATES.cs                | 客户端发送设定比率请求的功能                                        |
+|--------|---------|
+| Saga.Map/Configuration/Config.Manager.Quest.cs              | 管理任务相关的配置的功能                                           |
+| Saga.Map/Configuration/Config.Factory.Zone.cs               | 管理区域相关的配置的功能                                           |
+| Saga.Map/Configuration/Config.Factory.CharacterConfiguration.cs    | 管理角色配置的功能                                              |
+| Saga.Map/Configuration/Config.Factory.SpawnWorldObjects.cs      | 管理世界对象生成的配置的功能                                         |
+| Saga.Map/Configuration/Config.Factory.Events.cs              | 管理事件相关的配置的功能                                           |
+| Saga.Map/Configuration/Config.ServerVars.cs               | 管理服务器变量的配置的功能                                          |
+| Saga.Map/Configuration/Config.Factory.Items.cs               | 管理物品相关的配置的功能                                           |
+| Saga.Map/Configuration/Config.Factory.Templates.cs           | 管理模板相关的配置的功能                                           |
+| Saga.Map/Configuration/Config.Manager.Console.cs           | 管理控制台相关的配置的功能                                           |
+| Saga.Map/Configuration/Config.Manager.Scripting.cs | 配置脚本管理的相关设置。 |
+| Saga.Map/Configuration/Config.Factory.Warp.cs | 配置Warp工厂的设置，包括Warp信息的文件列表。 |
+| Saga.Map/Configuration/Config.Factory.SpawnMobs.cs | 配置多世界生成的相关信息，包括生成信息的文件列表。 |
+| Saga.Map/Configuration/Config.Factory.Portals.cs | 配置门户工厂的设置，包括门户信息的文件列表。 |
+| Saga.Map/Configuration/Config.Factory.Addition.cs | 配置添加的文件和引用的设置。 |
+| Saga.Map/Configuration/Config.Base.cs | 定义多个配置类和集合，用于管理应用程序的配置信息。 |
+| Saga.Map/Configuration/Config.Manager.Database.cs | 配置数据库连接的相关设置，用于管理数据库连接。 |
+| Saga.Map/Configuration/Config.Factory.Spells.cs | 配置技能/法术工厂的设置，包括技能信息的文件列表。 |
+| Saga.Map/Configuration/Config.CustomSingletonManagers.cs | 配置和管理单例模式的相关配置信息。 |
+| Saga.Map/Configuration/Config.Manager.Network.cs | 配置网络管理器的相关设置，包括连接列表、玩家限制等。 |
+| Saga.Map/Configuration/Config.Factory.Weaponary.cs | 配置Weaponary工厂的设置，包括Weaponary信息的文件列表。 |
+| Saga.Map/Configuration/Config.Factory.Exptable.cs | 配置角色经验、职业经验、武器经验和掉落率修正系数的设置。 |
+|--------|---------|
+| Saga.Map/Managers/World Managers/Managers.NetworkService.cs | 处理网络服务，包括连接到验证服务器和启动世界服务器。 |
+| Saga.Map/Managers/World Managers/Managers.ScriptCompiling.cs | 实现脚本编译器，用于编译脚本程序集。 |
+| Saga.Map/Managers/World Managers/Managers.Quests.cs | 管理和处理游戏中的任务。 |
+| Saga.Map/Managers/World Managers/Managers.Database.cs | 数据库管理器，处理与数据库的连接和数据操作。 |
+| Saga.Map/Managers/World Managers/Managers.Tasks.cs            | 任务管理器，调度和管理各种任务                                           |
+| Saga.Map/Managers/World Managers/Managers.ConsoleCommands.cs | 控制台命令管理器，处理服务器的日常操作                                   |
+| Saga.Map/Managers/World Factory/Factory.Items.cs              | 物品工厂，用于管理物品的使用和信息                                       |
+| Saga.Map/Managers/World Factory/Factory.Zones.cs              | 区域管理器，用于管理游戏中的不同区域                                     |
+| Saga.Map/Managers/World Factory/Factory.Additions.cs          | 插件管理器，用于应用和取消应用插件                                       |
+| Saga.Map/Managers/World Factory/Factory.Portal.cs             | 传送门管理器，用于管理游戏中的传送门                                     |
+| Saga.Map/Managers/World Factory/Factory.SpawnWorldObjects.cs  | 世界对象生成器，用于加载和生成游戏世界中的对象                           |
+| Saga.Map/Managers/World Factory/Factory.StatusByLevel.cs      | 等级管理器，处理角色等级相关的信息                                       |
+| Saga.Map/Managers/World Factory/Factory.SpawnTemplates.cs     | 生成模板管理器，用于管理NPC的生成模板                                   |
+| Saga.Map/Managers/World Factory/Factory.EventManager.cs       | 事件管理器，用于管理游戏中的事件                                         |
+| Saga.Map/Managers/World Factory/Factory.Spells.cs             | 技能管理器，用于加载和管理游戏中的技能                                   |
+| Saga.Map/Managers/World Factory/Factory.Weaponary.cs          | 武器管理器，用于管理游戏中的武器                                         |
+| Saga.Map/Managers/World Factory/Factory.SpawnMultiWorldObjects.cs | 多世界对象生成器，用于加载和生成游戏世界中的多个对象                     |
+| Saga.Map/Managers/World Factory/Factory.CharacterConfiguration.cs | 角色配置管理器，用于加载和应用角色的配置信息                             |
+| Saga.Map/Managers/World Factory/Factory.ItemDrops.cs          | 物品掉落管理器，处理与物品掉落相关的逻辑                                 |
+| Saga.Map/Managers/World Factory/Factory.Warps.cs              | 传送点管理器，用于查找和处理传送点的信息                                 |
+|--------|---------|
+| Saga.Map/Packets/SMSG_PARTYMEMBERS.cs                               | 发送组队成员的信息                                 |
+| Saga.Map/Packets/0x03/SMSG_ACTORINFO.cs                                  | 发送角色信息                                       |
+| Saga.Map/Packets/0x03/CMSG_SELECTJOB.cs                                  | 客户端发送选择职业的请求                           |
+| Saga.Map/Packets/0x03/CMSG_ACTORCHANGESTATEL.cs                          | 处理角色状态改变的请求                             |
+| Saga.Map/Packets/0x03/SMSG_PORTALFAIL.cs                                 | 发送传送门失败的信息                               |
+| Saga.Map/Packets/0x03/SMSG_ACTORDELETE.cs                                | 发送删除角色的信息                                 |
+| Saga.Map/Packets/0x03/CMSG_SHOWLOVE.cs                                   | 客户端发送显示爱意的请求                           |
+| Saga.Map/Packets/0x03/SMSG_SHOWMAPINFO.cs                                | 发送地图信息                                       |
+| Saga.Map/Packets/0x03/SMSG_ACTORCHANGESTATE.cs                           | 发送角色状态的改变信息                             |
+| Saga.Map/Packets/0x03/SMSG_RESPONSESHOWLOVE.cs                           | 发送响应爱意请求的信息                             |
+| Saga.Map/Packets/0x03/CMSG_SENDHOMEPOINT.cs                              | 客户端发送家传送点的请求                           |
+| Saga.Map/Packets/0x03/SMSG_ACTORDIVE.cs                                  | 发送角色潜水行为信息                               |
+| Saga.Map/Packets/0x03/SMSG_REQUESTSHOWLOVE.cs                            | 发送请求新的爱的承诺的信息                         |
+| Saga.Map/Packets/0x03/SMSG_WIDEMOVEMENTSTART.cs                          | 发送广范围移动开始的信息                           |
+| Saga.Map/Packets/0x03/SMSG_WIDEMOVEMENTSTOP.cs                           | 发送广范围移动停止的信息                           |
+| Saga.Map/Packets/0x03/SMSG_KAFTRAHOMEPOINT.cs                            | 设置玩家kaftra-homepoint位置的信息                  |
+| Saga.Map/Packets/0x03/SMSG_LEVELUP.cs                          | 处理角色升级的消息                   |
+| Saga.Map/Packets/0x03/SMSG_RETURNMAPLIST.cs                     | 处理返回地图列表的消息               |
+| Saga.Map/Packets/0x03/SMSG_UPDATEYAW.cs                         | 处理角色朝向改变的消息               |
+| Saga.Map/Packets/0x03/SMSG_ACTORTELEPORT.cs                     | 处理角色传送的消息                   |
+| Saga.Map/Packets/0x03/SMSG_MOVEMENTSTART.cs                     | 处理角色移动开始的消息               |
+| Saga.Map/Packets/0x03/SMSG_CHARSTATUS.cs                        | 处理角色状态的消息                   |
+| Saga.Map/Packets/0x03/CMSG_SENDYAW.cs                           | 发送角色朝向改变的消息               |
+| Saga.Map/Packets/0x03/SMSG_ACTORMOVEMENTSTART.cs                | 处理角色移动开始的消息               |
+| Saga.Map/Packets/0x03/SMSG_CHANGEJOB.cs                         | 处理角色转职的消息                   |
+| Saga.Map/Packets/0x03/SMSG_ACTORSELECTION.cs                    | 处理角色选中的消息                   |
+| Saga.Map/Packets/0x03/CMSG_JOBCHANGE.cs                         | 处理角色职业改变的消息               |
+| Saga.Map/Packets/0x03/SMSG_MOVEMENTSTOPPED.cs                   | 处理角色移动停止的消息               |
+| Saga.Map/Packets/0x03/SMSG_EXTSTATS.cs                          | 处理扩展角色状态的消息               |
+| Saga.Map/Packets/0x03/SMSG_BATTLESTATS.cs                       | 处理战斗统计数据的消息               |
+| Saga.Map/Packets/0x03/SMSG_SENDMONEYFORJOB.cs                   | 发送金钱给工作的服务器消息           |
+| Saga.Map/Packets/0x03/SMSG_CHANGEQUIPMENT.cs                    | 处理角色切换装备的消息               |
+| Saga.Map/Packets/0x03/SMSG_JOBLEVELS.cs               | 处理角色职业升级信息的数据包                   |
+| Saga.Map/Packets/0x03/CMSG_SHOWLOVECONFIRM.cs        | 处理确认表白请求的数据包                          |
+| Saga.Map/Packets/0x03/CMSG_STATUPDATE.cs             | 处理玩家属性更新请求的数据包                        |
+| Saga.Map/Packets/0x03/CMSG_MOVEMENTSTART.cs          | 处理玩家移动开始的数据包                          |
+| Saga.Map/Packets/0x03/CMSG_USEPORTAL.cs              | 处理玩家使用传送门请求的数据包                       |
+| Saga.Map/Packets/0x03/SMSG_TIMEWEATHER.cs            | 更新游戏时间和天气信息的数据包                      |
+| Saga.Map/Packets/0x03/SMSG_TAKEDAMAGE.cs             | 处理角色受到伤害的数据包                           |
+| Saga.Map/Packets/0x03/CMSG_ACTORFALL.cs              | 处理角色坠落的数据包                            |
+| Saga.Map/Packets/0x03/CMSG_MOVEMENTSTOPPED.cs        | 处理角色停止移动的数据包                          |
+| Saga.Map/Packets/0x03/SMSG_SENDSTART.cs              | 发送角色转移服务器/地图的数据包                     |
+| Saga.Map/Packets/0x03/SMSG_JOBCHANGED.cs             | 处理角色职业变更的数据包                          |
+| Saga.Map/Packets/0x03/SMSG_HEALRESULT.cs            | 处理治疗操作结果的数据包                          |
+| Saga.Map/Packets/0x03/SMSG_CHARACTERINFO.cs         | 发送角色信息的数据包                            |
+| Saga.Map/Packets/0x0D/SMSG_15_PARTMEMBERLOCATION.cs   | 向队伍中所有玩家广播队友位置信息的数据包                 |
+| Saga.Map/Packets/0x0D/SMSG_0C_PARTYMEMBERJOB.cs       | 向队伍中所有玩家广播队友职业信息的数据包                 |
+| Saga.Map/Packets/0x0D/SMSG_17_PARTYMEMBERLOOT.cs      | 向队伍中所有玩家广播队友拾取物品信息的数据包                |
+| Saga.Map/Packets/0x0D/SMSG_03_PARTYQUIT.cs                                           | 发送一个通知，表示有人退出了队伍                             |
+| Saga.Map/Packets/0x0D/SMSG_01_PARTYINVITATION.cs                                      | 发送邀请加入团队的数据包                                     |
+| Saga.Map/Packets/0x0D/SMSG_0A_PARTYMEMBERSPINFO.cs                                    | 广播更新当前玩家的sp（法力值）信息                           |
+| Saga.Map/Packets/0x0D/SMSG_05_PARTYNEWMEMBER.cs                                       | 发送一个通知，表示有新成员加入队伍                           |
+| Saga.Map/Packets/0x0D/SMSG_16_PARTYDISMISSED.cs                                       | 发送一个通知，表示解散了队伍                                 |
+| Saga.Map/Packets/0x0D/SMSG_07_PARTYSETLEADER.cs                                       | 发送一个通知，表示切换队伍的队长                             |
+| Saga.Map/Packets/0x0D/SMSG_08_PARTYMODE.cs                                            | 发送一个通知，表示团队模式设置改变                           |
+| Saga.Map/Packets/0x0D/SMSG_0B_PARTYMEMBERCLVL.cs                                      | 广播更新团队成员的当前等级信息                               |
+| Saga.Map/Packets/0x0D/SMSG_02_PARTYINVITATIONRESULT.cs                                | 处理派对邀请的结果                                           |
+| Saga.Map/Packets/0x0D/SMSG_14_PARTYMEMBERMAPCHANGE.cs                                 | 广播更新团队成员切换地图或区域的信息                         |
+| Saga.Map/Packets/0x0D/SMSG_04_PARTYMEMBERINFO.cs                                      | 处理与组队成员信息相关的操作                                 |
+| Saga.Map/Packets/0x0D/SMSG_0E_PARTYMEMBERU2.cs                                        | 处理与职业变更相关的数据包                                   |
+| Saga.Map/Packets/0x0D/SMSG_0D_PARTYMEMBERJLVL.cs                                      | 广播更新团队成员的职业等级信息                               |
+| Saga.Map/Packets/0x0D/SMSG_13_PARTYMEMBERU3.cs                                        | 处理封包相关的操作                                           |
+| Saga.Map/Packets/0x0D/SMSG_09_PARTYMEMBERHPINFO.cs                                    | 广播更新当前玩家的血量信息                                   |
+| Saga.Map/Packets/0x0D/SMSG_06_PARTYUNKNOWN.cs                                         | 处理一个未知功能的网络数据包                               |
+| Saga.Map/Packets/0x0D/SMSG_18_PARTYMEMBERDIED.cs                | 向客户端发送队伍成员死亡的信息                                 |
+| Saga.Map/Packets/0x07/SMSG_QUESTCOMPLETE.cs                     | 向客户端发送任务完成的消息                                     |
+| Saga.Map/Packets/0x07/SMSG_QUESTLIST.cs                         | 向客户端发送任务列表的信息                                     |
+| Saga.Map/Packets/0x07/CMSG_QUESTITEMSTART.cs                    | 处理任务物品开始的网络数据包                                   |
+| Saga.Map/Packets/0x07/SMSG_REMOVENAVIGATIONPOINT.cs             | 向客户端发送移除导航点的消息                                   |
+| Saga.Map/Packets/0x07/SMSG_QUESTSTEPUPDATE.cs                   | 向客户端发送任务步骤更新的消息                                 |
+| Saga.Map/Packets/0x07/SMSG_QUESTREMOVE.cs                       | 向客户端发送任务移除的消息                                     |
+| Saga.Map/Packets/0x07/SMSG_QUESTINFO.cs                         | 向客户端发送任务信息的消息                                     |
+| Saga.Map/Packets/0x07/SMSG_QUESTSUBSTEPUPDATE.cs                | 向客户端发送任务子步骤更新的消息                               |
+| Saga.Map/Packets/0x07/SMSG_QUESTNPCNOTE.cs                      | 向客户端发送任务NPC备注的消息                                  |
+| Saga.Map/Packets/0x07/SMSG_REMOVENAVIGATIONPOINT2.cs            | 向客户端发送第二类移除导航点的消息                             |
+| Saga.Map/Packets/0x07/SMSG_QUESTREWITEM.cs                      | 向客户端发送任务重新奖励的消息                                 |
+| Saga.Map/Packets/0x07/CMSG_QUESTCONFIRMCANCEL.cs                | 处理玩家取消确认任务的网络数据包                             |
+| Saga.Map/Packets/0x07/CMSG_QUESTCONFIRM.cs                      | 处理玩家确认任务的网络数据包                                   |
+| Saga.Map/Packets/0x07/CMSG_QUESTCOMPLETE.cs                     | 处理玩家完成任务的网络数据包                                   |
+| Saga.Map/Packets/0x07/SMSG_QUESTFAIL.cs                         | 向客户端发送任务失败的消息                                     |
+| Saga.Map/Packets/0x07/SMSG_QUESTNOTE.cs     | 处理任务注释信息的网络数据包                                 |
+| Saga.Map/Packets/0x07/SMSG_QUESTCANCEL.cs   | 处理取消任务的网络数据包                                     |
+| Saga.Map/Packets/0x07/SMSG_QUESTCONFIRM.cs  | 处理任务确认的网络数据包                                     |
+| Saga.Map/Packets/0x07/SMSG_SENDNAVIGATIONPOINT.cs | 发送导航点信息的网络数据包                          |
+| Saga.Map/Packets/0x08/CMSG_REQUESTTRADE.cs  | 处理交易请求的网络数据包                                     |
+| Saga.Map/Packets/0x08/CSMG_TRADECCANCEL.cs  | 处理交易取消请求的网络数据包                                 |
+| Saga.Map/Packets/0x08/CMSG_TRADECONTENTCONFIRM.cs | 确认交易内容的网络数据包                          |
+| Saga.Map/Packets/0x08/SMSG_TRADEINVITATION.cs | 发送交易邀请的数据包                                         |
+| Saga.Map/Packets/0x08/SMSG_TRADEITEMOTHER.cs | 处理交易物品的网络数据包                                     |
+| Saga.Map/Packets/0x08/SMSG_TRADERESULT2.cs  | 处理交易结果的网络数据包                                     |
+| Saga.Map/Packets/0x08/SMSG_TRADEZENY.cs     | 发送交易游戏币的数据包                                       |  
+| Saga.Map/Packets/0x08/CMSG_TRADEINVITATIONRESULT.cs | 处理交易邀请结果的网络数据包                   |
+| Saga.Map/Packets/0x08/CSMG_TRADECONFIRM.cs  | 处理交易确认的网络数据包                                     |
+| Saga.Map/Packets/0x08/SMSG_TRADEZENYOTHER.cs | 处理发送交易游戏币给其他玩家的数据包                           |
+| Saga.Map/Packets/0x08/CMSG_TRADEITEM.cs    | 处理交易物品的数据包                                         |
+| Saga.Map/Packets/0x08/SMSG_TRADERESULT.cs   | 处理交易结果的网络数据包                                     |
+| Saga.Map/Packets/0x08/SMSG_TRADECONFIRM.cs | 发送和处理交易确认的数据包 |
+| Saga.Map/Packets/0x08/CMSG_TRADEZENY.cs | 发送设置交易金额的数据包 |
+| Saga.Map/Packets/0x08/SMSG_TRADEITEM.cs | 处理交易物品的相关信息的数据包 |
+| Saga.Map/Packets/0x01/CMSG_CHAR_CREATE.cs | 处理角色创建的请求数据包 |
+| Saga.Map/Packets/0x01/CMSG_CHAR_CREATEREPLY.cs | 角色创建回复的数据包 |
+| Saga.Map/Packets/0x01/SMSG_CHAR_SENDLIST.cs | 发送角色列表的数据包 |
+| Saga.Map/Packets/0x01/CMSG_CHAR_GET.cs | 处理获取角色信息的请求数据包 |
+| Saga.Map/Packets/0x01/SMSG_CHAR_SENDDATA.cs | 发送角色数据的数据包 |
+| Saga.Map/Packets/0x01/SMSG_CHAR_CREATEREPLY.cs | 角色创建回复的数据包 |
+| Saga.Map/Packets/0x01/CMSG_CHAR_SELECT.cs | 处理选择角色的请求数据包 |
+| Saga.Map/Packets/0x01/CMSG_CHAR_REQUESTLIST.cs | 处理请求角色列表的数据包 |
+| Saga.Map/Packets/0x01/CMSG_CHAR_DELETE.cs | 处理删除角色的请求数据包 |
+| Saga.Map/Packets/0x0F/SMSG_MARKETMESSAGERESULT.cs | 处理市场消息结果的数据包 |
+| Saga.Map/Packets/0x0F/CMSG_MARKETREGISTER.cs | 处理在市场上注册物品的请求数据包 |
+| Saga.Map/Packets/0x0F/CMSG_MARKETOWNERCOMMENT.cs | 处理在市场上发表评论的请求数据包 |
+| Saga.Map/Packets/0x0F/CMSG_MARKETDELETEITEM.cs | 处理从市场中删除物品的请求数据包 |
+| Saga.Map/Packets/0x0F/CMSG_MARKETBUY.cs                               | 处理玩家从市场购买物品的请求。                                                   |
+| Saga.Map/Packets/0x0F/SMSG_MARKETSEARCH.cs                            | 发送市场搜索结果的数据包。                                                         |
+| Saga.Map/Packets/0x0F/SMSG_MARKETSTART.cs                             | 发送市场开始的数据包。                                                             |
+| Saga.Map/Packets/0x0F/SMSG_MARKETDELETEITEM.cs                        | 在所有者列表中删除一个物品。                                                       |
+| Saga.Map/Packets/0x0F/CMSG_MARKETMESSAGE.cs                           | 设置客户端发送的评论信息。                                                         |
+| Saga.Map/Packets/0x0F/SMSG_MARKETREGISTER.cs                          | 在市场上注册一个物品。                                                             |
+| Saga.Map/Packets/0x0F/CMSG_MARKETSEARCH.cs                            | 处理客户端的市场搜索请求。                                                         |
+| Saga.Map/Packets/0x0F/SMSG_MARKETOWNERSEARCH.cs                       | 发送关于用户所有物品的市场信息的数据包给客户端。                                   |
+| Saga.Map/Packets/0x0F/SMSG_MARKETMESSAGE.cs                           | 发送购买物品成功或出现未知数据库错误的通知。                                       |
+| Saga.Map/Packets/0x0F/SMSG_MARKETCOMMENT.cs                           | 发送用户请求查看的评论消息。                                                       |
+| Saga.Map/Packets/0x0F/SMSG_MARKETBUY.cs                               | 发送购买物品的数据包。                                                             |
+| Saga.Map/Packets/0x0F/CMSG_MARKETGETCOMMENT.cs                        | 处理从玩家接收到的市场评论获取请求。                                               |
+| Saga.Map/Packets/0x0F/CMSG_MARKETSEARCHOWNERITEMS.cs                  | 处理客户端查询自己物品的请求。                                                     |
+| Saga.Map/Packets/0x0E/CMSG_PARTYKICK.cs                               | 处理在游戏中踢出指定用户的请求。                                                   |
+| Saga.Map/Packets/0x0E/CMSG_PARTYINVITE.cs                             | 处理邀请其他玩家加入组队的请求。                                                   |
+| Saga.Map/Packets/0x0E/CMSG_PARTYMODE.cs                               | 处理更改队伍的组队模式的请求。                                                     |
+| Saga.Map/Packets/0x0E/CMSG_PARTYINVITE_LOCAL.cs | 处理本地场景中邀请玩家加入队伍的数据包                             |
+| Saga.Map/Packets/0x0E/SMSG_ERROR.cs          | 处理错误消息的发送                                        |
+| Saga.Map/Packets/0x0E/CMSG_PARTYINVITECANCEL.cs    | 处理取消队伍邀请的数据包                                     |
+| Saga.Map/Packets/0x0E/CMSG_PARTYSETLEADER.cs   | 处理设置下一个团队队长的请求数据包                               |
+| Saga.Map/Packets/0x0E/CMSG_PARTYINVITATIONACCEPT.cs | 处理接受邀请加入队伍的信息数据包                                |
+| Saga.Map/Packets/0x0E/CMSG_PARTYQUIT.cs        | 处理退出队伍的数据包                                         |
+| Saga.Map/Packets/0x0A/SMSG_ADDSHORTCUT.cs     | 用于添加快捷方式的数据包                                      |
+| Saga.Map/Packets/0x0A/SMSG_DELETESHORTCUT.cs   | 处理删除快捷方式的数据包                                      |
+| Saga.Map/Packets/0x0A/CMSG_DELETESHORTCUT.cs   | 处理删除快捷方式请求的数据包                                    |
+| Saga.Map/Packets/0x0A/CMSG_ADDSHORTCUT.cs     | 处理添加快捷方式请求的数据包                                    |
+| Saga.Map/Packets/0x13/SMSG_FRIENDLIST_UNREGISTER.cs | 处理取消注册好友列表条目的数据包                                |
+| Saga.Map/Packets/0x13/SMSG_BLACKLIST_UNREGISTER.cs | 处理取消注册黑名单条目的数据包                                |
+| Saga.Map/Packets/0x13/SMSG_BLACKLIST_REGISTER.cs   | 处理注册新的黑名单条目的数据包                                 |
+| Saga.Map/Packets/0x13/SMSG_FRIENDLIST_REGISTER.cs | 处理注册新的好友列表条目的数据包                                |
+| Saga.Map/Packets/0x13/SMSG_FRIENDLIST_LOGINNOTIFY.cs | 处理好友登录通知的数据包                                      |
+| Saga.Map/Packets/0x13/SMSG_BLACKLIST_REFRESH.cs     | 处理刷新黑名单的数据包                                       |
+| Saga.Map/Packets/0x13/SMSG_FRIENDLIST_REFRESH.cs               | 刷新好友列表                             |
+| Saga.Map/Packets/0x06/CMSG_ATTRIBUTES.cs               | 请求目标怪物的额外信息                                 |
+| Saga.Map/Packets/0x06/CMSG_PERSONALREQUEST.cs            | 发送个人请求确认或拒绝的数据包                |
+| Saga.Map/Packets/0x06/SMSG_SHOPZENYUPDATE.cs           | 更新商店的游戏货币数量          |
+| Saga.Map/Packets/0x06/SMSG_SUPPLYLIST.cs              | 显示装备交易供应列表           |
+| Saga.Map/Packets/0x06/SMSG_LEAVENPC.cs                 | 强制终止与NPC对话                 |
+| Saga.Map/Packets/0x06/CMSG_RECEIVEEVENTITEM.cs         | 请求接收事件物品                 |
+| Saga.Map/Packets/0x06/SMSG_EVENTCUPONRESULT.cs         | 发送事件奖励的成功/失败消息                   |
+| Saga.Map/Packets/0x06/CMSG_NPCSHOPBUY.cs               | 请求购买NPC商店物品                 |
+| Saga.Map/Packets/0x06/SMSG_ACTORANIMATION.cs           | 触发角色动画效果                 |
+| Saga.Map/Packets/0x06/SMSG_REBUYLIST.cs                | 显示角色重新购买列表                |
+| Saga.Map/Packets/0x06/SMSG_HATEINFO.cs                 | 发送怪物对玩家的仇恨信息                 |
+| Saga.Map/Packets/0x06/SMSG_EVENTINFO.cs                | 发送事件信息到客户端                 |
+| Saga.Map/Packets/0x06/CMSG_NPCMENU.cs                  | 请求与NPC进行交互菜单                 |
+| Saga.Map/Packets/0x06/SMSG_EVENTSUCCESS.cs             | 显示用户参与事件的成功消息                  |
+| Saga.Map/Packets/0x06/SMSG_EVENTINFO2.cs               | 发送事件信息到客户端（其他类型）                    |
+| Saga.Map/Packets/0x06/SMSG_WARPDIALOG.cs | 发送包含可选择传送点列表的数据包 |
+| Saga.Map/Packets/0x06/SMSG_ITEMINFO.cs | 发送新的物品角色给角色的数据包 |
+| Saga.Map/Packets/0x06/SMSG_EVENTUSERNAME.cs | 发送事件用户名字的消息 |
+| Saga.Map/Packets/0x06/CMSG_SENDCHAT.cs | 处理客户端发送的聊天消息 |
+| Saga.Map/Packets/0x06/CMSG_DROPSELECT.cs | 获取指定物品的详细信息 |
+| Saga.Map/Packets/0x06/CMSG_DROPLIST.cs | 获取怪物掉落物品列表的请求 |
+| Saga.Map/Packets/0x06/CMSG_NPCREBUY.cs | 处理重新购买物品的请求 |
+| Saga.Map/Packets/0x06/CMSG_SELECTBUTTON.cs | 处理客户端发送的选择按钮的请求 |
+| Saga.Map/Packets/0x06/SMSG_NPCCHAT.cs | NPC对话的数据包 |
+| Saga.Map/Packets/0x06/SMSG_SUPPLYMENU.cs | 发送交易菜单的子列表和所需物品的列表 |
+| Saga.Map/Packets/0x06/CMSG_SELECTEVENTINFO.cs | 处理选择事件信息的请求 |
+| Saga.Map/Packets/0x06/CMSG_NPCLOCATIONSELECT.cs | NPC位置选择的请求 |
+| Saga.Map/Packets/0x06/SMSG_EQUIPMENTTRADINGLIST.cs | 发送可交易物品列表的数据包 |
+| Saga.Map/Packets/0x06/SMSG_CHANGEATKTYPE.cs | 发送改变攻击类型的数据包 |
+| Saga.Map/Packets/0x06/SMSG_NPCASKLOCATION.cs | 发送NPC询问位置的消息 |
+| Saga.Map/Packets/0x06/CMSG_SUPPLYSELECT.cs | 处理交易选择的请求 |
+| Saga.Map/Packets/0x06/CMSG_WARP.cs                | 向服务器发送选择传送位置的数据包                 |
+| Saga.Map/Packets/0x06/CMSG_NPCSHOPSELL.cs         | 向服务器发送NPC商店销售物品的数据包                |
+| Saga.Map/Packets/0x06/CMSG_HATEINFO.cs            | 向服务器发送选择怪物的仇恨值信息的数据包             |
+| Saga.Map/Packets/0x06/SMSG_ACTORUPDATEICON.cs     | 向客户端发送更新角色图标的数据包                 |
+| Saga.Map/Packets/0x06/SMSG_NPCMENU.cs             | 向客户端发送NPC菜单项的数据包                   |
+| Saga.Map/Packets/0x06/SMSG_ITEMUPDATE.cs          | 向客户端发送更新物品的数据包                    |
+| Saga.Map/Packets/0x06/SMSG_NPCINFO.cs             | 向客户端发送NPC信息的数据包                     |
+| Saga.Map/Packets/0x06/SMSG_KAFTRASAVEPOSITION.cs  | 向客户端发送保存位置信息的数据包                  |
+| Saga.Map/Packets/0x06/SMSG_NPCSPEECH.cs           | 向客户端发送NPC对话信息的数据包                   |
+| Saga.Map/Packets/0x06/CMSG_SUPPLYEXCHANGE.cs      | 向服务器发送交换货物的数据包                    |
+| Saga.Map/Packets/0x06/SMSG_SENDINVENTORY.cs       | 向客户端发送用户掉落物品列表的数据包               |
+| Saga.Map/Packets/0x06/CMSG_NPCCHAT.cs             | 向服务器发送与NPC交谈的请求数据包                 |
+| Saga.Map/Packets/0x06/SMSG_SUPPLYLISTRESULT.cs    | 向客户端发送交易结果的数据包                    |
+| Saga.Map/Packets/0x06/SMSG_NPCASKLOCATIONSRC.cs   | 向客户端发送NPC请求位置源数据包                  |
+| Saga.Map/Packets/0x10/SMSG_SCENARIOEVENTEND.cs    | 向客户端发送场景事件结束的数据包                  |
+| Saga.Map/Packets/0x10/SMSG_SCENARIOSTEPUPDATE.cs  | 向客户端发送场景步骤更新的数据包                  |
+| Saga.Map/Packets/0x10/SMSG_SCENARIOEVENT.cs | 发送场景事件给客户端的数据包 |
+| Saga.Map/Packets/0x10/SMSG_SCENARIOSTEPCOMPLETE.cs | 发送场景步骤完成给客户端的数据包 |
+| Saga.Map/Packets/0x10/SMSG_INITIALIZESCENARIO.cs | 发送初始化场景任务给客户端的数据包 |
+| Saga.Map/Packets/0x10/SMSG_SCENARIOEVENTBEGIN.cs | 发送场景事件开始给客户端的数据包 |
+| Saga.Map/Packets/0x10/SMSG_SCENARIOCOMPLETE.cs | 发送场景完成给客户端的数据包 |
+| Saga.Map/Packets/0x10/SMSG_SCENARIOMSG.cs | 发送场景消息给客户端的数据包 |
+| Saga.Map/Packets/0x09/CMSG_OFFENSIVESKILLUSE.cs | 处理客户端发出的攻击技能使用的请求 |
+| Saga.Map/Packets/0x09/SMSG_SKILLREMOVE.cs | 发送移除技能给客户端的数据包 |
+| Saga.Map/Packets/0x09/SMSG_SKILLEFFECT.cs | 发送技能效果给客户端的数据包 |
+| Saga.Map/Packets/0x09/SMSG_SKILLADD.cs | 发送添加技能给客户端的数据包 |
+| Saga.Map/Packets/0x09/SMSG_ADDSPECIALSKILLREPLY.cs | 发送添加特殊技能回复给客户端的数据包 |
+| Saga.Map/Packets/0x09/SMSG_SKILLTOGLE.cs | 发送技能切换给客户端的数据包 |
+| Saga.Map/Packets/0x09/SMSG_SENDSPECIALSKILLS.cs | 发送特殊技能列表给客户端的数据包 |
+| Saga.Map/Packets/0x09/SMSG_SKILLLEARN.cs | 发送学习技能给客户端的数据包 |
+| Saga.Map/Packets/0x09/SMSG_LISTSPECIALSKILLS.cs | 发送特殊技能列表给客户端的数据包 |
+| Saga.Map/Packets/0x09/CMSG_ITEMTOGLE.cs | 处理客户端发出的激活物品请求 |
+| Saga.Map/Packets/0x09/CMSG_SKILLTOGLE.cs | 处理客户端发送的技能切换请求                             |
+| Saga.Map/Packets/0x09/SMSG_SKILLCASTCANCEL.cs| 通知客户端技能施放被取消/中断                              |
+| Saga.Map/Packets/0x09/CMSG_SKILLCAST.cs | 处理客户端发送的技能施放请求                               |
+| Saga.Map/Packets/0x09/CMSG_SKILLLEARN.cs | 处理客户端使用技能书学习新技能的请求                       |
+| Saga.Map/Packets/0x09/CMSG_REMOVESPECIALSKILL.cs | 处理客户端移除特殊技能的请求                           |
+| Saga.Map/Packets/0x09/CMSG_WANSTSETSPECIALLITY.cs | 处理客户端设置特殊技能的请求                             |
+| Saga.Map/Packets/0x09/SMSG_BATTLESKILL.cs | 向客户端发送可用技能列表                                  |
+| Saga.Map/Packets/0x09/SMSG_SENDBOOKLIST.cs | 向客户端发送技能书的列表                                  |
+| Saga.Map/Packets/0x09/SMSG_SKILLCAST.cs | 发送技能效果到客户端                                       |
+| Saga.Map/Packets/0x09/SMSG_SETSPECIALSKILL.cs | 在指定槽位上添加特殊技能                                   |
+| Saga.Map/Packets/0x09/CMSG_SETSPECIALSKILL.cs | 处理客户端设置特殊技能的请求                             |
+| Saga.Map/Packets/0x09/SMSG_REMOVESPECIALSKILL.cs | 通知客户端一个特殊技能已被移除                             |
+| Saga.Map/Packets/0x09/CMSG_SKILLCASTCANCEL.cs | 处理客户端取消/中断技能施放的请求                           |
+| Saga.Map/Packets/0x09/SMSG_OFFENSIVESKILL.cs | 发送选择用户执行技能的数据包                               |
+| Saga.Map/Packets/0x09/SMSG_OFFENSIVESKILLFAILED.cs | 通知客户端技能执行失败                                 |
+| Saga.Map/Packets/0x09/SMSG_ITEMTOGGLE.cs | 通知客户端一个技能已经从物品中调用                         |
+| Saga.Map/Packets/0x04/SMSG_SENDWHISPER.cs             | 发送私聊消息的网络数据包                                    |
+| Saga.Map/Packets/0x04/CMSG_SENDWHISPER.cs             | 处理发送私聊消息的功能                                     |
+| Saga.Map/Packets/0x04/SMSG_WHISPERERROR.cs            | 处理私聊错误信息                                         |
+| Saga.Map/Packets/0x04/SMSG_SENDCHAT.cs                | 发送聊天信息的网络数据包                                    |
+| Saga.Map/Packets/0x11/CMSG_TAKESCREENSHOT.cs          | 处理截屏请求的功能                                        |
+| Saga.Map/Packets/0x11/CMSG_SELECTCHANNEL.cs           | 处理选择通道的功能                                        |
+| Saga.Map/Packets/0x05/SMSG_WEAPONCREATE.cs            | 处理武器创建的功能                                        |
+| Saga.Map/Packets/0x05/SMSG_USEDYEITEM.cs              | 处理使用染料物品的功能                                      |
+| Saga.Map/Packets/0x05/SMSG_WEAPONCHANGE.cs            | 处理武器变更的功能                                        |
+| Saga.Map/Packets/0x05/SMSG_EQUIPMENTLIST.cs           | 发送装备列表的功能                                         |
+| Saga.Map/Packets/0x05/SMSG_UNKNOWNERROR.cs            | 处理未知错误消息                                         |
+| Saga.Map/Packets/0x05/SMSG_WEAPONLIST.cs              | 发送武器列表的功能                                         |
+| Saga.Map/Packets/0x05/SMSG_SHOPLIST.cs                | 发送商店物品列表的功能                                       |
+| Saga.Map/Packets/0x05/SMSG_ADDITIONEND.cs             | 处理给定玩家的附加图标删除请求                                  |
+| Saga.Map/Packets/0x05/CMSG_USEDYE.cs                  | 处理使用染料的功能                                         |
+| Saga.Map/Packets/0x05/SMSG_INVENTORYLIST.cs           | 发送玩家物品清单的功能                                       |
+| Saga.Map/Packets/0x05/CMSG_USEWEAPONADMISSION.cs | 处理玩家使用武器准入的数据包 |
+| Saga.Map/Packets/0x05/CMSG_WEAPONCHANGESUFFIX.cs | 处理玩家改变武器后缀的数据包 |
+| Saga.Map/Packets/0x05/CMSG_SORTINVENTORYLIST.cs | 处理玩家请求排序背包物品的数据包 |
+| Saga.Map/Packets/0x05/SMSG_WEAPONMAX.cs | 发送解锁武器数量的数据包 |
+| Saga.Map/Packets/0x05/SMSG_STORAGELIST.cs | 发送存储列表的数据包 |
+| Saga.Map/Packets/0x05/SMSG_ENCHANTMENT.cs | 处理武器附魔的数据包 |
+| Saga.Map/Packets/0x05/SMSG_ADDITIONLIST.cs | 发送附加项列表的数据包 |
+| Saga.Map/Packets/0x05/CMSG_WEAPONSWITCH.cs | 处理玩家切换武器套装的数据包 |
+| Saga.Map/Packets/0x05/SMSG_DELETEITEM.cs | 删除物品的数据包 |
+| Saga.Map/Packets/0x05/SMSG_WEAPONMOVE.cs | 处理玩家移动武器的数据包 |
+| Saga.Map/Packets/0x05/SMSG_UPDATEITEM.cs | 更新物品的数据包 |
+| Saga.Map/Packets/0x05/SMSG_USEQUESTITEM.cs | 处理玩家使用任务物品的数据包 |
+| Saga.Map/Packets/0x05/SMSG_WEAPONUPGRADE.cs | 处理武器升级的数据包 |
+| Saga.Map/Packets/0x05/CMSG_USESUPPLEMENTSTONE.cs | 处理玩家使用补充石的数据包 |
+| Saga.Map/Packets/0x05/SMSG_MOVEREPLY.cs | 发送物品移动回复的数据包 |
+| Saga.Map/Packets/0x05/CMSG_WEAPONAUGE.cs | 处理玩家改变武器槽位的数据包 |
+| Saga.Map/Packets/0x05/SMSG_WEAPONUNLOCK.cs | 发送一个解锁武器的数据包 |
+| Saga.Map/Packets/0x05/SMSG_WEAPONNAME.cs | 发送一个包含武器名称的数据包 |
+| Saga.Map/Packets/0x05/SMSG_WEAPONSWITCH.cs | 发送一个切换武器的数据包 |
+| Saga.Map/Packets/0x05/SMSG_SHOWMAP.cs | 发送一个展示地图信息的数据包 |
+| Saga.Map/Packets/0x05/CMSG_WEAPONSMOVE.cs | 处理玩家武器移动的数据包 |
+| Saga.Map/Packets/0x05/SMSG_SHOWWEAPON.cs | 发送一个展示武器信息的数据包 |
+| Saga.Map/Packets/0x05/SMSG_WEAPONNEWCHANGESUFFIX.cs | 发送一个武器修改后缀的数据包 |
+| Saga.Map/Packets/0x05/SMSG_WEAPONCHANGESUFFIX.cs | 发送一个武器更改后缀的数据包 |
+| Saga.Map/Packets/0x05/CMSG_REPAIRITEM.cs | 处理修理物品的数据包 |
+| Saga.Map/Packets/0x05/CMSG_DELETEITEM.cs | 处理删除物品的数据包 |
+| Saga.Map/Packets/0x05/SMSG_ADDITIONBEGIN.cs | 发送添加属性开始的数据包 |
+| Saga.Map/Packets/0x05/SMSG_WAREHOUSEMONEY2.cs | 发送仓库金币信息的数据包 |
+| Saga.Map/Packets/0x05/CMSG_WEAPONUPGRADE.cs | 处理武器升级的数据包 |
+| Saga.Map/Packets/0x05/CMSG_MOVEITEM.cs | 处理物品移动的数据包 |
+| Saga.Map/Packets/0x05/SMSG_ITEMADJUST.cs | 发送物品调整信息的数据包 |
+| Saga.Map/Packets/0x05/CMSG_USEMAP.cs | 处理使用地图的数据包 |
+| Saga.Map/Packets/0x05/CMSG_STATRESETPOTION.cs                      | 玩家请求重置属性点的数据包                 |
+| Saga.Map/Packets/0x05/SMSG_WEAPONADJUST.cs                         | 调整武器属性的数据包                       |
+| Saga.Map/Packets/0x05/CMSG_WEAPONCHANGESUFFIX2.cs                  | 玩家请求更改武器后缀的数据包               |
+| Saga.Map/Packets/0x05/SMSG_ADDITEM.cs                              | 向玩家添加物品的数据包                     |
+| Saga.Map/Packets/0x05/SMSG_USESUPPLEMENTSTONE.cs                   | 使用补充石进行升级的数据包                 |
+| Saga.Map/Packets/0x05/SMSG_NPCDROPLISTRESULT.cs                    | NPC掉落列表结果的数据包                    |
+| Saga.Map/Packets/0x05/SMSG_MOVEITEM.cs                             | 处理物品移动操作的数据包                   |
+| Saga.Map/Packets/0x05/CMSG_SORTSTORAGELIST.cs                      | 请求对储物箱中的物品进行排序的数据包       |
+| Saga.Map/Packets/0x05/SMSG_WAREHOUSEMONEY.cs                       | 向仓库添加金币的数据包                     |
+| Saga.Map/Packets/0x05/SMSG_SENDZENY.cs                             | 发送zeny数量的数据包                       |
+| Saga.Map/Packets/0x0C/CMSG_MAILCLEAR.cs                            | 取消邮件发送的数据包                       |
+| Saga.Map/Packets/0x0C/CMSG_MAILCANCEL.cs                           | 取消邮件发送的数据包                       |
+| Saga.Map/Packets/0x0C/SMSG_MAILCLEARAWNSER.cs                      | 邮件清除回复的数据包                       |
+| Saga.Map/Packets/0x0C/CMSG_SENDMAIL.cs                             | 发送邮件的数据包                           |
+| Saga.Map/Packets/0x0C/SMSG_MAILOUTDATA.cs                          | 邮件发送数据的数据包                       |
+| Saga.Map/Packets/0x0C/SMSG_MAILARRIVED.cs                          | 邮件到达通知的数据包                       |
+| Saga.Map/Packets/0x0C/CMSG_GETZENYATTACHMENT.cs                       | 处理请求获取选定邮件附件的数据包                   |
+| Saga.Map/Packets/0x0C/SMSG_MAILAUCTION.cs                             | 向客户端发送拍卖行邮件的回复数据包                   |
+| Saga.Map/Packets/0x0C/SMSG_MAILZENYAWNSER.cs                          | 处理发送附带货币的邮件的回复数据包                   |
+| Saga.Map/Packets/0x0C/SMSG_MAILDATA.cs                                | 传输收件箱中的邮件数据到客户端的数据包                 |
+| Saga.Map/Packets/0x0C/CMSG_GETITEMATTACHMENT.cs                        | 处理请求获取选择邮件附件的数据包                    |
+| Saga.Map/Packets/0x0C/SMSG_MAILITEMAWNSER.cs                           | 向客户端发送邮件附件操作回复的数据包                  |
+| Saga.Map/Packets/0x0C/CMSG_REQUESTINBOX.cs                            | 处理请求查看收件箱中邮件的数据包                     |
+| Saga.Map/Packets/0x0C/CMSG_GETMAILOUTBOX.cs                            | 处理请求查看发件箱中邮件的数据包                     |
+| Saga.Map/Packets/0x0C/CMSG_DELETEMAIL.cs                              | 处理请求删除选定邮件的数据包                       |
+| Saga.Map/Packets/0x0C/SMSG_MAILLISTOUTBOX.cs                          | 向客户端发送发件箱中的邮件列表数据包                  |
+| Saga.Map/Packets/0x0C/CMSG_GETMAIL.cs                                 | 处理请求获取选定邮件内容的数据包                     |
+| Saga.Map/Packets/0x0C/CMSG_REQUESTOUTBOX.cs                           | 处理请求查看发件箱中邮件的数据包                     |
+| Saga.Map/Packets/0x0C/SMSG_MAILSENDAWNSER.cs                          | 向客户端发送邮件发送操作的确认数据包                  |
+| Saga.Map/Packets/0x0C/SMSG_MAILERROR.cs                               | 向客户端发送邮件操作错误的数据包                     |
+| Saga.Map/Packets/0x0C/SMSG_MAILCANCELAWNSER.cs                        | 向客户端发送邮件取消操作的确认数据包                  |
+| Saga.Map/Packets/0x0C/SMSG_MAILLIST.cs                                | 向客户端发送收件箱中的邮件列表数据包                  |
+| Saga.Map/Packets/0x0C/SMSG_MAILDELETEAWNSER.cs | 发送邮件删除确认消息 |
+| Saga.Map/Packets/0x00/CMSG_INTERNAL_CHARACTERDELETE.cs | 处理服务器内部角色删除请求消息 |
+| Saga.Map/Packets/0x00/SMSG_FINDCHARACTERDETAILS.cs | 发送角色详细信息的数据包 |
+| Saga.Map/Packets/0x00/CMSG_PING.cs | 处理PING请求数据包 |
+| Saga.Map/Packets/0x00/SMSG_RELEASESESSION.cs | 发送服务器释放会话消息 |
+| Saga.Map/Packets/0x00/CMSG_LOGIN.cs | 处理登录请求的数据包 |
+| Saga.Map/Packets/0x00/SMSG_WORLDINSTANCE.cs | 表示世界实例消息数据包 |
+| Saga.Map/Packets/0x00/CMSG_FINDCHARACTERS.cs | 处理查找角色请求的数据包 |
+| Saga.Map/Packets/0x00/CMSG_WORLDINSTANCEACK.cs | 处理世界实例确认的数据包 |
+| Saga.Map/Packets/0x00/SMSG_MAINTENANCELEAVE.cs | 发送离开维护模式消息的数据包 |
+| Saga.Map/Packets/0x00/SMSG_KICKSESSION.cs | 发送踢出会话消息的数据包 |
+| Saga.Map/Packets/0x00/SMSG_FINDCHARACTERS.cs | 发送角色查找结果消息的数据包 |
+| Saga.Map/Packets/0x00/SMSG_MAINTENANCEENTER.cs | 发送进入维护模式消息的数据包 |
+| Saga.Map/Packets/0x00/SMSG_PONG.cs | 发送PING回复消息的数据包 |
+| Saga.Map/Packets/0x00/SMSG_INTERNAL_CHARACTERDELETEREPLY.cs | 发送服务器内部角色删除回复消息的数据包 |
+| Saga.Map/Packets/0x00/CMSG_INTERNAL_CHARACTERCREATE.cs | 处理服务器内部角色创建请求消息的数据包 |
+| Saga.Map/Packets/0x00/CMSG_KILLSESSION.cs                  | 发送玩家状态改变请求到服务器                       |
+| Saga.Map/Packets/0x00/CMSG_FINDCHARACTERDETAILS.cs         | 发送查询角色详情的请求到服务器                      |
+| Saga.Map/Packets/0x12/CMSG_BLACKLIST_REFRESH.cs            | 发送刷新黑名单请求到服务器                       |
+| Saga.Map/Packets/0x12/CMSG_FRIENDLIST_REFRESH.cs           | 发送刷新好友列表请求到服务器                      |
+| Saga.Map/Packets/0x12/CMSG_BLACKLIST_UNREGISTER.cs         | 发送删除黑名单注册请求到服务器                      |
+| Saga.Map/Packets/0x12/CMSG_BLACKLIST_REGISTER.cs           | 发送添加黑名单注册请求到服务器                      |
+| Saga.Map/Packets/0x12/CMSG_FRIENDLIST_REGISTER.cs          | 发送添加好友注册请求到服务器                       |
+| Saga.Map/Packets/0x12/SMSG_SCREENSHOTALLOWED.cs            | 处理服务器对于截图请求的响应信息                     |
+| Saga.Map/Packets/0x12/CMSG_FRIENDLIST_UNREGISTER.cs        | 发送删除好友注册请求到服务器                       |
+
