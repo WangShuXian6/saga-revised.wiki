@@ -395,3 +395,364 @@
 | Saga.Scripting/Spells/Spells Enchanter/Sword Stick Stance.cs | 实现Enchanrter职业的一种技能，处理与Sword Stick Stance有关的事件 |
 
 
+### Data
+
+
+|文件路径|功能描述|
+|---|---|
+|Data/spell_data.xml|存储了法术数据的XML文件|
+|Data/item_data.xml|存储了物品数据的XML文件|
+|Data/Addition_t.xml|未能提供功能描述|
+|Data/portal_data.xml|记录了不同地图之间传送门的关系和位置|
+| Data/portal_data.csv          | 存储地图中位置之间的连接关系和坐标信息        |
+| Data/npc_templates.csv        | 存储NPC模板的数据                   |
+| Data/weapon_data.csv          | 存储武器的相关数据                   |
+| Data/eventlist.csv            | 存储事件的列表                     |
+| Data/addition_reference.csv   | 存储功能、描述和标识符的列表              |
+| Data/skill_reference.csv      | 存储技能的ID和功能                  |
+| Data/item_templates.csv       | 存储物品模板的信息                   |
+| Data/character-template.csv                        | 存储角色模板数据     |
+| Data/warp_data.csv                                 | 存储传送点数据       |
+| Data/zone_data.csv                                 | 存储地区数据         |
+| Data/experience.csv                                | 存储经验等级数据     |
+|---|---|
+| Data/mobskills/default.xml                             | 存储游戏怪物技能的默认配置                                 |
+|---|---|
+|Data/shops/1017.xml|未能提供功能描述|
+|Data/shops/1000.xml|存储了特定商店商品信息的XML文件|
+|Data/shops/Catheleya.xml|未能提供功能描述|
+|Data/shops/1062.xml|未能提供功能描述|
+|Data/shops/1251.xml|未能提供功能描述|
+|Data/shops/1049.xml|存储了特定商店商品信息的XML文件|
+|Data/shops/1051.xml|未能提供功能描述|
+|Data/shops/1337.xml|记录了特定商店商品信息的XML文件|
+|Data/shops/1001.xml|存储了特定商店商品信息的XML文件|
+|Data/shops/1022.xml|未能提供功能描述|
+|Data/shops/1316.xml|未能提供功能描述|
+|Data/shops/1225.xml|存储了特定商店商品信息的XML文件|
+| Data/shops/1005.xml            | 存储和处理商店1005的商品数据        |
+| Data/shops/1011.xml            | 存储和处理商店1011的商品数据        |
+| Data/shops/1018.xml            | 存储和处理商店1018的商品数据        |
+| Data/shops/1254.xml            | 存储和处理商店1254的商品数据        |
+| Data/shops/1213.xml            | 存储和处理商店1213的商品数据        |
+| Data/shops/1021.xml            | 存储和处理商店1021的商品数据        |
+| Data/shops/1006.xml            | 存储和处理商店1006的商品数据        |
+| Data/shops/1007.xml            | 存储和处理商店1007的商品数据        |
+| Data/shops/1026.xml            | 存储和处理商店1026的商品数据        |
+| Data/shops/1343.xml            | 存储和处理商店1343的商品数据        |
+|---|---|
+| Data/Guides/1062.xml           | 存储和处理游戏指南1062的相关数据      |
+| Data/Guides/1166.xml           | 存储和处理游戏指南1166的相关数据      |
+| Data/Guides/1092.xml           | 存储和处理游戏指南1092的相关数据      |
+| Data/Guides/1097.xml           | 存储和处理游戏指南1097的相关数据      |
+| Data/Guides/1072.xml           | 存储和处理游戏指南1072的相关数据      |
+| Data/Guides/1075.xml           | 存储和处理游戏指南1075的相关数据      |
+| Data/Guides/1064.xml | 存储游戏指南数据 |
+| Data/Guides/1094.xml | 存储游戏地图和NPC信息，用于导航指南 |
+| Data/Guides/1098.xml | 存储游戏指南数据，包括地图和NPC的信息 |
+| Data/Guides/1096.xml | 存储游戏角色移动指南数据 |
+| Data/Guides/1093.xml | 存储游戏指南数据，包括地图和NPC的信息 |
+| Data/Guides/1083.xml | 存储特定任务的游戏指南数据 |
+| Data/Guides/1065.xml | 存储游戏指南数据，包括地图和NPC的信息 |
+|---|---|
+| Data/dialogtemplates/1205.xml | 存储对话模板数据 |
+| Data/dialogtemplates/1185.xml | 存储拍卖师对话模板数据 |
+| Data/dialogtemplates/1320.xml | 存储拍卖师对话模板和信息 |
+| Data/dialogtemplates/1322.xml | 存储拍卖师对话模板和信息 |
+| Data/dialogtemplates/1080.xml | 存储对话模板数据 |
+| Data/dialogtemplates/1085.xml | 存储对话模板数据 |
+| Data/dialogtemplates/1313.xml | 存储对话模板和信息的数据 |
+| Data/dialogtemplates/1214.xml | 存储特定NPC对话模板数据 |
+| Data/dialogtemplates/1294.xml | 存储基本NPC对话模板数据 |
+| Data/dialogtemplates/1160.xml | 存储了指定角色的闲聊和日常对话的模板编号 |
+| Data/dialogtemplates/1000.xml | 包含了一些对话模板的定义 |
+| Data/dialogtemplates/Catheleya.xml | 存储了Catheleya角色的对话模板编号 |
+| Data/dialogtemplates/1095.xml | 为一个基本NPC定义了闲聊和日常对话的模板编号 |
+| Data/dialogtemplates/1318.xml | 定义了拍卖师角色的对话模板编号 |
+| Data/dialogtemplates/1062.xml | 存放了三个对话模板的编号值 |
+| Data/dialogtemplates/1008.xml | 包含了一组对话类型和相应编号值的配置信息 |
+| Data/dialogtemplates/ 1280.xml | 存储了一个NPC的对话模板信息 |
+| Data/dialogtemplates/1201.xml | 包含了拍卖师角色对话模板的编号 |
+| Data/dialogtemplates/1203.xml | 保存了拍卖系统的对话模板配置信息 |
+| Data/dialogtemplates/1153.xml | 包含了名为Catheleya的NPC的对话模板信息 |
+| Data/dialogtemplates/1166.xml | 定义了一个基本NPC的对话模板信息 |
+| Data/dialogtemplates/1068.xml | 包含了一些与对话模板相关的信息 |
+| Data/dialogtemplates/1004.xml | 包含了一个NPC的对话模板信息 |
+| Data/dialogtemplates/1251.xml | 存储了拍卖师角色的对话模板的编号 |
+| Data/dialogtemplates/1325.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/1049.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/1077.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/1024.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/1190.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/1204.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/1259.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/1060.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/1121.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/1150.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/1054.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/1200.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/1158.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/1140.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/1092.xml | 存储游戏中不同角色的对话模板配置信息                |
+| Data/dialogtemplates/Warper.xml | 存储游戏中不同角色的对话模板配置信息               |
+| Data/dialogtemplates/blacksmith.xml                          | 存储黑铁匠商店的对话模板配置信息                             |
+| Data/dialogtemplates/1193.xml                                | 存储特定场景下的对话模板优先级配置信息                         |
+| Data/dialogtemplates/1324.xml                                | 存储特定角色的对话模板优先级配置信息                           |
+| Data/dialogtemplates/1151.xml                                | 存储不同对话场景的对话模板分数值配置信息                       |
+| Data/dialogtemplates/1184.xml                                | 存储对话模板的ID和优先级配置信息                               |
+| Data/dialogtemplates/1081.xml                                | 存储不同对话场景的对话模板数值配置信息                         |
+| Data/dialogtemplates/1194.xml                                | 存储拍卖师的对话模板优先级配置信息                             |
+| Data/dialogtemplates/1051.xml                                | 存储某角色的不同对话场景模板数值配置信息                       |
+| Data/dialogtemplates/1279.xml                                | 存储多个对话模板的优先级配置信息                               |
+| Data/dialogtemplates/1012.xml                                | 存储NPC的对话模板ID配置信息                                   |
+| Data/dialogtemplates/1001.xml                                | 存储NPC的对话和交互行为配置信息                               |
+| Data/dialogtemplates/1053.xml                                | 存储技能相关的对话模板配置信息                                 |
+| Data/dialogtemplates/1156.xml                                | 存储特定NPC的对话模板数值配置信息                             |
+| Data/dialogtemplates/1078.xml                                | 存储NPC对话模板的数值配置信息                                 |
+| Data/dialogtemplates/1059.xml                                | 存储NPC对话模板的数值配置信息                                 |
+| Data/dialogtemplates/1135.xml                                | 存储特定NPC的对话模板编号信息                                 |
+| Data/dialogtemplates/1089.xml | 存储游戏中不同角色的对话模板配置信息 |
+| Data/dialogtemplates/1144.xml | 定义基本非玩家角色的对话模板编号 |
+| Data/dialogtemplates/1192.xml | 存储NPC的闲聊和日常对话的模板编号 |
+| Data/dialogtemplates/1009.xml | 存储NPC的对话模板编号 |
+| Data/dialogtemplates/1163.xml | 存储NPC的对话模板编号 |
+| Data/dialogtemplates/1097.xml | 存储NPC的闲聊和日常对话的模板编号 |
+| Data/dialogtemplates/1136.xml | 存储NPC的对话模板编号 |
+| Data/dialogtemplates/1022.xml | 存储NPC的对话模板编号 |
+| Data/dialogtemplates/1183.xml | 存储NPC的对话模板编号 |
+| Data/dialogtemplates/1260.xml | 存储NPC的对话模板编号 |
+| Data/dialogtemplates/1211.xml | 存储NPC的对话模板编号 |
+| Data/dialogtemplates/1167.xml | 存储NPC的对话模板编号 |
+| Data/dialogtemplates/1099.xml | 存储NPC的对话模板编号 |
+| Data/dialogtemplates/1072.xml | 存储NPC的对话模板编号 |
+| Data/dialogtemplates/1264.xml | 存储NPC的对话模板编号 |
+| Data/dialogtemplates/1073.xml | 存储NPC的对话模板编号 |
+| Data/dialogtemplates/1058.xml | 存储游戏中拍卖师的对话模板配置信息。 |
+| Data/dialogtemplates/1229.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/1179.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/1071.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/1164.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/1182.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/1014.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/1257.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/1170.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/1005.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/1066.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/1075.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/1011.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/1319.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/1082.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/1010.xml | 存储游戏中某个角色的对话模板配置信息。 |
+| Data/dialogtemplates/Basic.xml               | 存储角色对话模板配置信息                                     |
+| Data/dialogtemplates/1003.xml                | 包含NPC对话的基本模板                                         |
+| Data/dialogtemplates/1168.xml                | 定义了一个具有特定对话属性值的NPC                              |
+| Data/dialogtemplates/1094.xml                | 包含一个角色对话的模板信息                                   |
+| Data/dialogtemplates/1314.xml                | 包含了游戏中对话模板的配置信息                               |
+| Data/dialogtemplates/1254.xml                | 包含与拍卖行相关的对话模板的配置信息                         |
+| Data/dialogtemplates/1177.xml                | 定义了一个拍卖师对象，并包含了对话模板的编号                   |
+| Data/dialogtemplates/1155.xml                | 定义了一个NPC对话模板，指定了对话的ID                         |
+| Data/dialogtemplates/1267.xml                | 包含有关拍卖行的对话模板的信息                               |
+| Data/dialogtemplates/1272.xml                | 定义了一个拍卖师角色的对话模板                               |
+| Data/dialogtemplates/1098.xml                | 定义了一个角色的对话模板                                     |
+| Data/dialogtemplates/1021.xml                | 定义了一个拍卖师的对话模板                                   |
+| Data/dialogtemplates/1006.xml                | 包含不同的对话类型和对话模板编号                             |
+| Data/dialogtemplates/1007.xml                | 定义了一个Basicnpc对话模板，包含了不同的子元素和对应的值     |
+| Data/dialogtemplates/1326.xml                | 包含对话模板的XML文件，其中定义了对话模板的编号               |
+| Data/dialogtemplates/1315.xml                | 包含对话模板的XML文件，其中定义了对话模板的编号               |
+| Data/dialogtemplates/1231.xml | 存储和配置游戏中不同角色之间的对话模板 |
+| Data/dialogtemplates/1181.xml | 存储和配置游戏中不同角色之间的对话模板 |
+| Data/dialogtemplates/1057.xml | 存储和配置游戏中不同角色之间的对话模板 |
+| Data/dialogtemplates/1323.xml | 存储和配置游戏中不同角色之间的对话模板 |
+| Data/dialogtemplates/1026.xml | 存储和配置游戏中不同角色之间的对话模板 |
+| Data/dialogtemplates/1067.xml | 存储和配置游戏中不同角色之间的对话模板 |
+| Data/dialogtemplates/1253.xml | 存储和配置游戏中不同角色之间的对话模板 |
+| Data/dialogtemplates/1171.xml | 存储和配置游戏中不同角色之间的对话模板 |
+| Data/dialogtemplates/1263.xml | 存储和配置游戏中不同角色之间的对话模板 |
+| Data/dialogtemplates/1050.xml | 存储和配置游戏中不同角色之间的对话模板 |
+| Data/dialogtemplates/1262.xml | 存储和配置游戏中不同角色之间的对话模板 |
+| Data/dialogtemplates/1274.xml | 存储和配置游戏中不同角色之间的对话模板 |
+| Data/dialogtemplates/auction.xml | 存储和配置拍卖相关的对话模板 |
+| Data/dialogtemplates/1154.xml | 存储和配置游戏中不同角色之间的对话模板 |
+| Data/dialogtemplates/1276.xml | 存储和配置游戏中不同角色之间的对话模板 |
+| Data/dialogtemplates/1023.xml | 存储和配置游戏中某个角色的对话模板 |
+| Data/dialogtemplates/1152.xml | 存储和配置游戏中某个角色的对话模板 |
+| Data/dialogtemplates/1096.xml | 存储和配置游戏中某个角色的对话模板 |
+| Data/dialogtemplates/1013.xml | 存储和配置游戏中某个角色的对话模板 |
+| Data/dialogtemplates/kaftra.xml | 存储和配置游戏中角色之间的对话和拍卖相关的对话模板 |
+| Data/dialogtemplates/1273.xml | 存储和配置游戏中某个角色的对话模板 |
+| Data/dialogtemplates/1223.xml | 存储和配置游戏中某个角色的对话模板 |
+| Data/dialogtemplates/1292.xml | 存储和配置游戏中NPC的对话模板和拍卖相关的对话模板 |
+| Data/dialogtemplates/1196.xml | 存储和配置游戏中某个角色的对话模板 |
+| Data/dialogtemplates/1056.xml | 存储和配置游戏中拍卖相关的对话模板 |
+| Data/dialogtemplates/1228.xml | 存储和配置游戏中某个角色的对话模板 |
+| Data/dialogtemplates/1261.xml | 存储和配置游戏中某个角色的对话模板 |
+| Data/dialogtemplates/1258.xml | 存储和配置游戏中某个角色的对话模板 |
+| Data/dialogtemplates/1216.xml | 存储和配置游戏中某个角色的对话模板 |
+| Data/dialogtemplates/1230.xml | 存储和配置游戏中某个角色的对话模板 |
+| Data/dialogtemplates/1090.xml | 存储和配置游戏中某个角色的对话模板 |
+| Data/dialogtemplates/1209.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+| Data/dialogtemplates/1076.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+| Data/dialogtemplates/1226.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+| Data/dialogtemplates/1287.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+| Data/dialogtemplates/1215.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+| Data/dialogtemplates/1178.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+| Data/dialogtemplates/1278.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+| Data/dialogtemplates/1093.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+| Data/dialogtemplates/1074.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+| Data/dialogtemplates/1055.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+| Data/dialogtemplates/1210.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+| Data/dialogtemplates/1343.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+| Data/dialogtemplates/1083.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+| Data/dialogtemplates/1159.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+| Data/dialogtemplates/Shop.xml           | 存储和配置商店的对话模板                                       |
+| Data/dialogtemplates/1065.xml           | 存储和配置游戏中角色之间的对话模板和拍卖相关的对话模板       |
+|---|---|
+| Data/warpers/1284.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1338.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1300.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1294.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1302.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1311.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1308.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1002.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1304.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1281.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1280.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1307.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1290.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1306.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1299.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1270.xml | 存储和配置游戏中角色之间的对话模板 |
+| Data/warpers/1279.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1297.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1312.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1301.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1282.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1289.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1305.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1285.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1296.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1303.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1272.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1298.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1295.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1309.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1274.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1276.xml      | 存储角色对话模板的XML文件               |
+| Data/warpers/1283.xml                                | 存储游戏角色之间的对话模板配置                             |
+| Data/warpers/1273.xml                                | 存储游戏角色之间的对话模板配置                             |
+| Data/warpers/1292.xml                                | 存储游戏角色之间的对话模板配置                             |
+| Data/warpers/1310.xml                                | 存储游戏角色之间的对话模板配置                             |
+| Data/warpers/1288.xml                                | 存储游戏角色之间的对话模板配置                             |
+| Data/warpers/1286.xml                                | 存储游戏角色之间的对话模板配置                             |
+| Data/warpers/1293.xml                                | 存储游戏角色之间的对话模板配置                             |
+| Data/warpers/1271.xml                                | 存储游戏角色之间的对话模板配置                             |
+| Data/warpers/1287.xml                                | 存储游戏角色之间的对话模板配置                             |
+| Data/warpers/1278.xml                                | 存储游戏角色之间的对话模板配置                             |
+| Data/warpers/50004.xml                               | 描述船只的航行路径和设置                                   |
+| Data/warpers/50002.xml                               | 描述船只的航行路径和设置                                   |
+| Data/warpers/50001.xml                               | 描述船只的航行路径和设置                                   |
+| Data/warpers/50003.xml                               | 描述船只的航行路径和设置                                   |
+| Data/warpers/10407.xml                               | 存储具体怪物技能的配置                                     |
+|---|---|
+| Data/traders/1320.xml        | 存储了特定交易者的对话模板                                   |
+| Data/traders/1322.xml        | 存储了特定交易者的船只航行路径配置                           |
+| Data/traders/1017.xml        | 存储了特定交易者的游戏怪物技能配置                           |
+| Data/traders/1313.xml        | 存储了特定交易者的交易、生产和补充信息                       |
+| Data/traders/1336.xml        | 存储了特定交易者的交易、生产和补充信息                       |
+| Data/traders/1000.xml        | 存储了特定交易者的交易、生产和补充信息                       |
+| Data/traders/1318.xml        | 存储了特定交易者的交易、生产和补充信息                       |
+| Data/traders/1335.xml        | 存储了特定交易者的交易、生产和补充信息                       |
+| Data/traders/1325.xml        | 存储了特定交易者的交易、生产和补充信息                       |
+| Data/traders/1321.xml        | 存储了特定交易者的交易、生产和补充信息                       |
+| Data/traders/1324.xml        | 存储了特定交易者的交易、生产和补充信息                       |
+| Data/traders/1329.xml        | 存储了特定交易者的交易、生产和补充信息                       |
+| Data/traders/1331.xml        | 存储了特定交易者的交易、生产和补充信息                       |
+| Data/traders/1001.xml        | 存储了特定交易者的交易、生产和补充信息                       |
+| Data/traders/1333.xml        | 存储了特定交易者的交易、生产和补充信息                       |
+| Data/traders/1022.xml        | 存储了特定交易者的交易、生产和补充信息                       |
+| Data/traders/1229.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1334.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1005.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1011.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1319.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1018.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1328.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1314.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1254.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1332.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1327.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1021.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1006.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1007.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1326.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1315.xml                   | 存储和配置特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1323.xml         | 存储特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1026.xml         | 存储特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1317.xml         | 存储特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1228.xml         | 存储特定交易者的对话模板、船只航行路径和怪物技能 |
+| Data/traders/1090.xml         | 存储特定交易者的对话模板、船只航行路径和怪物技能 |
+|---|---|
+| Data/bookstore/1049.xml       | 存储书店的商品清单                   |
+| Data/bookstore/1053.xml       | 存储书店的商品清单                   |
+| Data/bookstore/1050.xml       | 存储书店的商品清单                   |
+| Data/bookstore/1243.xml       | 存储书店的商品清单                   |
+|---|---|
+| Data/mob-spawns/Prontera Northwest Field.csv        | 存储怪物生成点数据   |
+| Data/mob-spawns/Alfheim Forest.csv                  | 存储怪物生成点数据   |
+| Data/mob-spawns/Prontera Culverts.csv               | 存储怪物生成点数据   |
+| Data/mob-spawns/Alfheim poro island.csv             | 存储怪物生成点数据   |
+| Data/mob-spawns/adventures_trainingsground.csv      | 存储怪物生成点数据   |
+| Data/mob-spawns/Prontera South East Field.csv       | 存储怪物生成点数据   |
+| Data/mob-spawns/cognito_westfield.csv               | 存储怪物生成点数据   |
+| Data/mob-spawns/cognito_eastfield.csv               | 存储怪物生成点数据   |
+| Data/mob-spawns/Cave of Emir B1.csv                 | 存储怪物生成点数据   |
+| Data/mob-spawns/outside_hodehimes.csv               | 存储怪物生成点数据   |
+| Data/mob-spawns/Prontera Southwest Field.csv        | 存储怪物生成点数据   |
+| Data/mob-spawns/Echo of Forests.csv                 | 存储怪物生成点数据   |
+| Data/mob-spawns/Cave of Emir B3.csv | 描述Cave of Emir B3地图中的怪物生成点 |
+| Data/mob-spawns/Cave of Emir B2.csv | 描述Cave of Emir B2地图中的怪物生成点 |
+| Data/mob-spawns/adventures-traininsground.csv | 描述冒险训练场地图中的怪物生成点 |
+| Data/mob-spawns/Pronerta.csv | 描述Pronerta地图中的怪物生成点 |
+| Data/mob-spawns/Alfheim Dungeon.csv | 描述Alfheim Dungeon地图中的怪物生成点 |
+| Data/mob-spawns/Blue Echo.csv | 描述Blue Echo地图中的怪物生成点 |
+| Data/mob-spawns/Cognito Dungeon.csv | 描述Cognito Dungeon地图中的怪物生成点 |
+|---|---|
+| Data/item-spawns/Cognito Harbor.csv | 描述Cognito Harbor地图中的物品生成点 |
+| Data/item-spawns/hodehimes.csv | 描述hodehimes地图中的物品生成点 |
+| Data/item-spawns/adventures_trainingsground.csv | 描述冒险训练场地图中的物品生成点 |
+| Data/item-spawns/Cognito West Field.csv | 描述Cognito West Field地图中的物品生成点 |
+| Data/item-spawns/Southeast of Prontera.csv | 描述Prontera地图的东南方向的物品生成点 |
+| Data/item-spawns/outside_hodehimes.csv | 描述hodehimes地图外部的物品生成点 |
+| Data/item-spawns/Prontera.csv | 描述Prontera地图中的物品生成点 |
+| Data/item-spawns/Alfheim.csv | 描述Alfheim地图中的物品生成点 |
+| Data/item-spawns/Cognito Town.csv | 描述Cognito Town地图中的物品生成点 |
+| Data/item-spawns/Adventurers Training Center.csv | 存储游戏中地图中"Adventurers Training Center"的物品生成点和相关信息 |
+| Data/item-spawns/Cognito East Field.csv | 存储游戏中地图中"Cognito East Field"的物品生成点和相关信息    |
+| Data/item-spawns/Northwest of Prontera.csv | 存储游戏中地图中"Northwest of Prontera"的物品生成点和相关信息 |
+|---|---|
+| Data/npc-spawns/Cognito Harbor.csv   | 存储游戏中地图中"Cognito Harbor"的NPC生成点和相关信息         |
+| Data/npc-spawns/Alfheim Forest.csv   | 存储游戏中地图中"Alfheim Forest"的NPC生成点和相关信息         |
+| Data/npc-spawns/hodehimes.csv        | 存储游戏中地图中"hodehimes"的NPC生成点和相关信息              |
+| Data/npc-spawns/adventures_trainingsground.csv | 存储游戏中地图中"adventures_trainingsground"的NPC生成点和相关信息 |
+| Data/npc-spawns/Cognito West Field.csv | 存储游戏中地图中"Cognito West Field"的NPC生成点和相关信息      |
+| Data/npc-spawns/Southeast of Prontera.csv | 存储游戏中地图中"Southeast of Prontera"的NPC生成点和相关信息 |
+| Data/npc-spawns/outside_hodehimes.csv | 存储游戏中地图中"outside_hodehimes"的NPC生成点和相关信息       |
+| Data/npc-spawns/Prontera.csv         | 存储游戏中地图中"Prontera"的NPC生成点和相关信息               |
+| Data/npc-spawns/Southwest of Prontera.csv | 存储游戏中地图中"Southwest of Prontera"的NPC生成点和相关信息 |
+| Data/npc-spawns/Alfheim.csv          | 存储游戏中地图中"Alfheim"的NPC生成点和相关信息                |
+| Data/npc-spawns/Emir Cave Lv2.csv    | 存储游戏中地图中"Emir Cave Lv2"的NPC生成点和相关信息          |
+| Data/npc-spawns/Cognito Town.csv     | 存储游戏中地图中"Cognito Town"的NPC生成点和相关信息           |
+| Data/npc-spawns/Adventurers Training Center.csv | 存储游戏中地图中"Adventurers Training Center"的NPC生成点和相关信息 |
+| Data/npc-spawns/Alfheim Poro Island.csv           | 存储着阿尔胡姆波罗岛地图上NPC生成点和相关信息的文件  |
+| Data/npc-spawns/Cognito East Field.csv              | 存储着认知东区地图上NPC生成点和相关信息的文件              |
+| Data/npc-spawns/Northwest of Prontera.csv    | 存储着普隆德拉西北区地图上NPC生成点和相关信息的文件  |
+| Data/npc-spawns/Forest of Echoes.csv                   | 存储着回声之森地图上NPC生成点和相关信息的文件                |
+|---|---|
+| Data/Scenario.Quests/2.lua                                    | 管理任务的开始、完成和步骤等功能的Lua脚本文件         |
+| Data/Scenario.Quests/1.lua                                     | 管理任务的开始、进行和完成状态的Lua脚本文件                 |
+|---|---|
+| Data/Events/4.lua                                                     | 调用Saga.Participate函数的Lua脚本文件                                  |
+| Data/Events/2.lua                                                     | 调用Saga.Rewards函数的Lua脚本文件                                     |
+| Data/Events/3.lua                                                     | 包含了一个完整的任务系统的Lua脚本文件                                 |
+|---|---|
