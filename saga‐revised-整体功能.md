@@ -48,12 +48,14 @@
 
 ### BuildSchemes
 | 文件路径 | 功能描述 |
+|--------|--------|
 | BuildSchemes/Mono.CSharp.targets | 一个MSBuild项目文件，用于构建saga-revised项目中的C#代码。 |
 | BuildSchemes/common.targets | 一个MSBuild项目文件，用于构建saga-revised项目的通用目标和属性。 |
 | BuildSchemes/build.documentation.proj | MSBuild项目文件，用于生成项目的文档 |
 
 ### Diagrams
 | 文件路径 | 功能描述 |
+|--------|--------|
 | Diagrams/Quests.vsd | 一个Visio图表文件，用于展示角色扮演游戏中的任务设计和流程。 |
 | Diagrams/Sequence diagrams.vsdd | 一个Visio图表文件，用于展示角色扮演游戏中的序列图设计和流程。 |
 | Diagrams/Precache zone data.vsd | 一个Visio图表文件，用于展示角色扮演游戏中的数据预加载和处理流程。 |
@@ -74,12 +76,14 @@
 
 ### Documentation
 | 文件路径 | 功能描述 |
+|--------|--------|
 | Documentation/License.htm | 项目的许可文件，定义了授权和限制 |
 | Documentation/Configuration.htm | 配置文件文档，定义了项目的配置方式 |
 
 
 ### Saga.Authentication
 | 文件路径 | 功能描述 |
+|--------|--------|
 | Saga.Authentication/Saga.Authentication.csproj | Saga认证系统的C#项目文件。 |
 | Saga.Authentication/app.config | 配置文件，用于配置身份验证模块的网络和数据库设置 |
 | Saga.Authentication/Utils/app.config | 配置文件，用于配置身份验证模块的实用功能 |
@@ -153,6 +157,7 @@
 
 ### Saga.Gateway
 | 文件路径 | 功能描述 |
+|--------|--------|
 | Saga.Gateway/Saga.Gateway.csproj | Saga网关的 `C#` 项目文件。 |
 | Saga.Gateway/app.config | 配置文件，用于配置网关模块的设置 |
 | Saga.Gateway/Configuration/Config.Base.cs| 定义基础配置类                               |
