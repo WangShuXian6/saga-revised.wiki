@@ -2196,3 +2196,41 @@
 |Utils/Library/Common.Internal.cs|提供一些内部方法，处理角色相关功能。|
 |Utils/Library/Mathemetics.Vector.cs|处理向量和距离计算的数学工具类。|
 
+
+#### Shared
+
+| 文件 | 功能 |
+| --- | --- |
+| Shared/Saga.Shared.Definitions/Saga.Shared.Definitions.csproj | 定义项目的属性和引用 |
+| Shared/Saga.Shared/Saga.Shared.NetworkCore.csproj | 构建网络通信功能的库项目 |
+| Shared/Saga.Shared.Definitions/Resource.resx | 定义共享资源 |
+| Shared/Saga.Shared.Definitions/IPlugin.cs | 定义插件接口 |
+| Shared/Saga.Shared.Definitions/ConsoleReader.cs | 用于读取控制台输入并执行相应命令 |
+| Shared/Saga.Shared.Definitions/IHostPlugin.cs | 定义宿主插件的契约 |
+| Shared/Saga.Shared.Definitions/ErrorLog.cs | 创建错误日志文件 |
+| Shared/Saga.Shared.Definitions/Resource.Designer.cs | 强类型资源类，用于查找本地化字符串 |
+| Shared/Saga.Shared.Definitions/XsltXmlWriter.cs | 用于在XML文档中添加处理指令 |
+| Shared/Saga.Shared.Definitions/Core/ConsoleUtils.cs | 控制台交互和数组解析的工具方法 |
+| Shared/Saga.Shared.Definitions/Core/HostContext.cs | 管理程序的上下文状态和事件 |
+| Shared/Saga.Shared.Definitions/Core/ManagerBase.cs | 基础的管理器类，提供加载和初始化方法 |
+| Shared/Saga.Shared.Definitions/Core/FactoryBase.cs | 抽象的工厂类，提供流内容解析和虚拟方法 |
+| Shared/Saga.Shared.Definitions/Core/ConsoleAttribute.cs | 定义控制台命令的属性 |
+| Shared/Saga.Shared.Definitions/Core/CoreService.cs | 提供类型查找和实例化的工具方法 |
+| Shared/Saga.Shared.Definitions/Configuration/ManagerProviderBaseConfiguration.cs | 配置管理器提供者基类的属性 |
+| --- | --- |
+| `Shared/Saga.Shared.Definitions/Remoting/ISessionManager.cs` | 定义了会话管理器接口，用于请求和释放会话。 |
+| `Shared/Saga.Shared.Definitions/Remoting/IZoneManager.cs` | 定义了区域管理器接口，用于订阅和查询区域相关信息。 |
+| `Shared/Saga.Shared.Definitions/Remoting/IServerManager.cs` | 定义了服务器管理器接口，用于订阅和取消订阅服务器信息。 |
+| `Shared/Saga.Shared.Definitions/Properties/AssemblyInfo.cs` | 包含程序集的元数据信息，如标题、描述、版本等。 |
+| `Shared/Saga.Shared/Managers/Manager.cs` | 定义了一个基本的管理器类，用于处理连接和操作连接相关的功能。 |
+| `Shared/Saga.Shared/Managers/EncryptedManager.cs` | 定义了一个加密管理器类，用于处理加密客户端的连接和数据传输。 |
+| `Shared/Saga.Shared/Network/PacketBuilder.cs` | 提供了一些静态方法用于数据包的生成和解析。 |
+| `Shared/Saga.Shared/Network/PacketContains.cs` | 定义了一个枚举，用于指示数据包的特点（大小、ID等）。 |
+| `Shared/Saga.Shared/Network/Packets/Packet.cs` | 定义了数据包的结构，包括数据和一些转换方法。 |
+| `Shared/Saga.Shared/Network/Packets/RelayPacket.cs` | 定义了一个中继数据包类，用于处理网络数据包的传输和处理。 |
+| `Shared/Saga.Shared/Cryptography/Crypto.cs` | 提供了加密解密和密钥生成相关的方法。 |
+| `Shared/Saga.Shared/Properties/AssemblyInfo.cs` | 包含程序集的元数据信息，如标题、描述、版本等。 |
+| `Shared/Saga.Shared/Conversions/Conversions.cs` | 提供了字节和十六进制字符串之间的转换方法。 |
+| `Shared/Saga.Shared/Clients/Client.cs` | 定义了一个基本的客户端类，用于处理连接和数据传输。 |
+| `Shared/Saga.Shared/Clients/EncryptedClient.cs` | 定义了一个加密客户端类，用于处理加密连接和数据传输。 |
+| `Shared/Saga.Shared/Encoding/Encoding.cs` | 提供了一些方法用于解析编码的字节数组。 |
