@@ -167,446 +167,6 @@
 
 
 
-### SagaMap
-| 文件                                    | 功能                                   |
-| ---------------------------------------- | -------------------------------------- |
-| SagaMap/Map.cs                          | 定义地图对象及相关属性和行为              |
-| SagaMap/HeightMap.cs                    | 实现处理地图高度数据的功能                |
-| SagaMap/AtCommand.cs                   | 处理各种命令的方法                         |
-| SagaMap/MapServer.cs                    | 跟踪并响应用户登录和操作的地图服务器      |
-| SagaMap/Config/MapConfig.cs           | 读取和设置地图服务器的配置信息              |
-| SagaMap/Config/Config.cs                 | 存储和操作一些配置信息                    |
-| SagaMap/Manager/ExperienceManager.cs | 管理玩家经验值的相关功能                  |
-| SagaMap/Manager/MapManager.cs         | 管理地图对象和相关信息                     |
-| SagaMap/Manager/PortalManager.cs    | 管理传送门对象和相关功能                   |
-| SagaMap/Manager/MobFactory.cs        | 管理怪物对象的生成和相关功能                 |
-| SagaMap/Manager/ScriptManager.cs      | 加载和管理脚本文件的功能                   |
-| SagaMap/Manager/MapClientManager.cs | 管理地图客户端连接和操作                   |
-| SagaMap/Tasks/PCTasks/LPReduction.cs | 处理角色生命力(LP)减少的任务              |
-| SagaMap/Tasks/PCTasks/AutoSave.cs    | 定时自动保存角色数据的任务                |
-| SagaMap/Tasks/PCTasks/PassiveSkillStatus.cs | 管理被动技能状态的任务            |
-| SagaMap/Tasks/PCTasks/Regeneration.cs | 处理角色生命值和体力值的恢复任务           |
-| SagaMap/Tasks/PCTasks/OxygenUsage.cs | 处理玩家角色使用氧气的逻辑 |
-| SagaMap/Tasks/MobTasks/DeleteCorpse.cs | 删除怪物尸体的任务 |
-| SagaMap/Tasks/MobTasks/SpawnOnce.cs | 在指定时间间隔内生成怪物的任务 |
-| SagaMap/Tasks/MobTasks/MobAI.cs | 管理怪物的AI行为的任务 |
-| SagaMap/Tasks/MobTasks/MobAttack.cs | 处理怪物发动攻击的逻辑 |
-| SagaMap/Tasks/MobTasks/SpawnMobs.cs | 生成怪物的任务 |
-| SagaMap/Tasks/MobTasks/Move.cs | 处理角色移动的AI命令 |
-| SagaMap/Tasks/MobTasks/Attack.cs | 处理角色攻击的AI命令 |
-| SagaMap/Tasks/MobTasks/IAICommand.cs | 定义AI命令的通用方法和属性的接口 |
-| SagaMap/Tasks/MobTasks/Chase.cs | 处理角色追捕的AI命令 |
-| SagaMap/Tasks/ScriptingTasks/PotionHeal.cs | 处理角色使用药水恢复的任务 |
-| SagaMap/Tasks/ScriptingTasks/ShipService.cs | 处理船只服务的任务 |
-| SagaMap/Tasks/SystemTasks/DynamicWeather.cs | 控制动态天气的任务 |
-| SagaMap/Tasks/SystemTasks/GameTime.cs | 处理游戏时间逻辑的任务 |
-| SagaMap/Tasks/SystemTasks/CheckHeartbeat.cs | 检查客户端心跳的任务 |
-| SagaMap/Packets/Client/GwLogout.cs | 发送玩家注销到服务器的客户端数据包 |
-| SagaMap/Packets/Client/A - Shortcuts/DelShortcut.cs | 实现删除快捷方式的客户端数据包处理 |
-| SagaMap/Packets/Client/A - Shortcuts/AddShortcut.cs | 实现添加快捷方式的客户端数据包处理 |
-| SagaMap/Packets/Client/8 - Trade/GetTradeListConfirm.cs | 处理客户端发送的交易列表确认信息 |
-| SagaMap/Packets/Client/8 - Trade/GetTradeMoney.cs | 处理客户端发送的交易货币信息 |
-| SagaMap/Packets/Client/8 - Trade/GetTrade.cs | 处理客户端发送的交易请求信息 |
-| SagaMap/Packets/Client/8 - Trade/GetTradeOther.cs | 处理客户端发送的其他交易相关信息 |
-| SagaMap/Packets/Client/8 - Trade/GetTradeCancel.cs | 处理客户端发送的交易取消请求 |
-| SagaMap/Packets/Client/8 - Trade/GetTradeConfirm.cs | 处理客户端发送的交易确认请求 |
-| SagaMap/Packets/Client/8 - Trade/GetTradeItem.cs | 处理客户端发送的交易物品信息 |
-| SagaMap/Packets/Client/FE - Misc/Heartbeat.cs | 处理心跳包的类 |
-| SagaMap/Packets/Client/12 - Friendlist/UnRegisterBlacklistChar.cs | 处理取消黑名单好友请求 |
-| SagaMap/Packets/Client/12 - Friendlist/RegisterBlacklistChar.cs | 处理添加黑名单好友请求 |
-| SagaMap/Packets/Client/12 - Friendlist/RefreshBlacklist.cs | 处理刷新黑名单好友列表请求 |
-| SagaMap/Packets/Client/12 - Friendlist/RegisterFriendlistChar.cs | 处理添加好友请求 |
-| SagaMap/Packets/Client/12 - Friendlist/UnRegisterFriendlistChar.cs | 处理删除好友请求 |
-| SagaMap/Packets/Client/12 - Friendlist/RefreshFriendlist.cs | 处理刷新好友列表请求 |
-| SagaMap.Packets.Client.4 - Chat.GetWhisper.cs             | 处理客户端发送的私聊消息                         |
-| SagaMap.Packets.Client.4 - Chat.GetChat.cs               | 处理客户端发送的聊天消息                         |
-| SagaMap.Packets.Client.F - Market.MarketDeleteItem.cs     | 处理从市场删除物品的请求                         |
-| SagaMap.Packets.Client.F - Market.MarketGetComment.cs     | 处理从市场获取评论的请求                         |
-| SagaMap.Packets.Client.F - Market.MarketSearch.cs         | 处理从市场搜索物品的请求                         |
-| SagaMap.Packets.Client.F - Market.MarketOwnItem.cs        | 处理客户端发送的市场物品自主交易请求                 |
-| SagaMap.Packets.Client.F - Market.MarketBuyItem.cs        | 处理客户端购买市场物品的请求                       |
-| SagaMap.Packets.Client.F - Market.MarketUpdateComment.cs  | 处理客户端更新市场评论的请求                       |
-| SagaMap.Packets.Client.F - Market.MarketRegister.cs       | 处理客户端注册市场的请求                           |
-| SagaMap.Packets.Client.F - Market.MarketGetMessage.cs     | 处理从市场获取消息的请求                         |
-| SagaMap.Packets.Client.9 - Skill.SetSpecialSkill.cs       | 处理设置特殊技能的请求                           |
-| SagaMap.Packets.Client.9 - Skill.WantSetSpeciality.cs     | 处理客户端发送的设置特殊技能的请求                 |
-| SagaMap.Packets.Client.9 - Skill.SkillCast.cs             | 处理释放技能的请求                               |
-| SagaMap.Packets.Client.9 - Skill.RemoveSpecialSkill.cs    | 处理删除特殊技能的请求                           |
-| SagaMap.Packets.Client.9 - Skill.SkillAddSpecial.cs       | 处理添加特殊技能的请求                           |
-| SagaMap.Packets.Client.9 - Skill.UseOffensiveSkill.cs     | 处理使用攻击技能的请求                           |
-| SagaMap/Packets/Client/9 - Skill/SkillToggle.cs       | 处理客户端技能切换数据包的功能                                 |
-| SagaMap/Packets/Client/9 - Skill/SkillCastCancel.cs   | 处理客户端技能施放取消数据包的功能                             |
-| SagaMap/Packets/Client/9 - Skill/ItemToggle.cs        | 处理客户端道具切换数据包的功能                                 |
-| SagaMap/Packets/Client/1,2 - Login/SendGUID.cs         | 处理客户端GUID发送数据包的功能                                 |
-| SagaMap/Packets/Client/1,2 - Login/SendKey.cs          | 处理客户端密钥发送数据包的功能                                 |
-| SagaMap/Packets/Client/1,2 - Login/SendIdentity.cs     | 处理客户端身份验证数据包的功能                                 |
-| SagaMap/Packets/Client/11 - Screenshot/TakeScreenShot.cs | 处理客户端截屏请求数据包的功能                                 |
-| SagaMap/Packets/Client/C - Mail/GetOutMail.cs          | 处理客户端获取已发送邮件数据包的功能                           |
-| SagaMap/Packets/Client/C - Mail/GetMailItem.cs         | 处理客户端获取邮件物品数据包的功能                             |
-| SagaMap/Packets/Client/C - Mail/MailSend.cs            | 处理客户端发送邮件数据包的功能                                 |
-| SagaMap/Packets/Client/C - Mail/GetInbox.cs            | 处理客户端获取收件箱数据包的功能                               |
-| SagaMap/Packets/Client/C - Mail/GetMail.cs              | 处理客户端获取邮件数据包的功能                                 |
-| SagaMap/Packets/Client/C - Mail/MailCancel.cs           | 处理客户端取消邮件数据包的功能                                 |
-| SagaMap/Packets/Client/C - Mail/MailDelete.cs           | 处理客户端删除邮件数据包的功能                                 |
-| SagaMap/Packets/Client/C - Mail/GetMailZeny.cs          | 处理客户端获取邮件金币数据包的功能                             |
-| SagaMap/Packets/Client/C - Mail/GetOutbox.cs            | 处理客户端获取已发送邮件箱数据包的功能                         |
-| SagaMap.Packets.Client.7 - Quest.QuestRewardChoice.cs | 处理任务奖励选择的客户端数据包。 |
-| SagaMap.Packets.Client.7 - Quest.QuestCompleted.cs | 处理任务完成的客户端数据包。 |
-| SagaMap.Packets.Client.7 - Quest.QuestConfirm.cs | 处理任务确认的客户端数据包。 |
-| SagaMap.Packets.Client.7 - Quest.QuestConfirmCancel.cs | 处理任务确认取消的客户端数据包。 |
-| SagaMap.Packets.Client.7 - Quest.WantQuestGroupList.cs | 处理请求任务组列表的客户端数据包。 |
-| SagaMap.Packets.Client.E - Party.PartyMode.cs | 处理队伍模式设置的客户端数据包。 |
-| SagaMap.Packets.Client.E - Party.InviteCancel.cs | 处理队伍邀请取消的客户端数据包。 |
-| SagaMap.Packets.Client.E - Party.PartyKick.cs | 处理踢出队伍成员的客户端数据包。 |
-| SagaMap.Packets.Client.E - Party.PartyAccept.cs | 处理接受队伍邀请的客户端数据包。 |
-| SagaMap.Packets.Client.E - Party.PartyQuit.cs | 处理离开队伍的客户端数据包。 |
-| SagaMap.Packets.Client.E - Party.PartyInvite.cs | 处理发送队伍邀请的客户端数据包。 |
-| SagaMap.Packets.Client.3 - Map.JobChange.cs | 处理角色职业改变的客户端数据包。 |
-| SagaMap.Packets.Client.3 - Map.DiveUp.cs | 处理升降天空的客户端数据包。 |
-| SagaMap.Packets.Client.3 - Map.SendMapLoaded.cs | 处理地图加载完成的客户端数据包。 |
-| SagaMap.Packets.Client.3 - Map.SendUsePortal.cs | 处理使用传送门的客户端数据包。 |
-| SagaMap.Packets.Client.3 - Map.SendChangeState.cs | 处理状态改变的客户端数据包。 |
-| SagaMap/Packets/Client/3 - Map/SendJump.cs              | 处理客户端发送的跳跃请求                                  |
-| SagaMap/Packets/Client/3 - Map/SendHomePoint.cs         | 处理客户端发送的家点请求                                  |
-| SagaMap/Packets/Client/3 - Map/SendMoveStop.cs          | 处理客户端发送的停止移动请求                              |
-| SagaMap/Packets/Client/3 - Map/SendFall.cs              | 处理客户端发送的下落请求                                  |
-| SagaMap/Packets/Client/3 - Map/JobChangeCosts.cs        | 处理客户端发送的职业变更花费请求                          |
-| SagaMap/Packets/Client/3 - Map/DiveDown.cs              | 处理客户端发送的潜水请求                                  |
-| SagaMap/Packets/Client/3 - Map/SendDemandMapID.cs       | 处理客户端请求连接地图服务器ID的请求                       |
-| SagaMap/Packets/Client/3 - Map/SendYaw.cs               | 处理客户端发送的偏航请求                                  |
-| SagaMap/Packets/Client/3 - Map/SendMoveStart.cs         | 处理客户端发送的开始移动请求                              |
-| SagaMap/Packets/Client/3 - Map/GetStatUpdate.cs         | 处理客户端发送的玩家统计数据更新请求                      |
-| SagaMap/Packets/Client/6 - NPC and Battle/NPCShopSell.cs | 处理客户端发送的NPC商店出售物品请求                        |
-| SagaMap/Packets/Client/6 - NPC and Battle/SupplyExchange.cs | 处理客户端发送的物资交换请求                          |
-| SagaMap/Packets/Client/6 - NPC and Battle/NPCDropList.cs | 处理客户端发送的NPC掉落列表请求                            |
-| SagaMap/Packets/Client/6 - NPC and Battle/LeaveNPC.cs    | 处理客户端发送的离开NPC请求                               |
-| SagaMap/Packets/Client/6 - NPC and Battle/NPCMenu.cs     | 处理客户端发送的与NPC的交互菜单请求                        |
-| SagaMap/Packets/Client/6 - NPC and Battle/DropSelect.cs  | 处理客户端发送的选取掉落物品请求                            |
-| SagaMap/Packets/Client/GetSelectButton.cs | 处理获取选择按钮的操作 |
-| SagaMap/Packets/Client/NPCPersonalRequest.cs | 处理NPC个人请求数据包 |
-| SagaMap/Packets/Client/NPCChat.cs | 处理NPC聊天交互数据包 |
-| SagaMap/Packets/Client/NPCShopBuy.cs | 处理NPC商店购买数据包 |
-| SagaMap/Packets/Client/GetHateInfo.cs | 处理获取敌对信息的操作 |
-| SagaMap/Packets/Client/GetTargetCancel.cs | 处理取消目标选择的操作 |
-| SagaMap/Packets/Client/CorpseCleared.cs | 处理尸体清理操作 |
-| SagaMap/Packets/Client/Warp.cs | 处理传送操作 |
-| SagaMap/Packets/Client/SupplySelect.cs | 处理补给选择操作 |
-| SagaMap/Packets/Client/GetTargetAttribute.cs | 处理获取目标属性的操作 |
-| SagaMap/Packets/Client/WeaponUpgrade.cs | 处理武器升级操作 |
-| SagaMap/Packets/Client/SendWeaponSwitch.cs | 处理发送武器切换的操作 |
-| SagaMap/Packets/Client/DeleteItem.cs | 处理删除物品的操作 |
-| SagaMap/Packets/Client/SortInvList.cs | 处理物品列表排序操作 |
-| SagaMap/Packets/Client/RepaireEquip.cs | 处理修复装备操作 |
-| SagaMap/Packets/Client/MoveItem.cs | 处理移动物品操作 |
-| SagaMap/Packets/Client/5 - Items/UseMap.cs              | 处理客户端发送的使用地图的请求                           |
-| SagaMap/Packets/Client/5 - Items/WeaponAuge.cs           | 处理客户端发送的武器槽位的请求                           |
-| SagaMap/Packets/Client/5 - Items/SendWeaponMove.cs       | 处理客户端发送的移动武器的请求                           |
-| SagaMap/Packets/Client/5 - Items/GetUseDye.cs            | 处理客户端发送的使用染料的请求                           |
-| SagaMap/Packets/Server/ClientKick.cs           | 实现将客户端踢出游戏的功能                           |
-| SagaMap/Packets/Server/GenericPacket.cs        | 实现通用的服务器数据包类                           |
-| SagaMap/Packets/Server/9 - Skills/SendBookList.cs          | 处理服务器发送的技能书列表信息                          |
-| SagaMap/Packets/Server/9 - Skills/SetSpecialSkill.cs      | 处理服务器发送的设置特殊技能的请求                           |
-| SagaMap/Packets/Server/9 - Skills/OffensiveSkill.cs       | 处理服务器发送的攻击技能的请求                           |
-| SagaMap/Packets/Server/9 - Skills/ItemActive.cs            | 处理服务器发送的使用物品的请求                           |
-| SagaMap/Packets/Server/9 - Skills/SpecialSkill.cs         | 处理服务器发送的特殊技能的请求                           |
-| SagaMap/Packets/Server/9 - Skills/SkillAdd.cs             | 处理服务器发送的添加技能的请求                           |
-| SagaMap/Packets/Server/9 - Skills/OffensiveSkillFailed.cs | 处理服务器发送的攻击技能失败的请求                           |
-| SagaMap/Packets/Server/9 - Skills/LivingSkill.cs          | 处理服务器发送的生活技能信息                          |
-| SagaMap/Packets/Server/9 - Skills/SkillCast.cs            | 处理服务器发送的技能施放的请求                           |
-| SagaMap/Packets/Server/9 - Skills/SetSpecialityConfirm.cs | 处理服务器发送的设置特殊技能确认的请求                         |
-| SagaMap/Packets/Server/9 - Skills/RemoveSpecialSkill.cs | 构建移除特殊技能的服务器数据包 |
-| SagaMap/Packets/Server/9 - Skills/SkillEffect.cs | 构建技能效果的服务器数据包 |
-| SagaMap/Packets/Server/9 - Skills/BattleSkill.cs | 构建战斗技能的服务器数据包 |
-| SagaMap/Packets/Server/9 - Skills/SkillToggle.cs | 构建技能开关的服务器数据包 |
-| SagaMap/Packets/Server/9 - Skills/SendSpecialSkills.cs | 构建发送特殊技能的服务器数据包 |
-| SagaMap/Packets/Server/9 - Skills/SkillLearned.cs | 构建发送技能学习信息的服务器数据包 |
-| SagaMap/Packets/Server/9 - Skills/SkillDelete.cs | 构建发送技能删除的服务器数据包 |
-| SagaMap/Packets/Server/9 - Skills/SkillEXP.cs | 构建发送技能经验的服务器数据包 |
-| SagaMap/Packets/Server/9 - Skills/SkillCastCancel.cs | 构建取消技能施放的服务器数据包 |
-| SagaMap/Packets/Server/A - Shortcuts/SendDelShortcut.cs | 构建发送删除快捷方式的服务器数据包 |
-| SagaMap/Packets/Server/A - Shortcuts/SendAddShortcut.cs | 构建发送添加快捷方式的服务器数据包 |
-| SagaMap/Packets/Server/A - Shortcuts/SendShortcutList.cs | 构建发送快捷方式列表的服务器数据包 |
-| SagaMap/Packets/Server/8 - Trade/TradeItemOther.cs | 构建发送交易物品给对方的服务器数据包 |
-| SagaMap/Packets/Server/8 - Trade/TradeItem.cs | 构建发送交易物品的服务器数据包 |
-| SagaMap/Packets/Server/8 - Trade/TradeZeny.cs | 构建发送交易金币的服务器数据包 |
-| SagaMap/Packets/Server/8 - Trade/TradeOther.cs | 处理与交易相关的服务器通信 |
-| SagaMap/Packets/Server/8 - Trade/TradeResult.cs | 处理交易结果的数据包 |
-| SagaMap/Packets/Server/8 - Trade/Trade.cs | 处理交易操作的数据包 |
-| SagaMap/Packets/Server/8 - Trade/TradeZenyOther.cs | 处理交易货币的数据包 |
-| SagaMap/Packets/Server/8 - Trade/TradeCancel.cs | 处理交易取消的数据包 |
-| SagaMap/Packets/Server/8 - Trade/TradeConfirm.cs | 处理交易确认的数据包 |
-| SagaMap/Packets/Server/FF - Misc/Heartbeat.cs | 处理心跳请求的数据包 |
-| SagaMap/Packets/Server/4 - Chat/SendWhisper.cs | 处理发送私聊消息的数据包 |
-| SagaMap/Packets/Server/4 - Chat/SendChat.cs | 处理发送聊天消息的数据包 |
-| SagaMap/Packets/Server/4 - Chat/SendSystemMessage.cs | 处理发送系统消息的数据包 |
-| SagaMap/Packets/Server/7 - Quest/QuestRewardChoice.cs | 处理任务奖励选择的数据包 |
-| SagaMap/Packets/Server/7 - Quest/RemoveQuest.cs | 处理移除任务的数据包 |
-| SagaMap/Packets/Server/7 - Quest/SendQuestList.cs | 处理发送任务列表的数据包 |
-| SagaMap/Packets/Server/7 - Quest/QuestInfo.cs | 处理任务信息的数据包 |
-| SagaMap/Packets/Server/7 - Quest/RemoveNavPoint.cs | 处理移除导航点的数据包 |
-| SagaMap/Packets/Server/7 - Quest/UpdateQuest.cs | 处理更新任务的数据包 |
-| SagaMap/Packets/Server/7 - Quest/SendNavPoint.cs | 处理发送导航点信息的数据包 |
-| SagaMap/Packets/Server/7  - Quest/QuestCompleted.cs | 处理任务完成的数据包 |
-| SagaMap/Packets/Server/7  - Quest/QuestConfirm.cs | 处理确认任务的数据包 |
-| SagaMap/Packets/Server/7  - Quest/QuestNote.cs | 处理任务注释的数据包 |
-| SagaMap/Packets/Server/7  - Quest/QuestCancel.cs | 处理取消任务的数据包 |
-| SagaMap/Packets/Server/7  - Quest/UpdateQuestSubStep.cs | 更新任务子步骤的数据包 |
-| SagaMap/Packets/Server/7  - Quest/NPCNote.cs | 处理NPC注释的数据包 |
-| SagaMap/Packets/Server/1,2 - Login/Identify.cs | 处理登录身份验证的数据包 |
-| SagaMap/Packets/Server/1,2 - Login/AskCRC.cs | 请求CRC校验的数据包 |
-| SagaMap/Packets/Server/1,2 - Login/SendAck.cs | 发送确认包的数据包 |
-| SagaMap/Packets/Server/C - Mailbox/MailDeleteAnswer.cs | 处理邮件删除响应的数据包 |
-| SagaMap/Packets/Server/C - Mailbox/MailArrived.cs | 处理邮件到达通知的数据包 |
-| SagaMap/Packets/Server/C - Mailbox/GetMailItemAnswer.cs | 处理获取邮件物品的响应的数据包 |
-| SagaMap/Packets/Server/C - Mailbox/SendMailData.cs | 发送邮件数据的数据包 |
-| SagaMap/Packets/Server/C - Mailbox/MailSendAnswer.cs | 处理发送邮件响应的数据包 |
-| SagaMap/Packets/Server/C - Mailbox/SendOutMailData.cs | 发送出站邮件数据的数据包 |
-| SagaMap/Packets/Server/C - Mailbox/MailCancelAnswer.cs | 处理邮件取消响应的数据包 |
-| SagaMap/Packets/Server/GetMailZenyAnswer.cs                         | 处理获取邮件金币回复的数据包                            |
-| SagaMap/Packets/Server/MailOutbox.cs                                      | 处理发送邮件的数据包                                       |
-| SagaMap/Packets/Server/MailList.cs                                            | 处理邮件列表的数据包                                         |
-| SagaMap/Packets/Server/PartyMemberPosition.cs                         | 处理队伍成员位置的数据包                                   |
-| SagaMap/Packets/Server/PartyNewMember.cs                             | 处理新加入队伍成员的数据包                               |
-| SagaMap/Packets/Server/SendPartyInviteResult.cs                     | 处理发送组队邀请结果的数据包                           |
-| SagaMap/Packets/Server/PartyMemberHPInfo.cs                        | 处理队伍成员血量信息的数据包                           |
-| SagaMap/Packets/Server/PartyMemberInfo.cs                            | 处理队伍成员信息的数据包                                 |
-| SagaMap/Packets/Server/PartyMemberQuit.cs                            | 处理队伍成员退出的数据包                                 |
-| SagaMap/Packets/Server/SendPartyInfo.cs                                | 处理发送组队信息的数据包                                 |
-| SagaMap/Packets/Server/SendPartyInvite.cs                            | 处理发送组队邀请的数据包                                 |
-| SagaMap/Packets/Server/PartyDismissed.cs                             | 处理队伍解散的数据包                                     |
-| SagaMap/Packets/Server/PartyMemberLoot.cs                           | 处理队伍成员拾取物品的数据包                           |
-| SagaMap/Packets/Server/PartyMemberSPInfo.cs                      | 处理队伍成员特殊能力(SP)信息的数据包             |
-| SagaMap/Packets/Server/MarketStart.cs                                     | 处理市场交易开始的数据包                                 |
-| SagaMap/Packets/Server/MarketSearchResult.cs                         | 处理市场搜索结果的数据包                                 |
-| SagaMap.Packets.Server.11 - Market.MarketDeleteItem.cs    | 处理市场删除物品的数据包                                     |
-| SagaMap.Packets.Server.11 - Market.MarketMessageResult.cs | 处理市场消息结果的数据包                                     |
-| SagaMap.Packets.Server.11 - Market.MarketBuyItem.cs       | 处理市场购买物品的数据包                                     |
-| SagaMap.Packets.Server.11 - Market.MarketRegister.cs      | 处理市场注册的数据包                                         |
-| SagaMap.Packets.Server.11 - Market.MarketMessage.cs       | 处理市场消息的数据包                                         |
-| SagaMap.Packets.Server.11 - Market.MarketOwnItemResult.cs | 处理市场拥有物品结果的数据包                                 |
-| SagaMap.Packets.Server.11 - Market.MarketComment.cs       | 处理市场评论的数据包                                         |
-| SagaMap.Packets.Server.10 - Scenario.ScenarioStepComplete.cs | 处理剧情步骤完成的数据包                                   |
-| SagaMap.Packets.Server.10 - Scenario.ScenarioEventEnd.cs   | 处理剧情事件结束的数据包                                   |
-| SagaMap.Packets.Server.10 - Scenario.InitScenario.cs     | 处理初始化剧情的数据包                                       |
-| SagaMap.Packets.Server.10 - Scenario.ScenarioEvent.cs    | 处理剧情事件的数据包                                         |
-| SagaMap.Packets.Server.3 - Map.JobLevels.cs              | 处理职业等级的数据包                                         |
-| SagaMap.Packets.Server.3 - Map.SendIdent.cs              | 发送地图服务器身份信息的数据包                               |
-| SagaMap.Packets.Server.3 - Map.ActorTeleport.cs          | 处理角色传送的数据包                                         |
-| SagaMap.Packets.Server.3 - Map.ActorPlayerInfo.cs        | 处理角色信息的数据包                                         |
-| SagaMap.Packets.Server.3 - Map.SendTime.cs               | 发送游戏时间和背景音乐的数据包                               |
-| SagaMap/Packets/Server/LevelUp.cs                          | 处理服务器端发送角色升级的数据包      |
-| SagaMap/Packets/Server/CharStatus.cs                       | 处理游戏角色的状态信息               |
-| SagaMap/Packets/Server/UpdateActorYaw.cs                   | 处理角色方向角更新的数据包            |
-| SagaMap/Packets/Server/WideMoveStart.cs                    | 创建角色宽范围移动开始的数据包           |
-| SagaMap/Packets/Server/ActorMoveStart.cs                   | 发送角色移动开始消息的数据包            |
-| SagaMap/Packets/Server/CharExtStatus.cs                    | 设置角色的属性和状态相关信息            |
-| SagaMap/Packets/Server/ActorPCInfo.cs                      | 构建表示角色信息的数据包               |
-| SagaMap/Packets/Server/OtherActorTeleport.cs               | 创建与其他角色传送相关的数据包           |
-| SagaMap/Packets/Server/ActorDelete.cs                      | 创建角色删除的数据包                  |
-| SagaMap/Packets/Server/ActorSelection.cs                   | 发送选定角色的生命值和技能点值的数据包       |
-| SagaMap/Packets/Server/ActorSetEquip.cs                    | 设置角色的装备信息                   |
-| SagaMap/Packets/Server/Dive.cs                             | 发送选中角色的生命值和技能点值的数据包       |
-| SagaMap/Packets/Server/TakeDamage.cs                       | 处理选定角色的生命值和技能点值的数据包       |
-| SagaMap/Packets/Server/BattleStats.cs                      | 构建表示战斗属性的数据包               |
-| SagaMap/Packets/Server/SendStart.cs                        | 发送启动信息的数据包                  |
-| SagaMap/Packets/Server/ChangedJob.cs                       | 处理角色职业变更相关的数据包             |
-| SagaMap/Packets/Server/ActorMoveStop.cs | 创建并设置用于停止角色移动的网络数据包 |
-| SagaMap/Packets/Server/ActorNPCMoveStart.cs | 创建一个用于服务器端的ActorNPCMoveStart数据包 |
-| SagaMap/Packets/Server/ActorChangeState.cs| 创建并设置用于改变角色状态的网络数据包 |
-| SagaMap/Packets/Server/ChangeJobCosts.cs | 创建并设置改变职业花费的网络数据包 |
-| SagaMap/Packets/Server/ShowMapInfo.cs | 创建并设置用于显示地图信息的网络数据包 |
-| SagaMap/Packets/Server/P0315.cs | 创建一个P0315数据包 |
-| SagaMap/Packets/Server/ReturnMapList.cs | 创建并设置用于返回地图列表的网络数据包 |
-| SagaMap/Packets/Server/ChangeJob.cs | 创建一个用于职业改变的网络数据包 |
-| SagaMap/Packets/Server/RegisterBlacklistChar.cs | 创建一个用于将角色添加到黑名单的数据包 |
-| SagaMap/Packets/Server/RefreshBlacklist.cs | 创建一个用于刷新黑名单的数据包 |
-| SagaMap/Packets/Server/UnregisterFriendlistChar.cs | 创建一个用于将角色从好友列表中删除的数据包 |
-| SagaMap/Packets/Server/RegisterFriendlistChar.cs | 创建一个用于将角色添加到好友列表的数据包 |
-| SagaMap/Packets/Server/RefreshFriendlist.cs | 创建一个用于刷新好友列表的数据包 |
-| SagaMap/Packets/Server/UnregisterBlacklistChar.cs | 创建一个用于将角色从黑名单中删除的数据包 |
-| SagaMap/Packets/Server/SendSupplyList.cs | 创建并设置用于发送补给清单的网络数据包 |
-| SagaMap/Packets/Server/SendSupplyResult.cs | 创建一个用于发送补给结果的网络数据包 |
-| SagaMap/Packets/Server/6 - NPC and Battle/SendHateInfo.cs | 发送角色仇恨信息的数据包                                       |
-| SagaMap/Packets/Server/6 - NPC and Battle/NPCLeave.cs | 处理NPC离开时的数据包                                         |
-| SagaMap/Packets/Server/6 - NPC and Battle/SendNpcInventory.cs | 发送NPC物品清单的数据包                                       |
-| SagaMap/Packets/Server/6 - NPC and Battle/SendSupplyMenu.cs | 发送供应菜单数据的数据包                                       |
-| SagaMap/Packets/Server/6 - NPC and Battle/NPCMenu.cs | 处理NPC菜单的数据包                                           |
-| SagaMap/Packets/Server/6 - NPC and Battle/ActorUpdateIcon.cs | 更新角色图标的数据包                                           |
-| SagaMap/Packets/Server/6 - NPC and Battle/ActorNPCInfo.cs | 发送角色或NPC信息的数据包                                     |
-| SagaMap/Packets/Server/6 - NPC and Battle/NPCChat.cs | 处理与NPC对话相关的数据包                                     |
-| SagaMap/Packets/Server/6 - NPC and Battle/ActorItemInfo.cs | 发送角色或NPC物品信息的数据包                                 |
-| SagaMap/Packets/Server/6 - NPC and Battle/SendWarpList.cs | 发送传送列表的数据包                                         |
-| SagaMap/Packets/Server/6 - NPC and Battle/NPCSpeech.cs | 处理NPC Speech相关的数据包                                    |
-| SagaMap/Packets/Server/6 - NPC and Battle/ActorAnimation.cs | 处理角色动画相关的数据包                                     |
-| SagaMap/Packets/Server/5 - Items/MoveReply.cs | 处理服务器回复的移动操作数据包                                 |
-| SagaMap/Packets/Server/5 - Items/SendZeny.cs | 发送金币数据的数据包                                         |
-| SagaMap/Packets/Server/5 - Items/WeaponStone.cs | 处理武器石数据包                                               |
-| SagaMap/Packets/Server/5 - Items/AddItem.cs | 添加物品数据的数据包                                           |
-| SagaMap/Packets/Server/5 - Items/ExchangeAddition.cs | 创建服务器端的交换补充数据包                                                                                      |
-| SagaMap/Packets/Server/5 - Items/NpcShopList.cs | 创建NPC商店物品列表的封包                                                                       |
-| SagaMap/Packets/Server/5 - Items/DeleteItem.cs | 处理删除物品的操作                                                                                    |
-| SagaMap/Packets/Server/5 - Items/WeaponMove.cs | 创建表示武器移动的信息的封包                                                                  |
-| SagaMap/Packets/Server/5 - Items/NPCDropListResult.cs | 发送NPC掉落物品列表的封包                                                                        |
-| SagaMap/Packets/Server/5 - Items/WeaponAdjust.cs | 创建用于调整武器属性的封包                                                                       |
-| SagaMap/Packets/Server/5 - Items/ItemAdjust.cs | 创建用于调整物品属性的封包                                                                         |
-| SagaMap/Packets/Server/5 - Items/UseDyeingItem.cs | 创建用于染色物品的封包                                                                             |
-| SagaMap/Packets/Server/5 - Items/MoveItem.cs | 创建物品移动的封包                                                                                   |
-| SagaMap/Packets/Server/5 - Items/WeaponTypeChange.cs | 创建表示武器类型更改的封包                                                                    |
-| SagaMap/Packets/Server/5 - Items/ListInventory.cs | 创建表示物品清单的封包                                                                              |
-| SagaMap/Packets/Server/5 - Items/ShowMap.cs | 发送地图信息的封包                                                                                     |
-| SagaMap/Packets/Server/5 - Items/WeaponSwitch.cs | 创建表示武器切换的封包                                                                            |
-| SagaMap/Packets/Server/5 - Items/SetInventorySlotCount.cs | 设置物品槽位数量的封包                                                                           |
-| SagaMap/Packets/Server/5 - Items/UpdateItem.cs | 更新物品信息的封包                                                                                   |
-| SagaMap/Packets/Server/5 - Items/WeaponList.cs | 创建表示武器列表的封包                                                                                 |
-| --- | --- |
-| SagaMap/Packets/Server/ListEquipment.cs | 构建发送角色装备列表的数据包 |
-| SagaMap/Packets/Server/DeleteExchangeAddition.cs | 构建发送删除物品交换附加信息的数据包 |
-| SagaMap/Packets/Server/ListWarehouse.cs | 构建发送仓库物品列表的数据包 |
-| SagaMap/Packets/Login/Get/SendGUID.cs | 构建发送GUID的数据包 |
-| SagaMap/Packets/Login/Get/MapPing.cs | 构建发送地图Ping的数据包 |
-| SagaMap/Packets/Login/Get/SendKey.cs | 构建发送密钥的数据包 |
-| SagaMap/Packets/Login/Get/IdentAnswer.cs | 构建发送身份识别响应的数据包 |
-| SagaMap/Packets/Login/Send/Identify.cs | 构建发送身份识别信息的数据包 |
-| SagaMap/Packets/Login/Send/MapPong.cs | 构建发送地图Pong的数据包 |
-| SagaMap/Party/Party.cs | 定义处理Party相关操作的类 |
-| SagaMap/Party/PartyManager.cs | 管理Party对象的类 |
-| SagaMap/Scripting/MapItem.cs | 处理地图物品相关操作的类 |
-| SagaMap/Scripting/Script.cs | 处理脚本相关操作的类 |
-| SagaMap/Scripting/Mob.cs | 处理移动物体相关操作的类 |
-| SagaMap/Scripting/QuestGroup.cs | 处理任务组相关操作的类 |
-| SagaMap/Scripting/Scenario.cs | 处理场景相关操作的类 |
-| SagaMap/Scripting/Ship.cs               | 处理和管理Saga游戏地图服务器客户端的船只相关操作                    |
-| SagaMap/Scripting/QuestElement.cs      | 处理和管理任务元素，包括任务步骤处理和任务的进展等操作               |
-| SagaMap/Scripting/Npc.cs                | 处理和管理NPC角色的相关操作，包括对话、任务和商店等功能                 |
-| SagaMap/Scripting/Mailbox.cs            | 处理和管理邮箱的相关操作，包括发送和接收邮件等功能                     |
-| SagaMap/Scripting/Shop.cs               | 处理和管理商店的相关操作，包括物品购买和出售等功能                      |
-| SagaMap/Network/Client/MapClient.Skill.cs    | 处理客户端的技能相关操作，包括施放技能和使用物品技能等                  |
-| SagaMap/Network/Client/MapClient.Items.cs    | 处理客户端的物品相关操作，包括移动、装备和出售物品等                      |
-| SagaMap/Network/Client/MapClient.Shortcuts.cs | 处理客户端的快捷方式相关操作，包括添加和删除快捷方式等                    |
-| SagaMap/Network/Client/MapClient.Map.cs      | 处理客户端的地图相关操作，包括加载地图和切换地图等功能                    |
-| SagaMap/Network/Client/MapClient.Mail.cs     | 处理客户端的邮件相关操作，包括发送和接收邮件等功能                      |
-| SagaMap/Network/Client/MapClient.Quest.cs    | 处理客户端的任务相关操作，包括任务进度和任务奖励等功能                    |
-| SagaMap/Network/Client/MapClient.NPC.cs      | 处理客户端的NPC相关操作，包括NPC对话和交互等功能                        |
-| SagaMap/Network/Client/MapClient.Login.cs    | 处理客户端的登录和认证相关操作，包括用户登录和登出等功能                  |
-| SagaMap/Network/Client/MapClient.Friendlist.cs | 处理客户端的好友列表相关操作，包括添加和删除好友等功能                    |
-| SagaMap/Network/Client/MapClient.cs        | 管理客户端与服务器之间的通信和状态，包括发送和接收消息等功能               |
-| SagaMap/Network/Client/MapClient.Party.cs   | 处理客户端的组队相关操作，包括队伍邀请和队伍管理等功能                     |
-| SagaMap/Network/Client/MapClient.Trade.cs | 处理角色交易相关功能                                         |
-| SagaMap/Network/Client/MapClient.Chat.cs  | 处理角色聊天功能                                             |
-| SagaMap/Network/Client/MapClient.Market.cs  | 处理角色市场相关功能                                          |
-| SagaMap/Network/LoginServer/LoginSession.cs | 处理登录服务器会话连接与认证功能                                   |
-| SagaMap/Bonus/BonusHandler.cs            | 处理奖励系统相关功能                                            |
-| SagaMap/Bonus/AdditionHandler.cs         | 处理奖励系统附属功能                                            |
-| SagaMap/Skills/SkillInit.cs              | 初始化技能系统                                               |
-| SagaMap/Skills/SkillIDs.cs               | 定义技能ID枚举                                              |
-| SagaMap/Skills/SkillAttack.cs            | 处理技能攻击功能                                              |
-| SagaMap/Skills/CalcHit.cs                | 计算命中率与伤害功能                                             |
-| SagaMap/Skills/SkillFactory.cs           | 技能工厂，管理与处理技能相关的操作                                 |
-| SagaMap/Skills/CalcFlee.cs               | 计算逃跑相关值                                               |
-| SagaMap/Skills/CalcHPSP.cs               | 计算角色的HP和SP                                              |
-| SagaMap/Skills/CalcDef.cs                | 计算角色防御力与魔法防御力                                         |
-| SagaMap/Skills/SkillHandler.cs           | 技能处理器，处理技能相关的操作                                     |
-| SagaMap/Skills/CalcAtk.cs                | 计算角色物理攻击力与魔法攻击力的功能                                   |
-| SagaMap/Skills/Additions/Novice/ShortSwordMastery.cs | 处理剑士技能：短剑精通               |
-| SagaMap/Skills/Additions/Novice/Integritas.cs | 处理新手技能：坚韧                   |
-| SagaMap/Skills/Additions/Recruit/CloseOrderDrill.cs | 处理新兵技能：紧凑阵型训练           |
-| SagaMap/Skills/Additions/Recruit/Designation.cs | 处理新兵技能：指定目标               |
-| SagaMap/Skills/Additions/Recruit/DampRifleMastery.cs | 处理新兵技能：防水步枪精通           |
-| SagaMap/Skills/Additions/Thief/RapidRun.cs | 处理盗贼技能：快速奔跑               |
-| SagaMap/Skills/Additions/Global/DefaultBuff.cs | 处理全局技能附加效果：默认增益        |
-| SagaMap/Skills/Additions/Global/DefaultStance.cs | 处理全局技能附加效果：默认姿态        |
-| SagaMap/Skills/Additions/Global/DefaultPassiveSkill.cs | 处理全局技能附加效果：默认被动技能    |
-| SagaMap/Skills/SkillTypes/Novice/AppealSympathy.cs | 处理新手技能类型：吸引同情力         |
-| SagaMap/Skills/SkillTypes/Novice/InsightStrike.cs | 处理新手技能类型：洞察打击           |
-| SagaMap/Skills/SkillTypes/Novice/ImprovedCombo.cs | 处理新手技能类型：强化连击           |
-| SagaMap/Skills/SkillTypes/Novice/PowerStrike.cs | 处理新手技能类型：强力一击           |
-| SagaMap/Skills/SkillTypes/Novice/ChakraaBreath.cs | 处理新手技能类型：气场吐息           |
-| SagaMap/Skills/SkillTypes/Novice/ActDead.cs | 处理新手技能类型：假装死亡           |
-| SagaMap/Skills/SkillTypes/Novice/QuickBlow.cs | 处理新手技能类型：快速打击           |
-| SagaMap/Skills/SkillTypes/Novice/MartialArts.cs | 处理和管理新手角色的武术技能 |
-| SagaMap/Skills/SkillTypes/Novice/ShortSwordMastery.cs | 处理和管理新手角色的短剑技能 |
-| SagaMap/Skills/SkillTypes/Novice/Integritas.cs | 处理和管理新手角色的诚信技能 |
-| SagaMap/Skills/SkillTypes/Novice/WhiteShortSwordMastery.cs | 处理和管理新手角色的白色短剑技能 |
-| SagaMap/Skills/SkillTypes/Novice/Tension.cs | 处理和管理新手角色的紧张技能 |
-| SagaMap/Skills/SkillTypes/12/OpenBox.cs | 处理和管理打开宝箱的操作 |
-| SagaMap/Skills/SkillTypes/Recruit/PiercingShot.cs | 处理和管理招募角色的穿刺射击技能 |
-| SagaMap/Skills/SkillTypes/Recruit/StrongMind.cs | 处理和管理招募角色的坚强心智技能 |
-| SagaMap/Skills/SkillTypes/Recruit/PredatorFocus.cs | 处理和管理招募角色的猎杀专注技能 |
-| SagaMap/Skills/SkillTypes/Recruit/CloseOrderDrill.cs | 处理和管理招募角色的集结演练技能 |
-| SagaMap/Skills/SkillTypes/Recruit/Tracking.cs | 处理和管理招募角色的追踪技能 |
-| SagaMap/Skills/SkillTypes/Recruit/Designation.cs | 处理和管理招募角色的指派技能 |
-| SagaMap/Skills/SkillTypes/Recruit/BayonetStance.cs | 处理和管理招募角色的刺刀姿态技能 |
-| SagaMap/Skills/SkillTypes/Recruit/FreezingShot.cs | 处理和管理招募角色的冰冻射击技能 |
-| SagaMap/Skills/SkillTypes/Recruit/Disarm.cs | 处理和管理招募角色的解除武装技能 |
-| SagaMap/Skills/SkillTypes/Recruit/LuringShot.cs | 处理和管理招募角色的诱导射击技能 |
-| SagaMap/Skills/SkillTypes/Recruit/RotatingFireShot.cs                               | 处理旋转射击技能的效果                                                                                 |
-| SagaMap/Skills/SkillTypes/Recruit/FocusShot.cs                                      | 处理专注射击技能的效果                                                                                 |
-| SagaMap/Skills/SkillTypes/Recruit/DampRifleMastery.cs                               | 处理阻尼步枪精通技能的效果                                                                              |
-| SagaMap/Skills/SkillTypes/Recruit/FinalBlow.cs                                      | 处理致命一击技能的效果                                                                                 |
-| SagaMap/Skills/SkillTypes/Recruit/FirePractice.cs                                   | 处理火焰实践技能的效果                                                                                 |
-| SagaMap/Skills/SkillTypes/Recruit/PolleoShot.cs                                     | 处理波力射击技能的效果                                                                                 |
-| SagaMap/Skills/SkillTypes/Recruit/AimingShot.cs                                     | 处理瞄准射击技能的效果                                                                                 |
-| SagaMap/Skills/SkillTypes/Recruit/FlinteSlam.cs                                     | 处理打击技能的效果                                                                                    |
-| SagaMap/Skills/SkillTypes/Thief/RapidRun.cs                                       | 处理快速奔跑技能的效果                                                                                 |
-| SagaMap/Skills/SkillTypes/Thief/SharpenedBlades.cs                                | 处理磨刀技能的效果                                                                                    |
-| SagaMap/Skills/SkillTypes/Thief/FatalContract.cs                                  | 处理致命契约技能的效果                                                                                  |
-| SagaMap/Skills/SkillTypes/Thief/StripArmor.cs                                     | 处理剥离护甲技能的效果                                                                                 |
-| SagaMap/Skills/SkillTypes/Thief/ArmorSmash.cs                                     | 处理护甲打击技能的效果                                                                                 |
-| SagaMap/Skills/SkillTypes/Thief/Disguise.cs                                       | 处理伪装技能的效果                                                                                    |
-| SagaMap/Skills/SkillTypes/Thief/VenomCoat.cs                                      | 处理毒液护甲技能的效果                                                                                  |
-| SagaMap/Skills/SkillTypes/Thief/ManhoodBreaker.cs                                 | 处理破男技能的效果                                                                                    |
-| SagaMap/Skills/SkillTypes/Thief/ShadowStep.cs             | 处理和管理盗贼职业的技能类型，实现影步技能                     |
-| SagaMap/Skills/SkillTypes/Swordman/ShieldCharge.cs          | 处理和管理剑士职业的技能类型，实现盾冲技能                     |
-| SagaMap/Skills/SkillTypes/Swordman/Provoke.cs                | 处理和管理剑士职业的技能类型，实现嘲讽技能                     |
-| SagaMap/Skills/SkillTypes/Swordman/MagnumBreak.cs           | 处理和管理剑士职业的技能类型，实现破碎技能                     |
-| SagaMap/Skills/SkillTypes/Swordman/CourageousAssault.cs    | 处理和管理剑士职业的技能类型，实现勇敢的突袭技能               |
-| SagaMap/Skills/SkillTypes/Swordman/ArtOfWarrior.cs         | 处理和管理剑士职业的技能类型，实现战士之道技能                 |
-| SagaMap/Skills/SkillTypes/Swordman/ShieldBlock.cs          | 处理和管理剑士职业的技能类型，实现盾牌格挡技能                 |
-| SagaMap/Skills/SkillTypes/Swordman/DefensiveStance.cs       | 处理和管理剑士职业的技能类型，实现防守姿态技能                 |
-| SagaMap/Skills/SkillTypes/Swordman/ChargeAttack.cs         | 处理和管理剑士职业的技能类型，实现冲锋攻击技能                 |
-| SagaMap/Skills/SkillTypes/Swordman/MockingBlow.cs         | 处理和管理剑士职业的技能类型，实现嘲讽击技能                   |
-| SagaMap/Skills/SkillTypes/Swordman/Poking.cs               | 处理和管理剑士职业的技能类型，实现刺杀技能                     |
-| SagaMap/Skills/SkillTypes/Swordman/LongSwordMastery.cs    | 处理和管理剑士职业的技能类型，实现长剑掌握技能                 |
-| SagaMap/Skills/SkillTypes/Swordman/InternalInjury.cs      | 处理和管理剑士职业的技能类型，实现内伤技能                     |
-| SagaMap/Skills/SkillTypes/Swordman/DefenceMastery.cs      | 处理和管理剑士职业的技能类型，实现防御掌握技能                 |
-| SagaMap/Skills/SkillTypes/Swordman/StrengthenRecovery.cs  | 处理和管理剑士职业的技能类型，实现强化恢复技能                 |
-| SagaMap/Skills/SkillTypes/Swordman/QuickenAttack.cs       | 处理和管理剑士职业的技能类型，实现加速攻击技能                 |
-| SagaMap/Skills/SkillTypes/Global/NormalAttack.cs | 处理和管理普通攻击技能                                     |
-| SagaMap/Skills/SkillTypes/Global/PromiseStone.cs | 处理和管理"PromiseStone"技能                               |
-| SagaMap/Skills/SkillTypes/Enchanter/SinisterStrike.cs | 处理和管理"SinisterStrike"技能                             |
-| SagaMap/Skills/SkillTypes/Enchanter/MentalTraining.cs | 处理和管理"精神训练"技能                                   |
-| SagaMap/Skills/SkillTypes/Enchanter/Prospect.cs | 处理和管理"Prospect"技能                                   |
-| SagaMap/Skills/SkillTypes/Enchanter/FireBall.cs | 处理和管理"FireBall"技能                                   |
-| SagaMap/Skills/SkillTypes/Enchanter/Meditation.cs | 处理和管理"冥想"技能                                       |
-| SagaMap/Skills/SkillTypes/Enchanter/Heal.cs | 处理和管理治疗技能                                         |
-| SagaMap/Skills/SkillTypes/Enchanter/ThornShackler.cs | 处理和管理"ThornShackler"技能                              |
-| SagaMap/Skills/SkillTypes/Enchanter/Training.cs | 处理和管理训练技能                                         |
-| SagaMap/Skills/SkillTypes/Enchanter/IceResistance.cs | 处理和管理冰抗性技能                                       |
-| SagaMap/Skills/SkillTypes/Enchanter/Memorize.cs | 处理和管理"Memorize"技能                                  |
-| SagaMap/Skills/SkillTypes/Enchanter/SoulResistance.cs | 处理和管理灵魂抗性技能                                     |
-| SagaMap/Skills/SkillTypes/Enchanter/SkadiRabies.cs | 处理和管理"SkadiRabies"技能                               |
-| SagaMap/Skills/SkillTypes/Enchanter/LightningResistance.cs | 处理和管理闪电抗性技能                                     |
-| SagaMap/Skills/SkillTypes/Enchanter/WeaponBlessing.cs | 处理和管理武器祝福技能                                     |
-| SagaMap/Skills/SkillTypes/Enchanter/ArmorBlessing.cs       | 处理和管理ArmorBlessing技能                   |
-| SagaMap/Skills/SkillTypes/Enchanter/SummonLightning.cs     | 处理和管理SummonLightning技能                 |
-| SagaMap/Skills/SkillTypes/Enchanter/SwordStickMastery.cs   | 处理和管理SwordStickMastery技能               |
-| SagaMap/Skills/SkillTypes/Enchanter/FireResistance.cs      | 处理和管理FireResistance技能                  |
-| SagaMap/Skills/SkillTypes/Enchanter/IceBolt.cs             | 处理和管理IceBolt技能                         |
-| SagaMap/Skills/SkillTypes/Enchanter/MentalPower.cs         | 处理和管理MentalPower技能                     |
-| SagaMap/Skills/SkillTypes/Enchanter/Nutrition.cs           | 处理和管理Nutrition技能                       |
-| SagaMap/Skills/SkillTypes/Enchanter/FireBolt.cs            | 处理和管理FireBolt技能                        |
-| SagaMap/Skills/SkillTypes/Enchanter/SwordstickStance.cs    | 处理和管理SwordstickStance技能                |
-| SagaMap/Properties/AssemblyInfo.cs                         | 定义程序集的属性信息                          |
-| SagaMap/ActorEventHandlers/Item_EventHandler.cs           | 处理和管理物品事件                            |
-| SagaMap/ActorEventHandlers/PC_EventHandler.cs             | 处理和管理玩家角色事件                        |
-| SagaMap/ActorEventHandlers/NPC_EventHandler.cs            | 处理和管理NPC角色事件                         |
-| SagaMap/Quest/QuestsManager.cs                            | 管理游戏中的任务                              |
-| SagaMap/PC/PC.cs                                         | 处理和管理玩家角色相关的逻辑                  |
-| SagaMap/SagaMap_vs2008.csproj | 一个用于管理和组织Saga游戏中不同职业的技能类型、角色事件和任务的C#控制台应用程序项目。 |
-| SagaMap/SagaMap.csproj        | 一个用于处理与地图相关的操作，包括角色移动、技能施放和任务完成等功能的C#控制台应用程序项目。 |
-
-
-
 
 
 ### SagaScripts
@@ -915,6 +475,471 @@
 | SagaScripts/Scenario/Scenario.cs | 根据地图和角色变化执行不同的逻辑操作，增强了玩家与游戏环境的交互体验。 |
 | SagaScripts/SagaScripts_vs2008.csproj | 构建SagaScripts库项目的一个项目文件。 |
 | SagaScripts/SagaScripts.csproj | 构建SagaScripts库项目的一个项目文件。 |
+
+
+### SagaMap
+| 文件                                    | 功能                                   |
+| ---------------------------------------- | -------------------------------------- |
+| SagaMap/SagaMap_vs2008.csproj | 一个用于管理和组织Saga游戏中不同职业的技能类型、角色事件和任务的C#控制台应用程序项目。 |
+| SagaMap/SagaMap.csproj        | 一个用于处理与地图相关的操作，包括角色移动、技能施放和任务完成等功能的C#控制台应用程序项目。 |
+| SagaMap/Map.cs                          | 定义地图对象及相关属性和行为              |
+| SagaMap/HeightMap.cs                    | 实现处理地图高度数据的功能                |
+| SagaMap/AtCommand.cs                   | 处理各种命令的方法                         |
+| SagaMap/MapServer.cs                    | 跟踪并响应用户登录和操作的地图服务器      |
+| --- | --- |
+| SagaMap/Config/MapConfig.cs           | 读取和设置地图服务器的配置信息              |
+| SagaMap/Config/Config.cs                 | 存储和操作一些配置信息                    |
+| --- | --- |
+| SagaMap/Manager/ExperienceManager.cs | 管理玩家经验值的相关功能                  |
+| SagaMap/Manager/MapManager.cs         | 管理地图对象和相关信息                     |
+| SagaMap/Manager/PortalManager.cs    | 管理传送门对象和相关功能                   |
+| SagaMap/Manager/MobFactory.cs        | 管理怪物对象的生成和相关功能                 |
+| SagaMap/Manager/ScriptManager.cs      | 加载和管理脚本文件的功能                   |
+| SagaMap/Manager/MapClientManager.cs | 管理地图客户端连接和操作                   |
+| --- | --- |
+| SagaMap/Tasks/PCTasks/LPReduction.cs | 处理角色生命力(LP)减少的任务              |
+| SagaMap/Tasks/PCTasks/AutoSave.cs    | 定时自动保存角色数据的任务                |
+| SagaMap/Tasks/PCTasks/PassiveSkillStatus.cs | 管理被动技能状态的任务            |
+| SagaMap/Tasks/PCTasks/Regeneration.cs | 处理角色生命值和体力值的恢复任务           |
+| SagaMap/Tasks/PCTasks/OxygenUsage.cs | 处理玩家角色使用氧气的逻辑 |
+| SagaMap/Tasks/MobTasks/DeleteCorpse.cs | 删除怪物尸体的任务 |
+| SagaMap/Tasks/MobTasks/SpawnOnce.cs | 在指定时间间隔内生成怪物的任务 |
+| SagaMap/Tasks/MobTasks/MobAI.cs | 管理怪物的AI行为的任务 |
+| SagaMap/Tasks/MobTasks/MobAttack.cs | 处理怪物发动攻击的逻辑 |
+| SagaMap/Tasks/MobTasks/SpawnMobs.cs | 生成怪物的任务 |
+| SagaMap/Tasks/MobTasks/Move.cs | 处理角色移动的AI命令 |
+| SagaMap/Tasks/MobTasks/Attack.cs | 处理角色攻击的AI命令 |
+| SagaMap/Tasks/MobTasks/IAICommand.cs | 定义AI命令的通用方法和属性的接口 |
+| SagaMap/Tasks/MobTasks/Chase.cs | 处理角色追捕的AI命令 |
+| SagaMap/Tasks/ScriptingTasks/PotionHeal.cs | 处理角色使用药水恢复的任务 |
+| SagaMap/Tasks/ScriptingTasks/ShipService.cs | 处理船只服务的任务 |
+| SagaMap/Tasks/SystemTasks/DynamicWeather.cs | 控制动态天气的任务 |
+| SagaMap/Tasks/SystemTasks/GameTime.cs | 处理游戏时间逻辑的任务 |
+| SagaMap/Tasks/SystemTasks/CheckHeartbeat.cs | 检查客户端心跳的任务 |
+| --- | --- |
+| SagaMap/Packets/Client/GwLogout.cs | 发送玩家注销到服务器的客户端数据包 |
+| SagaMap/Packets/Client/A - Shortcuts/DelShortcut.cs | 实现删除快捷方式的客户端数据包处理 |
+| SagaMap/Packets/Client/A - Shortcuts/AddShortcut.cs | 实现添加快捷方式的客户端数据包处理 |
+| SagaMap/Packets/Client/8 - Trade/GetTradeListConfirm.cs | 处理客户端发送的交易列表确认信息 |
+| SagaMap/Packets/Client/8 - Trade/GetTradeMoney.cs | 处理客户端发送的交易货币信息 |
+| SagaMap/Packets/Client/8 - Trade/GetTrade.cs | 处理客户端发送的交易请求信息 |
+| SagaMap/Packets/Client/8 - Trade/GetTradeOther.cs | 处理客户端发送的其他交易相关信息 |
+| SagaMap/Packets/Client/8 - Trade/GetTradeCancel.cs | 处理客户端发送的交易取消请求 |
+| SagaMap/Packets/Client/8 - Trade/GetTradeConfirm.cs | 处理客户端发送的交易确认请求 |
+| SagaMap/Packets/Client/8 - Trade/GetTradeItem.cs | 处理客户端发送的交易物品信息 |
+| SagaMap/Packets/Client/FE - Misc/Heartbeat.cs | 处理心跳包的类 |
+| SagaMap/Packets/Client/12 - Friendlist/UnRegisterBlacklistChar.cs | 处理取消黑名单好友请求 |
+| SagaMap/Packets/Client/12 - Friendlist/RegisterBlacklistChar.cs | 处理添加黑名单好友请求 |
+| SagaMap/Packets/Client/12 - Friendlist/RefreshBlacklist.cs | 处理刷新黑名单好友列表请求 |
+| SagaMap/Packets/Client/12 - Friendlist/RegisterFriendlistChar.cs | 处理添加好友请求 |
+| SagaMap/Packets/Client/12 - Friendlist/UnRegisterFriendlistChar.cs | 处理删除好友请求 |
+| SagaMap/Packets/Client/12 - Friendlist/RefreshFriendlist.cs | 处理刷新好友列表请求 |
+| SagaMap.Packets.Client.4 - Chat.GetWhisper.cs             | 处理客户端发送的私聊消息                         |
+| SagaMap.Packets.Client.4 - Chat.GetChat.cs               | 处理客户端发送的聊天消息                         |
+| SagaMap.Packets.Client.F - Market.MarketDeleteItem.cs     | 处理从市场删除物品的请求                         |
+| SagaMap.Packets.Client.F - Market.MarketGetComment.cs     | 处理从市场获取评论的请求                         |
+| SagaMap.Packets.Client.F - Market.MarketSearch.cs         | 处理从市场搜索物品的请求                         |
+| SagaMap.Packets.Client.F - Market.MarketOwnItem.cs        | 处理客户端发送的市场物品自主交易请求                 |
+| SagaMap.Packets.Client.F - Market.MarketBuyItem.cs        | 处理客户端购买市场物品的请求                       |
+| SagaMap.Packets.Client.F - Market.MarketUpdateComment.cs  | 处理客户端更新市场评论的请求                       |
+| SagaMap.Packets.Client.F - Market.MarketRegister.cs       | 处理客户端注册市场的请求                           |
+| SagaMap.Packets.Client.F - Market.MarketGetMessage.cs     | 处理从市场获取消息的请求                         |
+| SagaMap.Packets.Client.9 - Skill.SetSpecialSkill.cs       | 处理设置特殊技能的请求                           |
+| SagaMap.Packets.Client.9 - Skill.WantSetSpeciality.cs     | 处理客户端发送的设置特殊技能的请求                 |
+| SagaMap.Packets.Client.9 - Skill.SkillCast.cs             | 处理释放技能的请求                               |
+| SagaMap.Packets.Client.9 - Skill.RemoveSpecialSkill.cs    | 处理删除特殊技能的请求                           |
+| SagaMap.Packets.Client.9 - Skill.SkillAddSpecial.cs       | 处理添加特殊技能的请求                           |
+| SagaMap.Packets.Client.9 - Skill.UseOffensiveSkill.cs     | 处理使用攻击技能的请求                           |
+| SagaMap/Packets/Client/9 - Skill/SkillToggle.cs       | 处理客户端技能切换数据包的功能                                 |
+| SagaMap/Packets/Client/9 - Skill/SkillCastCancel.cs   | 处理客户端技能施放取消数据包的功能                             |
+| SagaMap/Packets/Client/9 - Skill/ItemToggle.cs        | 处理客户端道具切换数据包的功能                                 |
+| SagaMap/Packets/Client/1,2 - Login/SendGUID.cs         | 处理客户端GUID发送数据包的功能                                 |
+| SagaMap/Packets/Client/1,2 - Login/SendKey.cs          | 处理客户端密钥发送数据包的功能                                 |
+| SagaMap/Packets/Client/1,2 - Login/SendIdentity.cs     | 处理客户端身份验证数据包的功能                                 |
+| SagaMap/Packets/Client/11 - Screenshot/TakeScreenShot.cs | 处理客户端截屏请求数据包的功能                                 |
+| SagaMap/Packets/Client/C - Mail/GetOutMail.cs          | 处理客户端获取已发送邮件数据包的功能                           |
+| SagaMap/Packets/Client/C - Mail/GetMailItem.cs         | 处理客户端获取邮件物品数据包的功能                             |
+| SagaMap/Packets/Client/C - Mail/MailSend.cs            | 处理客户端发送邮件数据包的功能                                 |
+| SagaMap/Packets/Client/C - Mail/GetInbox.cs            | 处理客户端获取收件箱数据包的功能                               |
+| SagaMap/Packets/Client/C - Mail/GetMail.cs              | 处理客户端获取邮件数据包的功能                                 |
+| SagaMap/Packets/Client/C - Mail/MailCancel.cs           | 处理客户端取消邮件数据包的功能                                 |
+| SagaMap/Packets/Client/C - Mail/MailDelete.cs           | 处理客户端删除邮件数据包的功能                                 |
+| SagaMap/Packets/Client/C - Mail/GetMailZeny.cs          | 处理客户端获取邮件金币数据包的功能                             |
+| SagaMap/Packets/Client/C - Mail/GetOutbox.cs            | 处理客户端获取已发送邮件箱数据包的功能                         |
+| SagaMap.Packets.Client.7 - Quest.QuestRewardChoice.cs | 处理任务奖励选择的客户端数据包。 |
+| SagaMap.Packets.Client.7 - Quest.QuestCompleted.cs | 处理任务完成的客户端数据包。 |
+| SagaMap.Packets.Client.7 - Quest.QuestConfirm.cs | 处理任务确认的客户端数据包。 |
+| SagaMap.Packets.Client.7 - Quest.QuestConfirmCancel.cs | 处理任务确认取消的客户端数据包。 |
+| SagaMap.Packets.Client.7 - Quest.WantQuestGroupList.cs | 处理请求任务组列表的客户端数据包。 |
+| SagaMap.Packets.Client.E - Party.PartyMode.cs | 处理队伍模式设置的客户端数据包。 |
+| SagaMap.Packets.Client.E - Party.InviteCancel.cs | 处理队伍邀请取消的客户端数据包。 |
+| SagaMap.Packets.Client.E - Party.PartyKick.cs | 处理踢出队伍成员的客户端数据包。 |
+| SagaMap.Packets.Client.E - Party.PartyAccept.cs | 处理接受队伍邀请的客户端数据包。 |
+| SagaMap.Packets.Client.E - Party.PartyQuit.cs | 处理离开队伍的客户端数据包。 |
+| SagaMap.Packets.Client.E - Party.PartyInvite.cs | 处理发送队伍邀请的客户端数据包。 |
+| SagaMap.Packets.Client.3 - Map.JobChange.cs | 处理角色职业改变的客户端数据包。 |
+| SagaMap.Packets.Client.3 - Map.DiveUp.cs | 处理升降天空的客户端数据包。 |
+| SagaMap.Packets.Client.3 - Map.SendMapLoaded.cs | 处理地图加载完成的客户端数据包。 |
+| SagaMap.Packets.Client.3 - Map.SendUsePortal.cs | 处理使用传送门的客户端数据包。 |
+| SagaMap.Packets.Client.3 - Map.SendChangeState.cs | 处理状态改变的客户端数据包。 |
+| SagaMap/Packets/Client/3 - Map/SendJump.cs              | 处理客户端发送的跳跃请求                                  |
+| SagaMap/Packets/Client/3 - Map/SendHomePoint.cs         | 处理客户端发送的家点请求                                  |
+| SagaMap/Packets/Client/3 - Map/SendMoveStop.cs          | 处理客户端发送的停止移动请求                              |
+| SagaMap/Packets/Client/3 - Map/SendFall.cs              | 处理客户端发送的下落请求                                  |
+| SagaMap/Packets/Client/3 - Map/JobChangeCosts.cs        | 处理客户端发送的职业变更花费请求                          |
+| SagaMap/Packets/Client/3 - Map/DiveDown.cs              | 处理客户端发送的潜水请求                                  |
+| SagaMap/Packets/Client/3 - Map/SendDemandMapID.cs       | 处理客户端请求连接地图服务器ID的请求                       |
+| SagaMap/Packets/Client/3 - Map/SendYaw.cs               | 处理客户端发送的偏航请求                                  |
+| SagaMap/Packets/Client/3 - Map/SendMoveStart.cs         | 处理客户端发送的开始移动请求                              |
+| SagaMap/Packets/Client/3 - Map/GetStatUpdate.cs         | 处理客户端发送的玩家统计数据更新请求                      |
+| SagaMap/Packets/Client/6 - NPC and Battle/NPCShopSell.cs | 处理客户端发送的NPC商店出售物品请求                        |
+| SagaMap/Packets/Client/6 - NPC and Battle/SupplyExchange.cs | 处理客户端发送的物资交换请求                          |
+| SagaMap/Packets/Client/6 - NPC and Battle/NPCDropList.cs | 处理客户端发送的NPC掉落列表请求                            |
+| SagaMap/Packets/Client/6 - NPC and Battle/LeaveNPC.cs    | 处理客户端发送的离开NPC请求                               |
+| SagaMap/Packets/Client/6 - NPC and Battle/NPCMenu.cs     | 处理客户端发送的与NPC的交互菜单请求                        |
+| SagaMap/Packets/Client/6 - NPC and Battle/DropSelect.cs  | 处理客户端发送的选取掉落物品请求                            |
+| SagaMap/Packets/Client/GetSelectButton.cs | 处理获取选择按钮的操作 |
+| SagaMap/Packets/Client/NPCPersonalRequest.cs | 处理NPC个人请求数据包 |
+| SagaMap/Packets/Client/NPCChat.cs | 处理NPC聊天交互数据包 |
+| SagaMap/Packets/Client/NPCShopBuy.cs | 处理NPC商店购买数据包 |
+| SagaMap/Packets/Client/GetHateInfo.cs | 处理获取敌对信息的操作 |
+| SagaMap/Packets/Client/GetTargetCancel.cs | 处理取消目标选择的操作 |
+| SagaMap/Packets/Client/CorpseCleared.cs | 处理尸体清理操作 |
+| SagaMap/Packets/Client/Warp.cs | 处理传送操作 |
+| SagaMap/Packets/Client/SupplySelect.cs | 处理补给选择操作 |
+| SagaMap/Packets/Client/GetTargetAttribute.cs | 处理获取目标属性的操作 |
+| SagaMap/Packets/Client/WeaponUpgrade.cs | 处理武器升级操作 |
+| SagaMap/Packets/Client/SendWeaponSwitch.cs | 处理发送武器切换的操作 |
+| SagaMap/Packets/Client/DeleteItem.cs | 处理删除物品的操作 |
+| SagaMap/Packets/Client/SortInvList.cs | 处理物品列表排序操作 |
+| SagaMap/Packets/Client/RepaireEquip.cs | 处理修复装备操作 |
+| SagaMap/Packets/Client/MoveItem.cs | 处理移动物品操作 |
+| SagaMap/Packets/Client/5 - Items/UseMap.cs              | 处理客户端发送的使用地图的请求                           |
+| SagaMap/Packets/Client/5 - Items/WeaponAuge.cs           | 处理客户端发送的武器槽位的请求                           |
+| SagaMap/Packets/Client/5 - Items/SendWeaponMove.cs       | 处理客户端发送的移动武器的请求                           |
+| SagaMap/Packets/Client/5 - Items/GetUseDye.cs            | 处理客户端发送的使用染料的请求                           |
+| --- | --- |
+| SagaMap/Packets/Server/ClientKick.cs           | 实现将客户端踢出游戏的功能                           |
+| SagaMap/Packets/Server/GenericPacket.cs        | 实现通用的服务器数据包类                           |
+| --- | --- |
+| SagaMap/Packets/Server/9 - Skills/SendBookList.cs          | 处理服务器发送的技能书列表信息                          |
+| SagaMap/Packets/Server/9 - Skills/SetSpecialSkill.cs      | 处理服务器发送的设置特殊技能的请求                           |
+| SagaMap/Packets/Server/9 - Skills/OffensiveSkill.cs       | 处理服务器发送的攻击技能的请求                           |
+| SagaMap/Packets/Server/9 - Skills/ItemActive.cs            | 处理服务器发送的使用物品的请求                           |
+| SagaMap/Packets/Server/9 - Skills/SpecialSkill.cs         | 处理服务器发送的特殊技能的请求                           |
+| SagaMap/Packets/Server/9 - Skills/SkillAdd.cs             | 处理服务器发送的添加技能的请求                           |
+| SagaMap/Packets/Server/9 - Skills/OffensiveSkillFailed.cs | 处理服务器发送的攻击技能失败的请求                           |
+| SagaMap/Packets/Server/9 - Skills/LivingSkill.cs          | 处理服务器发送的生活技能信息                          |
+| SagaMap/Packets/Server/9 - Skills/SkillCast.cs            | 处理服务器发送的技能施放的请求                           |
+| SagaMap/Packets/Server/9 - Skills/SetSpecialityConfirm.cs | 处理服务器发送的设置特殊技能确认的请求                         |
+| SagaMap/Packets/Server/9 - Skills/RemoveSpecialSkill.cs | 构建移除特殊技能的服务器数据包 |
+| SagaMap/Packets/Server/9 - Skills/SkillEffect.cs | 构建技能效果的服务器数据包 |
+| SagaMap/Packets/Server/9 - Skills/BattleSkill.cs | 构建战斗技能的服务器数据包 |
+| SagaMap/Packets/Server/9 - Skills/SkillToggle.cs | 构建技能开关的服务器数据包 |
+| SagaMap/Packets/Server/9 - Skills/SendSpecialSkills.cs | 构建发送特殊技能的服务器数据包 |
+| SagaMap/Packets/Server/9 - Skills/SkillLearned.cs | 构建发送技能学习信息的服务器数据包 |
+| SagaMap/Packets/Server/9 - Skills/SkillDelete.cs | 构建发送技能删除的服务器数据包 |
+| SagaMap/Packets/Server/9 - Skills/SkillEXP.cs | 构建发送技能经验的服务器数据包 |
+| SagaMap/Packets/Server/9 - Skills/SkillCastCancel.cs | 构建取消技能施放的服务器数据包 |
+| SagaMap/Packets/Server/A - Shortcuts/SendDelShortcut.cs | 构建发送删除快捷方式的服务器数据包 |
+| SagaMap/Packets/Server/A - Shortcuts/SendAddShortcut.cs | 构建发送添加快捷方式的服务器数据包 |
+| SagaMap/Packets/Server/A - Shortcuts/SendShortcutList.cs | 构建发送快捷方式列表的服务器数据包 |
+| SagaMap/Packets/Server/8 - Trade/TradeItemOther.cs | 构建发送交易物品给对方的服务器数据包 |
+| SagaMap/Packets/Server/8 - Trade/TradeItem.cs | 构建发送交易物品的服务器数据包 |
+| SagaMap/Packets/Server/8 - Trade/TradeZeny.cs | 构建发送交易金币的服务器数据包 |
+| SagaMap/Packets/Server/8 - Trade/TradeOther.cs | 处理与交易相关的服务器通信 |
+| SagaMap/Packets/Server/8 - Trade/TradeResult.cs | 处理交易结果的数据包 |
+| SagaMap/Packets/Server/8 - Trade/Trade.cs | 处理交易操作的数据包 |
+| SagaMap/Packets/Server/8 - Trade/TradeZenyOther.cs | 处理交易货币的数据包 |
+| SagaMap/Packets/Server/8 - Trade/TradeCancel.cs | 处理交易取消的数据包 |
+| SagaMap/Packets/Server/8 - Trade/TradeConfirm.cs | 处理交易确认的数据包 |
+| SagaMap/Packets/Server/FF - Misc/Heartbeat.cs | 处理心跳请求的数据包 |
+| SagaMap/Packets/Server/4 - Chat/SendWhisper.cs | 处理发送私聊消息的数据包 |
+| SagaMap/Packets/Server/4 - Chat/SendChat.cs | 处理发送聊天消息的数据包 |
+| SagaMap/Packets/Server/4 - Chat/SendSystemMessage.cs | 处理发送系统消息的数据包 |
+| SagaMap/Packets/Server/7 - Quest/QuestRewardChoice.cs | 处理任务奖励选择的数据包 |
+| SagaMap/Packets/Server/7 - Quest/RemoveQuest.cs | 处理移除任务的数据包 |
+| SagaMap/Packets/Server/7 - Quest/SendQuestList.cs | 处理发送任务列表的数据包 |
+| SagaMap/Packets/Server/7 - Quest/QuestInfo.cs | 处理任务信息的数据包 |
+| SagaMap/Packets/Server/7 - Quest/RemoveNavPoint.cs | 处理移除导航点的数据包 |
+| SagaMap/Packets/Server/7 - Quest/UpdateQuest.cs | 处理更新任务的数据包 |
+| SagaMap/Packets/Server/7 - Quest/SendNavPoint.cs | 处理发送导航点信息的数据包 |
+| SagaMap/Packets/Server/7  - Quest/QuestCompleted.cs | 处理任务完成的数据包 |
+| SagaMap/Packets/Server/7  - Quest/QuestConfirm.cs | 处理确认任务的数据包 |
+| SagaMap/Packets/Server/7  - Quest/QuestNote.cs | 处理任务注释的数据包 |
+| SagaMap/Packets/Server/7  - Quest/QuestCancel.cs | 处理取消任务的数据包 |
+| SagaMap/Packets/Server/7  - Quest/UpdateQuestSubStep.cs | 更新任务子步骤的数据包 |
+| SagaMap/Packets/Server/7  - Quest/NPCNote.cs | 处理NPC注释的数据包 |
+| SagaMap/Packets/Server/1,2 - Login/Identify.cs | 处理登录身份验证的数据包 |
+| SagaMap/Packets/Server/1,2 - Login/AskCRC.cs | 请求CRC校验的数据包 |
+| SagaMap/Packets/Server/1,2 - Login/SendAck.cs | 发送确认包的数据包 |
+| SagaMap/Packets/Server/C - Mailbox/MailDeleteAnswer.cs | 处理邮件删除响应的数据包 |
+| SagaMap/Packets/Server/C - Mailbox/MailArrived.cs | 处理邮件到达通知的数据包 |
+| SagaMap/Packets/Server/C - Mailbox/GetMailItemAnswer.cs | 处理获取邮件物品的响应的数据包 |
+| SagaMap/Packets/Server/C - Mailbox/SendMailData.cs | 发送邮件数据的数据包 |
+| SagaMap/Packets/Server/C - Mailbox/MailSendAnswer.cs | 处理发送邮件响应的数据包 |
+| SagaMap/Packets/Server/C - Mailbox/SendOutMailData.cs | 发送出站邮件数据的数据包 |
+| SagaMap/Packets/Server/C - Mailbox/MailCancelAnswer.cs | 处理邮件取消响应的数据包 |
+| SagaMap/Packets/Server/GetMailZenyAnswer.cs                         | 处理获取邮件金币回复的数据包                            |
+| SagaMap/Packets/Server/MailOutbox.cs                                      | 处理发送邮件的数据包                                       |
+| SagaMap/Packets/Server/MailList.cs                                            | 处理邮件列表的数据包                                         |
+| SagaMap/Packets/Server/PartyMemberPosition.cs                         | 处理队伍成员位置的数据包                                   |
+| SagaMap/Packets/Server/PartyNewMember.cs                             | 处理新加入队伍成员的数据包                               |
+| SagaMap/Packets/Server/SendPartyInviteResult.cs                     | 处理发送组队邀请结果的数据包                           |
+| SagaMap/Packets/Server/PartyMemberHPInfo.cs                        | 处理队伍成员血量信息的数据包                           |
+| SagaMap/Packets/Server/PartyMemberInfo.cs                            | 处理队伍成员信息的数据包                                 |
+| SagaMap/Packets/Server/PartyMemberQuit.cs                            | 处理队伍成员退出的数据包                                 |
+| SagaMap/Packets/Server/SendPartyInfo.cs                                | 处理发送组队信息的数据包                                 |
+| SagaMap/Packets/Server/SendPartyInvite.cs                            | 处理发送组队邀请的数据包                                 |
+| SagaMap/Packets/Server/PartyDismissed.cs                             | 处理队伍解散的数据包                                     |
+| SagaMap/Packets/Server/PartyMemberLoot.cs                           | 处理队伍成员拾取物品的数据包                           |
+| SagaMap/Packets/Server/PartyMemberSPInfo.cs                      | 处理队伍成员特殊能力(SP)信息的数据包             |
+| SagaMap/Packets/Server/MarketStart.cs                                     | 处理市场交易开始的数据包                                 |
+| SagaMap/Packets/Server/MarketSearchResult.cs                         | 处理市场搜索结果的数据包                                 |
+| SagaMap.Packets.Server.11 - Market.MarketDeleteItem.cs    | 处理市场删除物品的数据包                                     |
+| SagaMap.Packets.Server.11 - Market.MarketMessageResult.cs | 处理市场消息结果的数据包                                     |
+| SagaMap.Packets.Server.11 - Market.MarketBuyItem.cs       | 处理市场购买物品的数据包                                     |
+| SagaMap.Packets.Server.11 - Market.MarketRegister.cs      | 处理市场注册的数据包                                         |
+| SagaMap.Packets.Server.11 - Market.MarketMessage.cs       | 处理市场消息的数据包                                         |
+| SagaMap.Packets.Server.11 - Market.MarketOwnItemResult.cs | 处理市场拥有物品结果的数据包                                 |
+| SagaMap.Packets.Server.11 - Market.MarketComment.cs       | 处理市场评论的数据包                                         |
+| SagaMap.Packets.Server.10 - Scenario.ScenarioStepComplete.cs | 处理剧情步骤完成的数据包                                   |
+| SagaMap.Packets.Server.10 - Scenario.ScenarioEventEnd.cs   | 处理剧情事件结束的数据包                                   |
+| SagaMap.Packets.Server.10 - Scenario.InitScenario.cs     | 处理初始化剧情的数据包                                       |
+| SagaMap.Packets.Server.10 - Scenario.ScenarioEvent.cs    | 处理剧情事件的数据包                                         |
+| SagaMap.Packets.Server.3 - Map.JobLevels.cs              | 处理职业等级的数据包                                         |
+| SagaMap.Packets.Server.3 - Map.SendIdent.cs              | 发送地图服务器身份信息的数据包                               |
+| SagaMap.Packets.Server.3 - Map.ActorTeleport.cs          | 处理角色传送的数据包                                         |
+| SagaMap.Packets.Server.3 - Map.ActorPlayerInfo.cs        | 处理角色信息的数据包                                         |
+| SagaMap.Packets.Server.3 - Map.SendTime.cs               | 发送游戏时间和背景音乐的数据包                               |
+| SagaMap/Packets/Server/LevelUp.cs                          | 处理服务器端发送角色升级的数据包      |
+| SagaMap/Packets/Server/CharStatus.cs                       | 处理游戏角色的状态信息               |
+| SagaMap/Packets/Server/UpdateActorYaw.cs                   | 处理角色方向角更新的数据包            |
+| SagaMap/Packets/Server/WideMoveStart.cs                    | 创建角色宽范围移动开始的数据包           |
+| SagaMap/Packets/Server/ActorMoveStart.cs                   | 发送角色移动开始消息的数据包            |
+| SagaMap/Packets/Server/CharExtStatus.cs                    | 设置角色的属性和状态相关信息            |
+| SagaMap/Packets/Server/ActorPCInfo.cs                      | 构建表示角色信息的数据包               |
+| SagaMap/Packets/Server/OtherActorTeleport.cs               | 创建与其他角色传送相关的数据包           |
+| SagaMap/Packets/Server/ActorDelete.cs                      | 创建角色删除的数据包                  |
+| SagaMap/Packets/Server/ActorSelection.cs                   | 发送选定角色的生命值和技能点值的数据包       |
+| SagaMap/Packets/Server/ActorSetEquip.cs                    | 设置角色的装备信息                   |
+| SagaMap/Packets/Server/Dive.cs                             | 发送选中角色的生命值和技能点值的数据包       |
+| SagaMap/Packets/Server/TakeDamage.cs                       | 处理选定角色的生命值和技能点值的数据包       |
+| SagaMap/Packets/Server/BattleStats.cs                      | 构建表示战斗属性的数据包               |
+| SagaMap/Packets/Server/SendStart.cs                        | 发送启动信息的数据包                  |
+| SagaMap/Packets/Server/ChangedJob.cs                       | 处理角色职业变更相关的数据包             |
+| SagaMap/Packets/Server/ActorMoveStop.cs | 创建并设置用于停止角色移动的网络数据包 |
+| SagaMap/Packets/Server/ActorNPCMoveStart.cs | 创建一个用于服务器端的ActorNPCMoveStart数据包 |
+| SagaMap/Packets/Server/ActorChangeState.cs| 创建并设置用于改变角色状态的网络数据包 |
+| SagaMap/Packets/Server/ChangeJobCosts.cs | 创建并设置改变职业花费的网络数据包 |
+| SagaMap/Packets/Server/ShowMapInfo.cs | 创建并设置用于显示地图信息的网络数据包 |
+| SagaMap/Packets/Server/P0315.cs | 创建一个P0315数据包 |
+| SagaMap/Packets/Server/ReturnMapList.cs | 创建并设置用于返回地图列表的网络数据包 |
+| SagaMap/Packets/Server/ChangeJob.cs | 创建一个用于职业改变的网络数据包 |
+| SagaMap/Packets/Server/RegisterBlacklistChar.cs | 创建一个用于将角色添加到黑名单的数据包 |
+| SagaMap/Packets/Server/RefreshBlacklist.cs | 创建一个用于刷新黑名单的数据包 |
+| SagaMap/Packets/Server/UnregisterFriendlistChar.cs | 创建一个用于将角色从好友列表中删除的数据包 |
+| SagaMap/Packets/Server/RegisterFriendlistChar.cs | 创建一个用于将角色添加到好友列表的数据包 |
+| SagaMap/Packets/Server/RefreshFriendlist.cs | 创建一个用于刷新好友列表的数据包 |
+| SagaMap/Packets/Server/UnregisterBlacklistChar.cs | 创建一个用于将角色从黑名单中删除的数据包 |
+| SagaMap/Packets/Server/SendSupplyList.cs | 创建并设置用于发送补给清单的网络数据包 |
+| SagaMap/Packets/Server/SendSupplyResult.cs | 创建一个用于发送补给结果的网络数据包 |
+| SagaMap/Packets/Server/6 - NPC and Battle/SendHateInfo.cs | 发送角色仇恨信息的数据包                                       |
+| SagaMap/Packets/Server/6 - NPC and Battle/NPCLeave.cs | 处理NPC离开时的数据包                                         |
+| SagaMap/Packets/Server/6 - NPC and Battle/SendNpcInventory.cs | 发送NPC物品清单的数据包                                       |
+| SagaMap/Packets/Server/6 - NPC and Battle/SendSupplyMenu.cs | 发送供应菜单数据的数据包                                       |
+| SagaMap/Packets/Server/6 - NPC and Battle/NPCMenu.cs | 处理NPC菜单的数据包                                           |
+| SagaMap/Packets/Server/6 - NPC and Battle/ActorUpdateIcon.cs | 更新角色图标的数据包                                           |
+| SagaMap/Packets/Server/6 - NPC and Battle/ActorNPCInfo.cs | 发送角色或NPC信息的数据包                                     |
+| SagaMap/Packets/Server/6 - NPC and Battle/NPCChat.cs | 处理与NPC对话相关的数据包                                     |
+| SagaMap/Packets/Server/6 - NPC and Battle/ActorItemInfo.cs | 发送角色或NPC物品信息的数据包                                 |
+| SagaMap/Packets/Server/6 - NPC and Battle/SendWarpList.cs | 发送传送列表的数据包                                         |
+| SagaMap/Packets/Server/6 - NPC and Battle/NPCSpeech.cs | 处理NPC Speech相关的数据包                                    |
+| SagaMap/Packets/Server/6 - NPC and Battle/ActorAnimation.cs | 处理角色动画相关的数据包                                     |
+| SagaMap/Packets/Server/5 - Items/MoveReply.cs | 处理服务器回复的移动操作数据包                                 |
+| SagaMap/Packets/Server/5 - Items/SendZeny.cs | 发送金币数据的数据包                                         |
+| SagaMap/Packets/Server/5 - Items/WeaponStone.cs | 处理武器石数据包                                               |
+| SagaMap/Packets/Server/5 - Items/AddItem.cs | 添加物品数据的数据包                                           |
+| SagaMap/Packets/Server/5 - Items/ExchangeAddition.cs | 创建服务器端的交换补充数据包                                                                                      |
+| SagaMap/Packets/Server/5 - Items/NpcShopList.cs | 创建NPC商店物品列表的封包                                                                       |
+| SagaMap/Packets/Server/5 - Items/DeleteItem.cs | 处理删除物品的操作                                                                                    |
+| SagaMap/Packets/Server/5 - Items/WeaponMove.cs | 创建表示武器移动的信息的封包                                                                  |
+| SagaMap/Packets/Server/5 - Items/NPCDropListResult.cs | 发送NPC掉落物品列表的封包                                                                        |
+| SagaMap/Packets/Server/5 - Items/WeaponAdjust.cs | 创建用于调整武器属性的封包                                                                       |
+| SagaMap/Packets/Server/5 - Items/ItemAdjust.cs | 创建用于调整物品属性的封包                                                                         |
+| SagaMap/Packets/Server/5 - Items/UseDyeingItem.cs | 创建用于染色物品的封包                                                                             |
+| SagaMap/Packets/Server/5 - Items/MoveItem.cs | 创建物品移动的封包                                                                                   |
+| SagaMap/Packets/Server/5 - Items/WeaponTypeChange.cs | 创建表示武器类型更改的封包                                                                    |
+| SagaMap/Packets/Server/5 - Items/ListInventory.cs | 创建表示物品清单的封包                                                                              |
+| SagaMap/Packets/Server/5 - Items/ShowMap.cs | 发送地图信息的封包                                                                                     |
+| SagaMap/Packets/Server/5 - Items/WeaponSwitch.cs | 创建表示武器切换的封包                                                                            |
+| SagaMap/Packets/Server/5 - Items/SetInventorySlotCount.cs | 设置物品槽位数量的封包                                                                           |
+| SagaMap/Packets/Server/5 - Items/UpdateItem.cs | 更新物品信息的封包                                                                                   |
+| SagaMap/Packets/Server/5 - Items/WeaponList.cs | 创建表示武器列表的封包                                                                                 |
+| --- | --- |
+| SagaMap/Packets/Server/ListEquipment.cs | 构建发送角色装备列表的数据包 |
+| SagaMap/Packets/Server/DeleteExchangeAddition.cs | 构建发送删除物品交换附加信息的数据包 |
+| SagaMap/Packets/Server/ListWarehouse.cs | 构建发送仓库物品列表的数据包 |
+| --- | --- |
+| SagaMap/Packets/Login/Get/SendGUID.cs | 构建发送GUID的数据包 |
+| SagaMap/Packets/Login/Get/MapPing.cs | 构建发送地图Ping的数据包 |
+| SagaMap/Packets/Login/Get/SendKey.cs | 构建发送密钥的数据包 |
+| SagaMap/Packets/Login/Get/IdentAnswer.cs | 构建发送身份识别响应的数据包 |
+| SagaMap/Packets/Login/Send/Identify.cs | 构建发送身份识别信息的数据包 |
+| SagaMap/Packets/Login/Send/MapPong.cs | 构建发送地图Pong的数据包 |
+| --- | --- |
+| SagaMap/Party/Party.cs | 定义处理Party相关操作的类 |
+| SagaMap/Party/PartyManager.cs | 管理Party对象的类 |
+| --- | --- |
+| SagaMap/Scripting/MapItem.cs | 处理地图物品相关操作的类 |
+| SagaMap/Scripting/Script.cs | 处理脚本相关操作的类 |
+| SagaMap/Scripting/Mob.cs | 处理移动物体相关操作的类 |
+| SagaMap/Scripting/QuestGroup.cs | 处理任务组相关操作的类 |
+| SagaMap/Scripting/Scenario.cs | 处理场景相关操作的类 |
+| SagaMap/Scripting/Ship.cs               | 处理和管理Saga游戏地图服务器客户端的船只相关操作                    |
+| SagaMap/Scripting/QuestElement.cs      | 处理和管理任务元素，包括任务步骤处理和任务的进展等操作               |
+| SagaMap/Scripting/Npc.cs                | 处理和管理NPC角色的相关操作，包括对话、任务和商店等功能                 |
+| SagaMap/Scripting/Mailbox.cs            | 处理和管理邮箱的相关操作，包括发送和接收邮件等功能                     |
+| SagaMap/Scripting/Shop.cs               | 处理和管理商店的相关操作，包括物品购买和出售等功能                      |
+| --- | --- |
+| SagaMap/Network/Client/MapClient.Skill.cs    | 处理客户端的技能相关操作，包括施放技能和使用物品技能等                  |
+| SagaMap/Network/Client/MapClient.Items.cs    | 处理客户端的物品相关操作，包括移动、装备和出售物品等                      |
+| SagaMap/Network/Client/MapClient.Shortcuts.cs | 处理客户端的快捷方式相关操作，包括添加和删除快捷方式等                    |
+| SagaMap/Network/Client/MapClient.Map.cs      | 处理客户端的地图相关操作，包括加载地图和切换地图等功能                    |
+| SagaMap/Network/Client/MapClient.Mail.cs     | 处理客户端的邮件相关操作，包括发送和接收邮件等功能                      |
+| SagaMap/Network/Client/MapClient.Quest.cs    | 处理客户端的任务相关操作，包括任务进度和任务奖励等功能                    |
+| SagaMap/Network/Client/MapClient.NPC.cs      | 处理客户端的NPC相关操作，包括NPC对话和交互等功能                        |
+| SagaMap/Network/Client/MapClient.Login.cs    | 处理客户端的登录和认证相关操作，包括用户登录和登出等功能                  |
+| SagaMap/Network/Client/MapClient.Friendlist.cs | 处理客户端的好友列表相关操作，包括添加和删除好友等功能                    |
+| SagaMap/Network/Client/MapClient.cs        | 管理客户端与服务器之间的通信和状态，包括发送和接收消息等功能               |
+| SagaMap/Network/Client/MapClient.Party.cs   | 处理客户端的组队相关操作，包括队伍邀请和队伍管理等功能                     |
+| SagaMap/Network/Client/MapClient.Trade.cs | 处理角色交易相关功能                                         |
+| SagaMap/Network/Client/MapClient.Chat.cs  | 处理角色聊天功能                                             |
+| SagaMap/Network/Client/MapClient.Market.cs  | 处理角色市场相关功能                                          |
+| --- | --- |
+| SagaMap/Network/LoginServer/LoginSession.cs | 处理登录服务器会话连接与认证功能                                   |
+| SagaMap/Bonus/BonusHandler.cs            | 处理奖励系统相关功能                                            |
+| SagaMap/Bonus/AdditionHandler.cs         | 处理奖励系统附属功能                                            |
+| --- | --- |
+| SagaMap/Skills/SkillInit.cs              | 初始化技能系统                                               |
+| SagaMap/Skills/SkillIDs.cs               | 定义技能ID枚举                                              |
+| SagaMap/Skills/SkillAttack.cs            | 处理技能攻击功能                                              |
+| SagaMap/Skills/CalcHit.cs                | 计算命中率与伤害功能                                             |
+| SagaMap/Skills/SkillFactory.cs           | 技能工厂，管理与处理技能相关的操作                                 |
+| SagaMap/Skills/CalcFlee.cs               | 计算逃跑相关值                                               |
+| SagaMap/Skills/CalcHPSP.cs               | 计算角色的HP和SP                                              |
+| SagaMap/Skills/CalcDef.cs                | 计算角色防御力与魔法防御力                                         |
+| SagaMap/Skills/SkillHandler.cs           | 技能处理器，处理技能相关的操作                                     |
+| SagaMap/Skills/CalcAtk.cs                | 计算角色物理攻击力与魔法攻击力的功能                                   |
+| --- | --- |
+| SagaMap/Skills/Additions/Novice/ShortSwordMastery.cs | 处理剑士技能：短剑精通               |
+| SagaMap/Skills/Additions/Novice/Integritas.cs | 处理新手技能：坚韧                   |
+| --- | --- |
+| SagaMap/Skills/Additions/Recruit/CloseOrderDrill.cs | 处理新兵技能：紧凑阵型训练           |
+| SagaMap/Skills/Additions/Recruit/Designation.cs | 处理新兵技能：指定目标               |
+| SagaMap/Skills/Additions/Recruit/DampRifleMastery.cs | 处理新兵技能：防水步枪精通           |
+| --- | --- |
+| SagaMap/Skills/Additions/Thief/RapidRun.cs | 处理盗贼技能：快速奔跑               |
+| --- | --- |
+| SagaMap/Skills/Additions/Global/DefaultBuff.cs | 处理全局技能附加效果：默认增益        |
+| SagaMap/Skills/Additions/Global/DefaultStance.cs | 处理全局技能附加效果：默认姿态        |
+| SagaMap/Skills/Additions/Global/DefaultPassiveSkill.cs | 处理全局技能附加效果：默认被动技能    |
+| --- | --- |
+| SagaMap/Skills/SkillTypes/12/OpenBox.cs | 处理和管理打开宝箱的操作 |
+| --- | --- |
+| SagaMap/Skills/SkillTypes/Global/NormalAttack.cs | 处理和管理普通攻击技能                                     |
+| SagaMap/Skills/SkillTypes/Global/PromiseStone.cs | 处理和管理"PromiseStone"技能                               |
+| --初心者- | --- |
+| SagaMap/Skills/SkillTypes/Novice/AppealSympathy.cs | 处理新手技能类型：吸引同情力         |
+| SagaMap/Skills/SkillTypes/Novice/InsightStrike.cs | 处理新手技能类型：洞察打击           |
+| SagaMap/Skills/SkillTypes/Novice/ImprovedCombo.cs | 处理新手技能类型：强化连击           |
+| SagaMap/Skills/SkillTypes/Novice/PowerStrike.cs | 处理新手技能类型：强力一击           |
+| SagaMap/Skills/SkillTypes/Novice/ChakraaBreath.cs | 处理新手技能类型：气场吐息           |
+| SagaMap/Skills/SkillTypes/Novice/ActDead.cs | 处理新手技能类型：假装死亡           |
+| SagaMap/Skills/SkillTypes/Novice/QuickBlow.cs | 处理新手技能类型：快速打击           |
+| SagaMap/Skills/SkillTypes/Novice/MartialArts.cs | 处理和管理新手角色的武术技能 |
+| SagaMap/Skills/SkillTypes/Novice/ShortSwordMastery.cs | 处理和管理新手角色的短剑技能 |
+| SagaMap/Skills/SkillTypes/Novice/Integritas.cs | 处理和管理新手角色的诚信技能 |
+| SagaMap/Skills/SkillTypes/Novice/WhiteShortSwordMastery.cs | 处理和管理新手角色的白色短剑技能 |
+| SagaMap/Skills/SkillTypes/Novice/Tension.cs | 处理和管理新手角色的紧张技能 |
+| --士兵- | --- |
+| SagaMap/Skills/SkillTypes/Recruit/PiercingShot.cs | 处理和管理招募角色的穿刺射击技能 |
+| SagaMap/Skills/SkillTypes/Recruit/StrongMind.cs | 处理和管理招募角色的坚强心智技能 |
+| SagaMap/Skills/SkillTypes/Recruit/PredatorFocus.cs | 处理和管理招募角色的猎杀专注技能 |
+| SagaMap/Skills/SkillTypes/Recruit/CloseOrderDrill.cs | 处理和管理招募角色的集结演练技能 |
+| SagaMap/Skills/SkillTypes/Recruit/Tracking.cs | 处理和管理招募角色的追踪技能 |
+| SagaMap/Skills/SkillTypes/Recruit/Designation.cs | 处理和管理招募角色的指派技能 |
+| SagaMap/Skills/SkillTypes/Recruit/BayonetStance.cs | 处理和管理招募角色的刺刀姿态技能 |
+| SagaMap/Skills/SkillTypes/Recruit/FreezingShot.cs | 处理和管理招募角色的冰冻射击技能 |
+| SagaMap/Skills/SkillTypes/Recruit/Disarm.cs | 处理和管理招募角色的解除武装技能 |
+| SagaMap/Skills/SkillTypes/Recruit/LuringShot.cs | 处理和管理招募角色的诱导射击技能 |
+| SagaMap/Skills/SkillTypes/Recruit/RotatingFireShot.cs                               | 处理旋转射击技能的效果                                                                                 |
+| SagaMap/Skills/SkillTypes/Recruit/FocusShot.cs                                      | 处理专注射击技能的效果                                                                                 |
+| SagaMap/Skills/SkillTypes/Recruit/DampRifleMastery.cs                               | 处理阻尼步枪精通技能的效果                                                                              |
+| SagaMap/Skills/SkillTypes/Recruit/FinalBlow.cs                                      | 处理致命一击技能的效果                                                                                 |
+| SagaMap/Skills/SkillTypes/Recruit/FirePractice.cs                                   | 处理火焰实践技能的效果                                                                                 |
+| SagaMap/Skills/SkillTypes/Recruit/PolleoShot.cs                                     | 处理波力射击技能的效果                                                                                 |
+| SagaMap/Skills/SkillTypes/Recruit/AimingShot.cs                                     | 处理瞄准射击技能的效果                                                                                 |
+| SagaMap/Skills/SkillTypes/Recruit/FlinteSlam.cs                                     | 处理打击技能的效果                                                                                    |
+| --盗贼- | --- |
+| SagaMap/Skills/SkillTypes/Thief/RapidRun.cs                                       | 处理快速奔跑技能的效果                                                                                 |
+| SagaMap/Skills/SkillTypes/Thief/SharpenedBlades.cs                                | 处理磨刀技能的效果                                                                                    |
+| SagaMap/Skills/SkillTypes/Thief/FatalContract.cs                                  | 处理致命契约技能的效果                                                                                  |
+| SagaMap/Skills/SkillTypes/Thief/StripArmor.cs                                     | 处理剥离护甲技能的效果                                                                                 |
+| SagaMap/Skills/SkillTypes/Thief/ArmorSmash.cs                                     | 处理护甲打击技能的效果                                                                                 |
+| SagaMap/Skills/SkillTypes/Thief/Disguise.cs                                       | 处理伪装技能的效果                                                                                    |
+| SagaMap/Skills/SkillTypes/Thief/VenomCoat.cs                                      | 处理毒液护甲技能的效果                                                                                  |
+| SagaMap/Skills/SkillTypes/Thief/ManhoodBreaker.cs                                 | 处理破男技能的效果                                                                                    |
+| SagaMap/Skills/SkillTypes/Thief/ShadowStep.cs             | 处理和管理盗贼职业的技能类型，实现影步技能                     |
+| --剑士- | --- |
+| SagaMap/Skills/SkillTypes/Swordman/ShieldCharge.cs          | 处理和管理剑士职业的技能类型，实现盾冲技能                     |
+| SagaMap/Skills/SkillTypes/Swordman/Provoke.cs                | 处理和管理剑士职业的技能类型，实现嘲讽技能                     |
+| SagaMap/Skills/SkillTypes/Swordman/MagnumBreak.cs           | 处理和管理剑士职业的技能类型，实现破碎技能                     |
+| SagaMap/Skills/SkillTypes/Swordman/CourageousAssault.cs    | 处理和管理剑士职业的技能类型，实现勇敢的突袭技能               |
+| SagaMap/Skills/SkillTypes/Swordman/ArtOfWarrior.cs         | 处理和管理剑士职业的技能类型，实现战士之道技能                 |
+| SagaMap/Skills/SkillTypes/Swordman/ShieldBlock.cs          | 处理和管理剑士职业的技能类型，实现盾牌格挡技能                 |
+| SagaMap/Skills/SkillTypes/Swordman/DefensiveStance.cs       | 处理和管理剑士职业的技能类型，实现防守姿态技能                 |
+| SagaMap/Skills/SkillTypes/Swordman/ChargeAttack.cs         | 处理和管理剑士职业的技能类型，实现冲锋攻击技能                 |
+| SagaMap/Skills/SkillTypes/Swordman/MockingBlow.cs         | 处理和管理剑士职业的技能类型，实现嘲讽击技能                   |
+| SagaMap/Skills/SkillTypes/Swordman/Poking.cs               | 处理和管理剑士职业的技能类型，实现刺杀技能                     |
+| SagaMap/Skills/SkillTypes/Swordman/LongSwordMastery.cs    | 处理和管理剑士职业的技能类型，实现长剑掌握技能                 |
+| SagaMap/Skills/SkillTypes/Swordman/InternalInjury.cs      | 处理和管理剑士职业的技能类型，实现内伤技能                     |
+| SagaMap/Skills/SkillTypes/Swordman/DefenceMastery.cs      | 处理和管理剑士职业的技能类型，实现防御掌握技能                 |
+| SagaMap/Skills/SkillTypes/Swordman/StrengthenRecovery.cs  | 处理和管理剑士职业的技能类型，实现强化恢复技能                 |
+| SagaMap/Skills/SkillTypes/Swordman/QuickenAttack.cs       | 处理和管理剑士职业的技能类型，实现加速攻击技能                 |
+| --魔法师- | --- |
+| SagaMap/Skills/SkillTypes/Enchanter/SinisterStrike.cs | 处理和管理"SinisterStrike"技能                             |
+| SagaMap/Skills/SkillTypes/Enchanter/MentalTraining.cs | 处理和管理"精神训练"技能                                   |
+| SagaMap/Skills/SkillTypes/Enchanter/Prospect.cs | 处理和管理"Prospect"技能                                   |
+| SagaMap/Skills/SkillTypes/Enchanter/FireBall.cs | 处理和管理"FireBall"技能                                   |
+| SagaMap/Skills/SkillTypes/Enchanter/Meditation.cs | 处理和管理"冥想"技能                                       |
+| SagaMap/Skills/SkillTypes/Enchanter/Heal.cs | 处理和管理治疗技能                                         |
+| SagaMap/Skills/SkillTypes/Enchanter/ThornShackler.cs | 处理和管理"ThornShackler"技能                              |
+| SagaMap/Skills/SkillTypes/Enchanter/Training.cs | 处理和管理训练技能                                         |
+| SagaMap/Skills/SkillTypes/Enchanter/IceResistance.cs | 处理和管理冰抗性技能                                       |
+| SagaMap/Skills/SkillTypes/Enchanter/Memorize.cs | 处理和管理"Memorize"技能                                  |
+| SagaMap/Skills/SkillTypes/Enchanter/SoulResistance.cs | 处理和管理灵魂抗性技能                                     |
+| SagaMap/Skills/SkillTypes/Enchanter/SkadiRabies.cs | 处理和管理"SkadiRabies"技能                               |
+| SagaMap/Skills/SkillTypes/Enchanter/LightningResistance.cs | 处理和管理闪电抗性技能                                     |
+| SagaMap/Skills/SkillTypes/Enchanter/WeaponBlessing.cs | 处理和管理武器祝福技能                                     |
+| SagaMap/Skills/SkillTypes/Enchanter/ArmorBlessing.cs       | 处理和管理ArmorBlessing技能                   |
+| SagaMap/Skills/SkillTypes/Enchanter/SummonLightning.cs     | 处理和管理SummonLightning技能                 |
+| SagaMap/Skills/SkillTypes/Enchanter/SwordStickMastery.cs   | 处理和管理SwordStickMastery技能               |
+| SagaMap/Skills/SkillTypes/Enchanter/FireResistance.cs      | 处理和管理FireResistance技能                  |
+| SagaMap/Skills/SkillTypes/Enchanter/IceBolt.cs             | 处理和管理IceBolt技能                         |
+| SagaMap/Skills/SkillTypes/Enchanter/MentalPower.cs         | 处理和管理MentalPower技能                     |
+| SagaMap/Skills/SkillTypes/Enchanter/Nutrition.cs           | 处理和管理Nutrition技能                       |
+| SagaMap/Skills/SkillTypes/Enchanter/FireBolt.cs            | 处理和管理FireBolt技能                        |
+| SagaMap/Skills/SkillTypes/Enchanter/SwordstickStance.cs    | 处理和管理SwordstickStance技能                |
+| --- | --- |
+| SagaMap/Properties/AssemblyInfo.cs                         | 定义程序集的属性信息                          |
+| SagaMap/ActorEventHandlers/Item_EventHandler.cs           | 处理和管理物品事件                            |
+| SagaMap/ActorEventHandlers/PC_EventHandler.cs             | 处理和管理玩家角色事件                        |
+| SagaMap/ActorEventHandlers/NPC_EventHandler.cs            | 处理和管理NPC角色事件                         |
+| SagaMap/Quest/QuestsManager.cs                            | 管理游戏中的任务                              |
+| SagaMap/PC/PC.cs                                         | 处理和管理玩家角色相关的逻辑                  |
+
+
 
 
 
