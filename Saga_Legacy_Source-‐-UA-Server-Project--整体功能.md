@@ -832,36 +832,36 @@
 | SagaMap/Skills/SkillHandler.cs           | 技能处理器，处理技能相关的操作                                     |
 | SagaMap/Skills/CalcAtk.cs                | 计算角色物理攻击力与魔法攻击力的功能                                   |
 | --- | --- |
-| SagaMap/Skills/Additions/Novice/ShortSwordMastery.cs | 处理剑士技能：短剑精通               |
-| SagaMap/Skills/Additions/Novice/Integritas.cs | 处理新手技能：坚韧                   |
-| --- | --- |
-| SagaMap/Skills/Additions/Recruit/CloseOrderDrill.cs | 处理新兵技能：紧凑阵型训练           |
-| SagaMap/Skills/Additions/Recruit/Designation.cs | 处理新兵技能：指定目标               |
-| SagaMap/Skills/Additions/Recruit/DampRifleMastery.cs | 处理新兵技能：防水步枪精通           |
-| --- | --- |
-| SagaMap/Skills/Additions/Thief/RapidRun.cs | 处理盗贼技能：快速奔跑               |
-| --- | --- |
 | SagaMap/Skills/Additions/Global/DefaultBuff.cs | 处理全局技能附加效果：默认增益        |
 | SagaMap/Skills/Additions/Global/DefaultStance.cs | 处理全局技能附加效果：默认姿态        |
 | SagaMap/Skills/Additions/Global/DefaultPassiveSkill.cs | 处理全局技能附加效果：默认被动技能    |
+| --- | --- |
+| SagaMap/Skills/Additions/Novice/ShortSwordMastery.cs | 处理剑士技能：短剑精通               |
+| SagaMap/Skills/Additions/Novice/Integritas.cs | 处理初心者技能：坚韧                   |
+| --士兵- | --- |
+| SagaMap/Skills/Additions/Recruit/CloseOrderDrill.cs | 处理士兵技能：紧凑阵型训练           |
+| SagaMap/Skills/Additions/Recruit/Designation.cs | 处理士兵技能：指定目标               |
+| SagaMap/Skills/Additions/Recruit/DampRifleMastery.cs | 处理士兵技能：防水步枪精通           |
+| --- | --- |
+| SagaMap/Skills/Additions/Thief/RapidRun.cs | 处理盗贼技能：快速奔跑               |
 | --- | --- |
 | SagaMap/Skills/SkillTypes/12/OpenBox.cs | 处理和管理打开宝箱的操作 |
 | --- | --- |
 | SagaMap/Skills/SkillTypes/Global/NormalAttack.cs | 处理和管理普通攻击技能                                     |
 | SagaMap/Skills/SkillTypes/Global/PromiseStone.cs | 处理和管理"PromiseStone"技能                               |
 | --初心者- | --- |
-| SagaMap/Skills/SkillTypes/Novice/AppealSympathy.cs | 处理新手技能类型：吸引同情力         |
-| SagaMap/Skills/SkillTypes/Novice/InsightStrike.cs | 处理新手技能类型：洞察打击           |
-| SagaMap/Skills/SkillTypes/Novice/ImprovedCombo.cs | 处理新手技能类型：强化连击           |
-| SagaMap/Skills/SkillTypes/Novice/PowerStrike.cs | 处理新手技能类型：强力一击           |
-| SagaMap/Skills/SkillTypes/Novice/ChakraaBreath.cs | 处理新手技能类型：气场吐息           |
-| SagaMap/Skills/SkillTypes/Novice/ActDead.cs | 处理新手技能类型：假装死亡           |
-| SagaMap/Skills/SkillTypes/Novice/QuickBlow.cs | 处理新手技能类型：快速打击           |
-| SagaMap/Skills/SkillTypes/Novice/MartialArts.cs | 处理和管理新手角色的武术技能 |
-| SagaMap/Skills/SkillTypes/Novice/ShortSwordMastery.cs | 处理和管理新手角色的短剑技能 |
-| SagaMap/Skills/SkillTypes/Novice/Integritas.cs | 处理和管理新手角色的诚信技能 |
-| SagaMap/Skills/SkillTypes/Novice/WhiteShortSwordMastery.cs | 处理和管理新手角色的白色短剑技能 |
-| SagaMap/Skills/SkillTypes/Novice/Tension.cs | 处理和管理新手角色的紧张技能 |
+| SagaMap/Skills/SkillTypes/Novice/AppealSympathy.cs | 处理初心者技能类型：吸引同情力         |
+| SagaMap/Skills/SkillTypes/Novice/InsightStrike.cs | 处理初心者技能类型：洞察打击           |
+| SagaMap/Skills/SkillTypes/Novice/ImprovedCombo.cs | 处理初心者技能类型：强化连击           |
+| SagaMap/Skills/SkillTypes/Novice/PowerStrike.cs | 处理初心者技能类型：强力一击           |
+| SagaMap/Skills/SkillTypes/Novice/ChakraaBreath.cs | 处理初心者技能类型：气场吐息           |
+| SagaMap/Skills/SkillTypes/Novice/ActDead.cs | 处理初心者技能类型：假装死亡           |
+| SagaMap/Skills/SkillTypes/Novice/QuickBlow.cs | 处理初心者技能类型：快速打击           |
+| SagaMap/Skills/SkillTypes/Novice/MartialArts.cs | 处理和管理初心者角色的武术技能 |
+| SagaMap/Skills/SkillTypes/Novice/ShortSwordMastery.cs | 处理和管理初心者角色的短剑技能 |
+| SagaMap/Skills/SkillTypes/Novice/Integritas.cs | 处理和管理初心者角色的诚信技能 |
+| SagaMap/Skills/SkillTypes/Novice/WhiteShortSwordMastery.cs | 处理和管理初心者角色的白色短剑技能 |
+| SagaMap/Skills/SkillTypes/Novice/Tension.cs | 处理和管理初心者角色的紧张技能 |
 | --士兵- | --- |
 | SagaMap/Skills/SkillTypes/Recruit/PiercingShot.cs | 处理和管理招募角色的穿刺射击技能 |
 | SagaMap/Skills/SkillTypes/Recruit/StrongMind.cs | 处理和管理招募角色的坚强心智技能 |
@@ -938,6 +938,8 @@
 | SagaMap/ActorEventHandlers/NPC_EventHandler.cs            | 处理和管理NPC角色事件                         |
 | SagaMap/Quest/QuestsManager.cs                            | 管理游戏中的任务                              |
 | SagaMap/PC/PC.cs                                         | 处理和管理玩家角色相关的逻辑                  |
+
+
 
 
 
