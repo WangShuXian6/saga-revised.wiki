@@ -86,16 +86,35 @@
 |--------|--------|
 | Saga.Authentication/Saga.Authentication.csproj | Saga认证系统的C#项目文件。 |
 | Saga.Authentication/app.config | 配置文件，用于配置身份验证模块的网络和数据库设置 |
-| Saga.Authentication/Utils/app.config | 配置文件，用于配置身份验证模块的实用功能 |
-| Saga.Authentication/Properties/SagaAuthentication.sdm | 配置文件，存储Saga身份验证项目的配置信息 |
 | Saga.Authentication/ServerManager.cs | 管理服务器的类文件 |
 | Saga.Authentication/Console.cs | 控制台程序类文件 |
+|--------|--------|
+| Saga.Authentication/Utils/app.config | 配置文件，用于配置身份验证模块的实用功能 |
+| Saga.Authentication/Utils/Interfaces/IDatabase.cs | 定义与数据库交互的方法和功能 |
+| Saga.Authentication/Utils/Structures/WorldInfo.cs | 定义世界信息的结构体 |
+| Saga.Authentication/Utils/Structures/ServerInfo.cs | 定义服务器信息的结构体 |
+| Saga.Authentication/Utils/Structures/CharInfo.cs | 定义角色信息的结构体 |
+| Saga.Authentication/Utils/Structures/LoginResult.cs  | 存储登录结果相关的信息                     |
+| Saga.Authentication/Utils/Misc/Pool.cs| 对象池化，管理对象的获取和释放               |
+| Saga.Authentication/Utils/Misc/LoginSession.cs| 管理用户的登录会话信息                     |
+| Saga.Authentication/Utils/Misc/Utillities.cs| 提供一些工具方法，如计算年龄等               |
+| Saga.Authentication/Utils/Enumarations/server-status.cs | 定义服务器状态的枚举值                       |
+| Saga.Authentication/Utils/Enumarations/LoginErrors.cs| 定义登录错误的枚举值                         |
+|--------|--------|
+| Saga.Authentication/Properties/SagaAuthentication.sdm | 配置文件，存储Saga身份验证项目的配置信息 |
+| Saga.Authentication/Properties/Login.Designer.cs | 处理登录配置设置 |
+| Saga.Authentication/Properties/Authentication.Designer.cs | 处理身份验证配置设置 |
+| Saga.Authentication/Properties/AssemblyInfo.cs | 定义程序集的基本信息 |
+| Saga.Authentication/Properties/Settings.Designer.cs | 处理应用程序的配置设置 |
+|--------|--------|
 | Saga.Authentication/Configuration/Config.Base.cs | 配置基类，定义了配置元素集合类 |
 | Saga.Authentication/Configuration/Config.Manager.Database.cs | 配置管理器，用于配置数据库连接设置 |
 | Saga.Authentication/Configuration/Config.Manager.Network.cs | 配置管理器，用于配置网络连接设置 |
+|--------|--------|
 | Saga.Authentication/Managers/Managers.NetworkService.cs | 网络服务管理器，处理网络连接 |
 | Saga.Authentication/Managers/Managers.Database.cs | 数据库管理器，封装对数据库的操作 |
 | Saga.Authentication/Managers/Managers.ConsoleCommands.cs | 控制台命令管理器，用于注册和处理控制台命令 |
+|--------|--------|
 | Saga.Authentication/Packets/0x01/SMSG_02_SERVERLIST.cs | 服务器列表消息类，用于处理服务器列表信息的传递 |
 | Saga.Authentication/Packets/0x01/SMSG_04_CHARACTERLIST.cs | 角色列表消息类，用于处理角色列表信息的传递 |
 | Saga.Authentication/Packets/0x01/SMSG_01_LOGINAWNSER.cs | 登录响应消息类，处理登录请求的响应 |
@@ -127,6 +146,7 @@
 | Saga.Authentication/Packets/0x00/SMSG_FINDCHARACTERS.cs | 处理查找角色的消息 |
 | Saga.Authentication/Packets/0x00/CMSG_RELEASESESSION.cs | 处理释放会话的消息 |
 | Saga.Authentication/Packets/0x00/CMSG_FINDCHARACTERDETAILS.cs | 处理查找角色详细信息的消息 |
+|--------|--------|
 | Saga.Authentication/Network/InternalClient/InternalClient Maintaince.cs | 维护模式相关操作的内部客户端处理 |
 | Saga.Authentication/Network/InternalClient/InternalClient Characters.cs | 角色相关操作的内部客户端处理 |
 | Saga.Authentication/Network/InternalClient/InternalClient-Core.cs | 内部客户端的核心处理逻辑 |
@@ -139,20 +159,8 @@
 | Saga.Authentication/Network/Internal Packets/CMSG_CHARACTERLOGINREPLY.cs | 处理角色登录回复数据包 |
 | Saga.Authentication/Network/Internal Packets/SMSG_SETRATES.cs | 发送设置速率信息给客户端 |
 | Saga.Authentication/Network/Internal Packets/CMSG_RELEASERESOURCE.cs | 处理释放资源请求数据包 |
-| Saga.Authentication/Properties/Login.Designer.cs | 处理登录配置设置 |
-| Saga.Authentication/Properties/Authentication.Designer.cs | 处理身份验证配置设置 |
-| Saga.Authentication/Properties/AssemblyInfo.cs | 定义程序集的基本信息 |
-| Saga.Authentication/Properties/Settings.Designer.cs | 处理应用程序的配置设置 |
-| Saga.Authentication/Utils/Interfaces/IDatabase.cs | 定义与数据库交互的方法和功能 |
-| Saga.Authentication/Utils/Structures/WorldInfo.cs | 定义世界信息的结构体 |
-| Saga.Authentication/Utils/Structures/ServerInfo.cs | 定义服务器信息的结构体 |
-| Saga.Authentication/Utils/Structures/CharInfo.cs | 定义角色信息的结构体 |
-| Saga.Authentication/Utils/Structures/LoginResult.cs  | 存储登录结果相关的信息                     |
-| Saga.Authentication/Utils/Misc/Pool.cs| 对象池化，管理对象的获取和释放               |
-| Saga.Authentication/Utils/Misc/LoginSession.cs| 管理用户的登录会话信息                     |
-| Saga.Authentication/Utils/Misc/Utillities.cs| 提供一些工具方法，如计算年龄等               |
-| Saga.Authentication/Utils/Enumarations/server-status.cs | 定义服务器状态的枚举值                       |
-| Saga.Authentication/Utils/Enumarations/LoginErrors.cs| 定义登录错误的枚举值                         |
+
+
 
 
 ### Saga.Gateway
@@ -160,8 +168,11 @@
 |--------|--------|
 | Saga.Gateway/Saga.Gateway.csproj | Saga网关的 `C#` 项目文件。 |
 | Saga.Gateway/app.config | 配置文件，用于配置网关模块的设置 |
+| Saga.Gateway/Console/Console.cs | 网关服务器的控制台命令行界面              |
+|--------|--------|
 | Saga.Gateway/Configuration/Config.Base.cs| 定义基础配置类                               |
 | Saga.Gateway/Configuration/Config.Manager.Network.cs| 定义网络配置管理类                           |
+|--------|--------|
 | Saga.Gateway/Packets/SMSG_UKNOWN2.cs| 定义未知类型2的发送消息的类                   |
 | Saga.Gateway/Packets/SMSG_SENDKEY.cs| 定义发送密钥消息的类                         |
 | Saga.Gateway/Packets/CMSG_SENDKEY.cs| 定义接收密钥消息的类                         |
@@ -175,13 +186,15 @@
 | Saga.Gateway/Packets/SMSG_LOGINAWNSER.cs | 处理登录响应的数据包                       |
 | Saga.Gateway/Packets/CMSG_SESSION_REQUEST.cs | 处理会话请求的数据包                       |
 | Saga.Gateway/Packets/SMSG_GUID.cs | 处理网关GUID数据包                         |
+|--------|--------|
 | Saga.Gateway/Network/GatewayClient.cs | 网关客户端的网络连接和数据处理             |
 | Saga.Gateway/Network/WorldClient.cs | 世界客户端的网络连接和数据处理             |
 | Saga.Gateway/Network/LoginClient.cs | 登录客户端的网络连接和数据处理             |
 | Saga.Gateway/Network/Internal Packets/SMSG_RELEASEAUTH.cs | 处理授权释放回复的内部数据包               |
 | Saga.Gateway/Network/Internal Packets/SMSG_NETWORKADRESSIP.cs | 处理网络地址IP回复的内部数据包             |
-| Saga.Gateway/Console/Console.cs | 网关服务器的控制台命令行界面              |
+|--------|--------|
 | Saga.Gateway/Properties/AssemblyInfo.cs | 记录程序集的元数据信息                     |
+|--------|--------|
 | Saga.Gateway/Utils/Definitions/NetworkManager.cs | 网络管理器，处理网络连接和错误              |
 | Saga.Gateway/Utils/Misc/GatewayPool.cs | 管理网关客户端的连接池                     |
 | Saga.Gateway/Utils/Misc/SessionPool.cs | 管理会话ID的连接池                         |
@@ -190,17 +203,8 @@
 | 文件路径                                                   | 功能                                                         |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Abstraction/Saga.Authentication.Data.Mysql/Saga.Authentication.Data.Mysql.csproj | Saga认证系统的MySQL数据访问库的C#项目文件。 |
+|--------|--------|
 | Abstraction/Saga.Map.Data.Mysql/Saga.Map.Data.Mysql.csproj | Saga地图系统的MySQL数据访问库的C#项目文件。 |
-| Abstraction/Saga.Map.Plugins/Saga.Map.Plugins.csproj | Saga地图系统的插件库的C#项目文件。 |
-| Abstraction/Saga.Map.Data.LuaQuest/Saga.Map.Data.LuaQuest.csproj | Saga地图系统的Lua任务数据库访问库的C#项目文件。 |
-| Abstraction/Saga.Data.sln | 一个解决方案文件，包含了多个项目，用于创建和管理角色扮演游戏的数据库，并提供数据访问和插件功能。 |
-| Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Worlds.cs | 处理游戏世界数据的MySQL提供程序             |
-| Abstraction/Saga.Authentication.Data.Mysql/_MysqlProvider.cs | 实现了与MySQL数据库交互的公共方法。                             |
-| Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Version.cs | 检查MySQL服务器版本和数据库字段的方法。                         |
-| Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Login.cs | 处理用户登录和验证的方法。                                     |
-| Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Setup.cs | 建立与MySQL数据库的连接，维护连接池的方法。                     |
-| Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Pool.cs | 实现一个连接池来管理MySQL数据库连接。                           |
-| Abstraction/Saga.Authentication.Data.Mysql/Properties/AssemblyInfo.cs | 包含程序集的元数据信息，如版本号、标题、描述等。                |
 | Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Mail.cs | 处理与邮件数据库交互的方法。                                   |
 | Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Friendlist.cs | 实现了处理玩家好友列表的方法。                                 |
 | Abstraction/Saga.Map.Data.Mysql/_MysqlProvider.cs | 提供与MySQL数据库交互的公共方法，包含连接池和数据库操作等功能。 |
@@ -215,40 +219,92 @@
 | Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Quests.cs | 实现与任务相关的数据访问方法                                 |
 | Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Pool.cs | 创建和管理MySQL连接池的功能                                  |
 | Abstraction/Saga.Map.Data.Mysql/Properties/AssemblyInfo.cs | 定义MySQL数据提供程序的程序集属性                            |
+|--------|--------|
+| Abstraction/Saga.Map.Plugins/Saga.Map.Plugins.csproj | Saga地图系统的插件库的C#项目文件。 |
 | Abstraction/Saga.Map.Plugins/MultifileSpawnWorldObjects.cs | 实现多文件方式生成世界对象的功能                             |
 | Abstraction/Saga.Map.Plugins/MultifileSpawnMultiWorldObjects.cs | 实现多文件方式生成多个世界对象的功能                         |
 | Abstraction/Saga.Map.Plugins/Properties/AssemblyInfo.cs | 定义插件的程序集属性                                         |
 | Abstraction/Saga.Map.Data.LuaQuest/LuaEvent.cs | 提供与Lua事件相关的功能                                      |
+| Abstraction/Saga.Map.Data.LuaQuest/Saga.Map.Data.LuaQuest.csproj | Saga地图系统的Lua任务数据库访问库的C#项目文件。 |
 | Abstraction/Saga.Map.Data.LuaQuest/LuaQuestProvider.cs | 实现与Lua任务相关的数据访问方法                             |
 | Abstraction/Saga.Map.Data.LuaQuest/ScenarioLuaQuest.cs | 提供场景任务相关的功能                                       |
 | Abstraction/Saga.Map.Data.LuaQuest/Properties/AssemblyInfo.cs | 定义Lua任务数据提供程序的程序集属性                          |
-
-
+|--------|--------|
+| Abstraction/Saga.Data.sln | 一个解决方案文件，包含了多个项目，用于创建和管理角色扮演游戏的数据库，并提供数据访问和插件功能。 |
+|--------|--------|
+| Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Worlds.cs | 处理游戏世界数据的MySQL提供程序             |
+| Abstraction/Saga.Authentication.Data.Mysql/_MysqlProvider.cs | 实现了与MySQL数据库交互的公共方法。                             |
+| Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Version.cs | 检查MySQL服务器版本和数据库字段的方法。                         |
+| Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Login.cs | 处理用户登录和验证的方法。                                     |
+| Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Setup.cs | 建立与MySQL数据库的连接，维护连接池的方法。                     |
+| Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Pool.cs | 实现一个连接池来管理MySQL数据库连接。                           |
+| Abstraction/Saga.Authentication.Data.Mysql/Properties/AssemblyInfo.cs | 包含程序集的元数据信息，如版本号、标题、描述等。                |
+|--------|--------|
 
 
 ### Saga.Scripting
 | 文件名                                                      | 功能                                                      |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Saga.Scripting/Saga.Scripting.csproj | 一个C#项目文件，用于创建和管理角色扮演游戏的数据库，并提供认证系统、网关和数据访问库。 |
+|--------|--------|
 | Saga.Scripting/Forest of Echos/Trader.cs | 实现一个交易者角色的相关逻辑                                 |
 | Saga.Scripting/Forest of Echos/Eglon.cs | 实现一个雕像角色，无法与角色进行交互                         |
+|--------|--------|
 | Saga.Scripting/Interfaces/OpenBox.cs | 定义一个接口，用于描述打开宝箱的功能                         |
-| Saga.Scripting/Spells/Spells Clown/Self Heal.cs | 提供一个小丑角色自我治疗的魔法技能                           |
-| Saga.Scripting/Spells/Spells Clown/Fresh Air.cs| 实现了一个技能，接收一个参数并对其进行处理。               |
-| Saga.Scripting/Spells/Spells Clown/Supportive Stance.cs| 实现了一个技能，处理传入参数的上下文为"SkillToggle"的情况。   |
-| Saga.Scripting/Spells/Spells Novice/Insight Strike.cs | 实现了一个技能，处理传入参数的类型并对其进行操作。           |
-| Saga.Scripting/Spells/Spells Novice/Power Strike.cs| 实现了一个技能，处理传入参数的发送者和目标，并进行一些操作。 |
-| Saga.Scripting/Spells/Spells Novice/Martial Arts.cs| 实现了一个技能，处理传入参数并执行一些逻辑。               |
-| Saga.Scripting/Spells/Spells Novice/Short sword.cs | 实现了一个技能，处理传入参数的发送者和目标，并进行一些操作。 |
-| Saga.Scripting/Spells/Spells Novice/Act Dead.cs | 实现了一个技能，处理传入参数并执行一些操作。               |
-| Saga.Scripting/Spells/Spells Novice/Chakraa Breath.cs| 实现了一个技能，处理传入参数并执行一些操作。               |
-| Saga.Scripting/Spells/Spells Novice/Improved Combo.cs | 实现了一个技能，处理传入参数并执行一些操作。               |
-| Saga.Scripting/Spells/Spells Novice/Quick Blow.cs| 实现了一个技能，处理传入参数并执行一些操作。               |
-| Saga.Scripting/Spells/Spells Novice/Quickhit.cs | 实现了一个技能，处理传入参数的发送者和目标，并执行一系列操作。 |
-| Saga.Scripting/Spells/Spells Novice/Tension.cs | 实现了一个技能，处理传入参数并执行一些操作。               |
+|--------|--------|
+| Saga.Scripting/Dummy Templates/NpcWithMysql.cs            | 将指定角色的积分数量从数据库中加载并保存到数据库中          |
+|--------|--------|
+| Saga.Scripting/Alfheim/Eglon.cs                  | 处理角色注册和注销事件，捕获并记录异常                          |
+|--------|--------|
+| Saga.Scripting/Templates/Blacksmith.Waynedi.cs             | 实现了黑匠的功能，创建和管理NPC功能，但具体功能未给出          |
+|--------|--------|
+| Saga.Scripting/Console/gmcommands.cs            | 提供游戏管理命令，如玩家传送、物品给予、时间重置等          |
+| Saga.Scripting/Console/Console.WarpToNpc.cs         | 将指定玩家传送到指定NPC的位置                                |
+|--------|--------|
+| Saga.Scripting/Cave of Emir B2/Trader.cs | 实现Cave of Emir B2地图中的一个商人角色                       |
+|--------|--------|
+| Saga.Scripting/Properties/AssemblyInfo.cs | 包含程序集的元数据信息，如标题、描述和版本号等。 |
+|--------|--------|
+| Saga.Scripting/Zones/ShipZone.cs | 定义了一个船只区域类，具有处理角色离开区域的行为。 |
+| Saga.Scripting/Zones/IndoorMap.cs | 定义了一个室内地图类，具有处理天气变化的功能。 |
+|--------|--------|
+| Saga.Scripting/Item - Templates/Templates.ActionObject.cs | 对于地图中的可以互动的物体，定义了一个名为ActionObject的类    |
+| Saga.Scripting/Item - Templates/Templates.InteractiveItem.cs | 对于地图中的可以交互的物体，定义了一个名为InteractiveItem的类 |
+| Saga.Scripting/Item - Templates/Templates.QuestBoard.cs | 定义了一个名为QuestBoard的类，用于显示任务面板                   |
+| Saga.Scripting/Item - Templates/Templates.MailBox.cs | 定义了一个名为MailBox的类，用于处理与邮箱相关的功能               |
+| Saga.Scripting/Item - Templates/Templates.KaftraMailbox.cs | 定义了一个名为KaftraMailbox的类，继承自MailBox，具有一些特定功能  |
+| Saga.Scripting/Item - Templates/Templates.Book.cs | 定义了一个名为Book的类，表示一个交互式的书籍物品                |
+|--------|--------|
+| Saga.Scripting/Mobs - Templates/Class1.cs                  | 处理随机生成的怪物的行为，包括计算时间差、数学计算和人工智能处理 |
+| Saga.Scripting/Mobs - Templates/Templates.RandomizedMonster.cs | 处理随机生成的怪物的行为，包括初始化、死亡等                  |
+| Saga.Scripting/Mobs - Templates/Templates.FrozenMonster.cs     | 处理随机生成的怪物的行为，包括冻结状态的处理                  |
+|--------|--------|
+| Saga.Scripting/Npc - Templates/Template.Shop.cs                | 实现商店的功能，创建和管理NPC功能，但具体功能未给出          |
+| Saga.Scripting/Npc - Templates/Template.Blacksmith.cs             | 实现铁匠的功能，创建和管理NPC功能，但具体功能未给出          |
+| Saga.Scripting/Npc - Templates/Template.Warper.cs              | 实现传送NPC的功能，创建和管理NPC功能，但具体功能未给出        |
+| Saga.Scripting/Npc - Templates/Template.Catheleya.cs           | 实现技能大师的功能，创建和管理NPC功能，但具体功能未给出      |
+| Saga.Scripting/Npc - Templates/Template.Skillmaster.cs          | 实现技能大师的功能，创建和管理NPC功能，但具体功能未给出      |
+| Saga.Scripting/Npc - Templates/Template.EquipmentTrader.cs      | 实现装备交易者的功能，创建和管理NPC功能，但具体功能未给出    |
+| Saga.Scripting/Npc - Templates/Template.Ship.cs                | 实现船的功能，包括移动路径、移动速度和可见性控制等           |
+| Saga.Scripting/Npc - Templates/Template.Kaftra.cs              | 实现特定NPC的功能，但具体功能未给出                          |
+| Saga.Scripting/Npc - Templates/Template.Auctioneer.cs | 定义了一个拍卖师角色类，实现了拍卖师的初始化和交互行为。 |
+| Saga.Scripting/Npc - Templates/Template.Npc.cs | 定义了一个通用的NPC角色类，包含初始化和交互行为的实现。 |
+| Saga.Scripting/Npc - Templates/Template.Guide.cs | 定义了一个导游角色类，包含初始化和交互行为的实现。 |
+| Saga.Scripting/Npc - Templates/Template.ShopableTrader.cs | 定义了一个可交易的商人角色类，具有初始化和交互行为的实现。 |
+| Saga.Scripting/Npc - Templates/Template.Trader.cs | 定义了一个商人角色类，包含初始化和交互行为的实现。 |
+|--------|--------|
+| Saga.Scripting/Spells/Quest Items/Chonchon Fry Magic.cs | 实现了角色扮演游戏中Quest Items的"Chonchon Fry Magic"技能效果 |
+| Saga.Scripting/Spells/Quest Items/Vadon Magic.cs | 实现了角色扮演游戏中Quest Items的"Vadon Magic"技能效果 |
+| Saga.Scripting/Spells/Quest Items/ItemQuestStart.cs | 实现了角色扮演游戏中Quest Items的"ItemQuestStart"技能效果 |
+| Saga.Scripting/Spells/Quest Items/Cornutus Magic.cs | 实现了角色扮演游戏中Quest Items的"Cornutus Magic"技能效果 |
+| Saga.Scripting/Spells/Quest Items/Low Level Pukui Magic.cs | 实现了角色扮演游戏中Quest Items的"Low Level Pukui Magic"技能效果 |
+| Saga.Scripting/Spells/Quest Items/Wicked Star Magic.cs | 实现了角色扮演游戏中Quest Items的"Wicked Star Magic"技能效果 |
+|--------|--------|
 | Saga.Scripting/Spells/Spells/Emoticons.cs  | 实现了一个技能，处理传入参数并设置一些结果属性。           |
 | Saga.Scripting/Spells/Spells/Open Box.cs | 实现了一个技能，处理传入参数并执行一些操作。               |
+|--------|--------|
 | Saga.Scripting/Spells/Treasure Boxes/Dance Anima.cs| 实现了一个宝箱舞技能，处理传入参数并执行一些操作。         |
+|--------|--------|
 | Saga.Scripting/Spells/Potions/Wind potion.cs | 实现了一个风之药水技能，处理传入参数并执行一些操作。       |
 | Saga.Scripting/Spells/Potions/Red potion.cs| 实现红色药水技能，提供额外功能                   |
 | Saga.Scripting/Spells/Potions/Sweet Coctail.cs| 实现甜鸡尾酒技能，提供额外功能                   |
@@ -262,6 +318,27 @@
 | Saga.Scripting/Spells/Potions/Transparent Potion.cs| 提供透明药水技能，处理使用透明药水的相关逻辑             |
 | Saga.Scripting/Spells/Potions/Swift Potion.cs | 实现迅捷药水技能，提供额外功能                   |
 | Saga.Scripting/Spells/Potions/Coffee Milk.cs| 提供咖啡牛奶技能，处理相关逻辑                   |
+|--------|--------|
+| Saga.Scripting/Spells/Spells General/Barefists.cs|实现角色拳击技能的效果和逻辑。|
+| Saga.Scripting/Spells/Spells General/Promise Stone.cs|实现使用"promise stone"技能时传送到保存位置的功能。|
+| Saga.Scripting/Spells/Spells General/MonsterNormalAttack.cs|定义怪物的普通攻击行为。|
+| Saga.Scripting/Spells/Spells General/Curse.cs|实现角色诅咒技能的效果和逻辑。|
+|---小丑---|--------|
+| Saga.Scripting/Spells/Spells Clown/Self Heal.cs | 提供一个小丑角色自我治疗的魔法技能                           |
+| Saga.Scripting/Spells/Spells Clown/Fresh Air.cs| 实现了一个技能，接收一个参数并对其进行处理。               |
+| Saga.Scripting/Spells/Spells Clown/Supportive Stance.cs| 实现了一个技能，处理传入参数的上下文为"SkillToggle"的情况。   |
+|--初心者---|--------|
+| Saga.Scripting/Spells/Spells Novice/Insight Strike.cs | 实现了一个技能，处理传入参数的类型并对其进行操作。           |
+| Saga.Scripting/Spells/Spells Novice/Power Strike.cs| 实现了一个技能，处理传入参数的发送者和目标，并进行一些操作。 |
+| Saga.Scripting/Spells/Spells Novice/Martial Arts.cs| 实现了一个技能，处理传入参数并执行一些逻辑。               |
+| Saga.Scripting/Spells/Spells Novice/Short sword.cs | 实现了一个技能，处理传入参数的发送者和目标，并进行一些操作。 |
+| Saga.Scripting/Spells/Spells Novice/Act Dead.cs | 实现了一个技能，处理传入参数并执行一些操作。               |
+| Saga.Scripting/Spells/Spells Novice/Chakraa Breath.cs| 实现了一个技能，处理传入参数并执行一些操作。               |
+| Saga.Scripting/Spells/Spells Novice/Improved Combo.cs | 实现了一个技能，处理传入参数并执行一些操作。               |
+| Saga.Scripting/Spells/Spells Novice/Quick Blow.cs| 实现了一个技能，处理传入参数并执行一些操作。               |
+| Saga.Scripting/Spells/Spells Novice/Quickhit.cs | 实现了一个技能，处理传入参数的发送者和目标，并执行一系列操作。 |
+| Saga.Scripting/Spells/Spells Novice/Tension.cs | 实现了一个技能，处理传入参数并执行一些操作。               |
+|---刺客---|--------|
 | Saga.Scripting/Spells/Spells Thief/Manhood Breaker.cs| 实现刺客技能“断子绝孙”，处理相关逻辑              |
 | Saga.Scripting/Spells/Spells Thief/Venom Coat.cs | 实现刺客技能“毒涂披风”，处理相关逻辑              |
 | Saga.Scripting/Spells/Spells Thief/Rapid Run.cs | 实现刺客技能“疾行术”，处理相关逻辑                |
@@ -270,6 +347,7 @@
 | Saga.Scripting/Spells/Spells Thief/Armor Smash.cs | 实现刺客职业中的破甲技能。 |
 | Saga.Scripting/Spells/Spells Thief/Disguise.cs | 实现刺客职业中的伪装技能。 |
 | Saga.Scripting/Spells/Spells Thief/Shadow Step.cs | 实现刺客职业中的影袭技能。 |
+|---剑士---|--------|
 | Saga.Scripting/Spells/Spells Swordsman/Quicken Attack.cs | 实现剑士职业中的加速攻击技能。 |
 | Saga.Scripting/Spells/Spells Swordsman/Provoke.cs | 实现剑士职业中的嘲讽技能。 |
 | Saga.Scripting/Spells/Spells Swordsman/Internal Injury.cs | 实现剑士职业中的内伤技能。 |
@@ -282,31 +360,23 @@
 | Saga.Scripting/Spells/Spells Swordsman/Mocking Blow.cs | 实现剑士职业中的嘲弄打击技能。 |
 | Saga.Scripting/Spells/Spells Swordsman/Shield Block.cs | 实现剑士职业中的盾牌格挡技能。 |
 | Saga.Scripting/Spells/Spells Swordsman/Defensive Stance.cs | 实现剑士职业中的防御姿态技能。 |
-|Saga.Scripting/Spells/Spells General/Barefists.cs|实现角色拳击技能的效果和逻辑。|
-|Saga.Scripting/Spells/Spells General/Promise Stone.cs|实现使用"promise stone"技能时传送到保存位置的功能。|
-|Saga.Scripting/Spells/Spells General/MonsterNormalAttack.cs|定义怪物的普通攻击行为。|
-|Saga.Scripting/Spells/Spells General/Curse.cs|实现角色诅咒技能的效果和逻辑。|
-|Saga.Scripting/Spells/Spells Recruit/Luring Shot.cs|实现招募技能"Luring Shot"的效果和逻辑。|
-|Saga.Scripting/Spells/Spells Recruit/Tracking.cs|实现追踪技能的效果和逻辑。|
-|Saga.Scripting/Spells/Spells Recruit/Freezing Shot.cs|实现冻结射击技能的效果和逻辑。|
-|Saga.Scripting/Spells/Spells Recruit/Final Blow.cs|实现招募技能"Final Blow"的效果和逻辑。|
-|Saga.Scripting/Spells/Spells Recruit/Designation.cs|实现指定技能的效果和逻辑。|
-|Saga.Scripting/Spells/Spells Recruit/Aiming Shot.cs|实现瞄准射击技能的效果和逻辑。|
-|Saga.Scripting/Spells/Spells Recruit/Dampflinte.cs|实现招募技能"Dampflinte"的效果和逻辑。|
-|Saga.Scripting/Spells/Spells Recruit/Flinte Slam.cs|实现招募技能"Flinte Slam"的效果和逻辑。|
-|Saga.Scripting/Spells/Spells Recruit/Disarm.cs|实现招募技能"Disarm"的效果和逻辑。|
-|Saga.Scripting/Spells/Spells Recruit/Polleo Shot.cs|实现招募技能"Polleo Shot"的效果和逻辑。|
-|Saga.Scripting/Spells/Spells Recruit/Piercing Shot.cs|实现招募技能"Piercing Shot"的效果和逻辑。|
-|Saga.Scripting/Spells/Spells Recruit/Rotating FireShot.cs|实现招募技能"Rotating FireShot"的效果和逻辑。|
+|---士兵---|--------|
+| Saga.Scripting/Spells/Spells Recruit/Luring Shot.cs|实现招募技能"Luring Shot"的效果和逻辑。|
+| Saga.Scripting/Spells/Spells Recruit/Tracking.cs|实现追踪技能的效果和逻辑。|
+| Saga.Scripting/Spells/Spells Recruit/Freezing Shot.cs|实现冻结射击技能的效果和逻辑。|
+| Saga.Scripting/Spells/Spells Recruit/Final Blow.cs|实现招募技能"Final Blow"的效果和逻辑。|
+| Saga.Scripting/Spells/Spells Recruit/Designation.cs|实现指定技能的效果和逻辑。|
+| Saga.Scripting/Spells/Spells Recruit/Aiming Shot.cs|实现瞄准射击技能的效果和逻辑。|
+| Saga.Scripting/Spells/Spells Recruit/Dampflinte.cs|实现招募技能"Dampflinte"的效果和逻辑。|
+| Saga.Scripting/Spells/Spells Recruit/Flinte Slam.cs|实现招募技能"Flinte Slam"的效果和逻辑。|
+| Saga.Scripting/Spells/Spells Recruit/Disarm.cs|实现招募技能"Disarm"的效果和逻辑。|
+| Saga.Scripting/Spells/Spells Recruit/Polleo Shot.cs|实现招募技能"Polleo Shot"的效果和逻辑。|
+| Saga.Scripting/Spells/Spells Recruit/Piercing Shot.cs|实现招募技能"Piercing Shot"的效果和逻辑。|
+| Saga.Scripting/Spells/Spells Recruit/Rotating FireShot.cs|实现招募技能"Rotating FireShot"的效果和逻辑。|
 | Saga.Scripting/Spells/Spells Recruit/Focus Shot.cs| 实现了角色扮演游戏中Recruit职业的"Focus Shot"技能效果 |
 | Saga.Scripting/Spells/Spells Recruit/Predator Focus.cs | 实现了角色扮演游戏中Recruit职业的"Predator Focus"技能效果 |
 | Saga.Scripting/Spells/Spells Recruit/Bayonet Stance.css | 实现了角色扮演游戏中Recruit职业的"Bayonet Stance"技能效果 |
-| Saga.Scripting/Spells/Quest Items/Chonchon Fry Magic.cs | 实现了角色扮演游戏中Quest Items的"Chonchon Fry Magic"技能效果 |
-| Saga.Scripting/Spells/Quest Items/Vadon Magic.cs | 实现了角色扮演游戏中Quest Items的"Vadon Magic"技能效果 |
-| Saga.Scripting/Spells/Quest Items/ItemQuestStart.cs | 实现了角色扮演游戏中Quest Items的"ItemQuestStart"技能效果 |
-| Saga.Scripting/Spells/Quest Items/Cornutus Magic.cs | 实现了角色扮演游戏中Quest Items的"Cornutus Magic"技能效果 |
-| Saga.Scripting/Spells/Quest Items/Low Level Pukui Magic.cs | 实现了角色扮演游戏中Quest Items的"Low Level Pukui Magic"技能效果 |
-| Saga.Scripting/Spells/Quest Items/Wicked Star Magic.cs | 实现了角色扮演游戏中Quest Items的"Wicked Star Magic"技能效果 |
+|--魔法师---|--------|
 | Saga.Scripting/Spells/Spells Enchanter/Fire Bolt.cs | 实现了角色扮演游戏中Enchanter职业的"Fire Bolt"技能效果 |
 | Saga.Scripting/Spells/Spells Enchanter/Armor Blessing.cs | 实现了角色扮演游戏中Enchanter职业的"Armor Blessing"技能效果 |
 | Saga.Scripting/Spells/Spells Enchanter/Meditation.cs | 实现了角色扮演游戏中Enchanter职业的"Meditation"技能效果 |
@@ -323,34 +393,5 @@
 | Saga.Scripting/Spells/Spells Enchanter/Ice Resistance.cs | 实现Enchanrter职业的一种技能，处理与冰冷抗性有关的事件         |
 | Saga.Scripting/Spells/Spells Enchanter/Mental Power.cs | 实现Enchanrter职业的一种技能，处理与心灵力量有关的事件         |
 | Saga.Scripting/Spells/Spells Enchanter/Sword Stick Stance.cs | 实现Enchanrter职业的一种技能，处理与Sword Stick Stance有关的事件 |
-| Saga.Scripting/Cave of Emir B2/Trader.cs | 实现Cave of Emir B2地图中的一个商人角色                       |
-| Saga.Scripting/Item - Templates/Templates.ActionObject.cs | 对于地图中的可以互动的物体，定义了一个名为ActionObject的类    |
-| Saga.Scripting/Item - Templates/Templates.InteractiveItem.cs | 对于地图中的可以交互的物体，定义了一个名为InteractiveItem的类 |
-| Saga.Scripting/Item - Templates/Templates.QuestBoard.cs | 定义了一个名为QuestBoard的类，用于显示任务面板                   |
-| Saga.Scripting/Item - Templates/Templates.MailBox.cs | 定义了一个名为MailBox的类，用于处理与邮箱相关的功能               |
-| Saga.Scripting/Item - Templates/Templates.KaftraMailbox.cs | 定义了一个名为KaftraMailbox的类，继承自MailBox，具有一些特定功能  |
-| Saga.Scripting/Item - Templates/Templates.Book.cs | 定义了一个名为Book的类，表示一个交互式的书籍物品                |
-| Saga.Scripting/Dummy Templates/NpcWithMysql.cs            | 将指定角色的积分数量从数据库中加载并保存到数据库中          |
-| Saga.Scripting/Alfheim/Eglon.cs                  | 处理角色注册和注销事件，捕获并记录异常                          |
-| Saga.Scripting/Templates/Blacksmith.Waynedi.cs             | 实现了黑匠的功能，创建和管理NPC功能，但具体功能未给出          |
-| Saga.Scripting/Console/gmcommands.cs            | 提供游戏管理命令，如玩家传送、物品给予、时间重置等          |
-| Saga.Scripting/Console/Console.WarpToNpc.cs         | 将指定玩家传送到指定NPC的位置                                |
-| Saga.Scripting/Mobs - Templates/Class1.cs                  | 处理随机生成的怪物的行为，包括计算时间差、数学计算和人工智能处理 |
-| Saga.Scripting/Mobs - Templates/Templates.RandomizedMonster.cs | 处理随机生成的怪物的行为，包括初始化、死亡等                  |
-| Saga.Scripting/Mobs - Templates/Templates.FrozenMonster.cs     | 处理随机生成的怪物的行为，包括冻结状态的处理                  |
-| Saga.Scripting/Npc - Templates/Template.Shop.cs                | 实现商店的功能，创建和管理NPC功能，但具体功能未给出          |
-| Saga.Scripting/Npc - Templates/Template.Blacksmith.cs             | 实现铁匠的功能，创建和管理NPC功能，但具体功能未给出          |
-| Saga.Scripting/Npc - Templates/Template.Warper.cs              | 实现传送NPC的功能，创建和管理NPC功能，但具体功能未给出        |
-| Saga.Scripting/Npc - Templates/Template.Catheleya.cs           | 实现技能大师的功能，创建和管理NPC功能，但具体功能未给出      |
-| Saga.Scripting/Npc - Templates/Template.Skillmaster.cs          | 实现技能大师的功能，创建和管理NPC功能，但具体功能未给出      |
-| Saga.Scripting/Npc - Templates/Template.EquipmentTrader.cs      | 实现装备交易者的功能，创建和管理NPC功能，但具体功能未给出    |
-| Saga.Scripting/Npc - Templates/Template.Ship.cs                | 实现船的功能，包括移动路径、移动速度和可见性控制等           |
-| Saga.Scripting/Npc - Templates/Template.Kaftra.cs              | 实现特定NPC的功能，但具体功能未给出                          |
-| Saga.Scripting/Npc - Templates/Template.Auctioneer.cs | 定义了一个拍卖师角色类，实现了拍卖师的初始化和交互行为。 |
-| Saga.Scripting/Npc - Templates/Template.Npc.cs | 定义了一个通用的NPC角色类，包含初始化和交互行为的实现。 |
-| Saga.Scripting/Npc - Templates/Template.Guide.cs | 定义了一个导游角色类，包含初始化和交互行为的实现。 |
-| Saga.Scripting/Npc - Templates/Template.ShopableTrader.cs | 定义了一个可交易的商人角色类，具有初始化和交互行为的实现。 |
-| Saga.Scripting/Npc - Templates/Template.Trader.cs | 定义了一个商人角色类，包含初始化和交互行为的实现。 |
-| Saga.Scripting/Properties/AssemblyInfo.cs | 包含程序集的元数据信息，如标题、描述和版本号等。 |
-| Saga.Scripting/Zones/ShipZone.cs | 定义了一个船只区域类，具有处理角色离开区域的行为。 |
-| Saga.Scripting/Zones/IndoorMap.cs | 定义了一个室内地图类，具有处理天气变化的功能。 |
+
+
