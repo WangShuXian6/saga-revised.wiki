@@ -67,7 +67,6 @@
 
 程序的整体功能是创建和管理一个角色扮演游戏的数据库，并提供认证系统、网关、数据访问库和插件功能，以及展示游戏中的任务、序列、网络、聊天、NPC和管理者相关的流程和设置。
 
-> 用一张Markdown表格简要描述以下文件的功能：saga-revised/Diagrams/plugin assembly core.vsd, saga-revised/Diagrams/NpcSystem.vsd, saga-revised/Diagrams/Addition Compiling.vsd, saga-revised/Diagrams/Movement Handlers.vsd, saga-revised/Diagrams/skill manager.vsd, saga-revised/Diagrams/MediumRefence.vsd, saga-revised/Diagrams/Singleton with config.vsd, saga-revised/Documentation/License.htm, saga-revised/Documentation/Configuration.htm, saga-revised/Saga.Authentication/app.config, saga-revised/Saga.Authentication/Utils/app.config, saga-revised/Saga.Gateway/app.config, saga-revised/Build.Cleanall.proj, saga-revised/Build.Release.proj, saga-revised/Build.Developement.proj, saga-revised/BuildSchemes/build.documentation.proj。根据以上分析，用一句话概括程序的整体功能。
 
 | 文件 | 功能描述 |
 | --- | --- |
@@ -113,7 +112,6 @@ SMSG_01_LOGINAWNSER.cs | 登录响应消息类，处理登录请求的响应
 
 根据以上分析，该程序的整体功能是创建和管理一个角色扮演游戏的数据库，并提供认证系统、网关、数据访问库以及相关的流程和设置展示，并提供文档和构建管理功能。
 
-> 用一张Markdown表格简要描述以下文件的功能：saga-revised/Saga.Authentication/Packets/0x01/CMSG_05_CREATECHARACTER.cs, saga-revised/Saga.Authentication/Packets/0x01/SMSG_05_CHARACTERDETAILS.cs, saga-revised/Saga.Authentication/Packets/0x01/CMSG_02_REQUESTSERVERLIST.cs, saga-revised/Saga.Authentication/Packets/0x01/SMSG_03_CREATECHARACTER.cs, saga-revised/Saga.Authentication/Packets/0x01/CMSG_08_DELETECHARACTER.cs, saga-revised/Saga.Authentication/Packets/0x01/CMSG_06_REQUESTCHARACTERLIST.cs, saga-revised/Saga.Authentication/Packets/0x01/CMSG_01_REQUESTLOGIN.cs, saga-revised/Saga.Authentication/Packets/0x01/CMSG_04_SELECTCHARACTER.cs, saga-revised/Saga.Authentication/Packets/0x01/CMSG_07_REQUESTCHARACTERDETAILS.cs, saga-revised/Saga.Authentication/Packets/0x01/SMSG_06_DELETECHARACTER.cs, saga-revised/Saga.Authentication/Packets/0x01/CMSG_03_SELECTSERVER.cs, saga-revised/Saga.Authentication/Packets/0x00/SMSG_FINDCHARACTERDETAILS.cs, saga-revised/Saga.Authentication/Packets/0x00/SMSG_LOGIN.cs, saga-revised/Saga.Authentication/Packets/0x00/CMSG_WORLDINSTANCE.cs, saga-revised/Saga.Authentication/Packets/0x00/SMSG_SETSESSION.cs, saga-revised/Saga.Authentication/Packets/0x00/CMSG_FINDCHARACTERS.cs。根据以上分析，用一句话概括程序的整体功能。
 
 | 文件路径                                                     | 功能概述                                                     |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -161,7 +159,6 @@ SMSG_01_LOGINAWNSER.cs | 登录响应消息类，处理登录请求的响应
 
 根据以上文件的分析，程序的整体功能是处理角色扮演游戏中的用户认证、角色管理、服务器连接和数据传输等方面的功能。
 
-> 用一张Markdown表格简要描述以下文件的功能：saga-revised/Saga.Authentication/Network/Client/Client - Login.cs, saga-revised/Saga.Authentication/Network/Client/Client - Server.cs, saga-revised/Saga.Authentication/Network/Client/Client - Character.cs, saga-revised/Saga.Authentication/Network/Internal Packets/SMSG_CHARACTERLOGIN.cs, saga-revised/Saga.Authentication/Network/Internal Packets/CMSG_NETWORKADRESSIP.cs, saga-revised/Saga.Authentication/Network/Internal Packets/CMSG_CHARACTERLOGINREPLY.cs, saga-revised/Saga.Authentication/Network/Internal Packets/SMSG_SETRATES.cs, saga-revised/Saga.Authentication/Network/Internal Packets/CMSG_RELEASERESOURCE.cs, saga-revised/Saga.Authentication/Properties/Login.Designer.cs, saga-revised/Saga.Authentication/Properties/Authentication.Designer.cs, saga-revised/Saga.Authentication/Properties/AssemblyInfo.cs, saga-revised/Saga.Authentication/Properties/Settings.Designer.cs, saga-revised/Saga.Authentication/Utils/Interfaces/IDatabase.cs, saga-revised/Saga.Authentication/Utils/Structures/WorldInfo.cs, saga-revised/Saga.Authentication/Utils/Structures/ServerInfo.cs, saga-revised/Saga.Authentication/Utils/Structures/CharInfo.cs。根据以上分析，用一句话概括程序的整体功能。
 
 | 文件路径 | 功能描述 |
 |---|---|
@@ -207,7 +204,6 @@ SMSG_01_LOGINAWNSER.cs | 登录响应消息类，处理登录请求的响应
 
 根据以上分析，该程序的整体功能是支持角色扮演游戏的用户认证、角色管理、服务器连接和数据传输等关键操作和功能。
 
-> 用一张Markdown表格简要描述以下文件的功能：saga-revised/Saga.Gateway/Packets/SMSG_SESSION_REPLY.cs, saga-revised/Saga.Gateway/Packets/CMSG_GUID.cs, saga-revised/Saga.Gateway/Packets/SMSG_LOGINAWNSER.cs, saga-revised/Saga.Gateway/Packets/CMSG_SESSION_REQUEST.cs, saga-revised/Saga.Gateway/Packets/SMSG_GUID.cs, saga-revised/Saga.Gateway/Network/GatewayClient.cs, saga-revised/Saga.Gateway/Network/WorldClient.cs, saga-revised/Saga.Gateway/Network/LoginClient.cs, saga-revised/Saga.Gateway/Network/Internal Packets/SMSG_RELEASEAUTH.cs, saga-revised/Saga.Gateway/Network/Internal Packets/SMSG_NETWORKADRESSIP.cs, saga-revised/Saga.Gateway/Console/Console.cs, saga-revised/Saga.Gateway/Properties/AssemblyInfo.cs, saga-revised/Saga.Gateway/Utils/Definitions/NetworkManager.cs, saga-revised/Saga.Gateway/Utils/Misc/GatewayPool.cs, saga-revised/Saga.Gateway/Utils/Misc/SessionPool.cs, saga-revised/Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Worlds.cs。根据以上分析，用一句话概括程序的整体功能。
 
 | 文件路径                                                         | 功能                                       |
 | ------------------------------------------------------------ | ------------------------------------------ |
@@ -230,7 +226,6 @@ SMSG_01_LOGINAWNSER.cs | 登录响应消息类，处理登录请求的响应
 
 根据以上分析，该程序主要实现了一个支持角色扮演游戏的网关服务器，包括处理连接和数据传输，管理登录、世界和网关客户端，以及用户认证和角色管理等关键操作功能。
 
-> 用一张Markdown表格简要描述以下文件的功能：saga-revised/Abstraction/Saga.Authentication.Data.Mysql/_MysqlProvider.cs, saga-revised/Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Version.cs, saga-revised/Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Login.cs, saga-revised/Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Setup.cs, saga-revised/Abstraction/Saga.Authentication.Data.Mysql/MysqlProvider.Pool.cs, saga-revised/Abstraction/Saga.Authentication.Data.Mysql/Properties/AssemblyInfo.cs, saga-revised/Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Mail.cs, saga-revised/Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Friendlist.cs, saga-revised/Abstraction/Saga.Map.Data.Mysql/_MysqlProvider.cs, saga-revised/Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Events.cs, saga-revised/Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Auction.cs, saga-revised/Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Version.cs, saga-revised/Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Plugin.cs, saga-revised/Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Setup.cs, saga-revised/Abstraction/Saga.Map.Data.Mysql/MysqlProvider.MysqlQueryProvider.cs, saga-revised/Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Skills.cs。根据以上分析，用一句话概括程序的整体功能。
 
 | 文件路径                                                   | 功能                                                         |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -252,7 +247,6 @@ SMSG_01_LOGINAWNSER.cs | 登录响应消息类，处理登录请求的响应
 
 综合概括：该项目是一个角色扮演游戏的网关服务器，负责用户认证、角色管理、服务器连接和数据传输等关键操作和功能，涉及到与MySQL数据库的交互、邮件处理、好友列表、事件管理、拍卖、技能等多个模块的功能实现。
 
-> 用一张Markdown表格简要描述以下文件的功能：saga-revised/Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Characters.cs, saga-revised/Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Export.cs, saga-revised/Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Quests.cs, saga-revised/Abstraction/Saga.Map.Data.Mysql/MysqlProvider.Pool.cs, saga-revised/Abstraction/Saga.Map.Data.Mysql/Properties/AssemblyInfo.cs, saga-revised/Abstraction/Saga.Map.Plugins/MultifileSpawnWorldObjects.cs, saga-revised/Abstraction/Saga.Map.Plugins/MultifileSpawnMultiWorldObjects.cs, saga-revised/Abstraction/Saga.Map.Plugins/Properties/AssemblyInfo.cs, saga-revised/Abstraction/Saga.Map.Data.LuaQuest/LuaEvent.cs, saga-revised/Abstraction/Saga.Map.Data.LuaQuest/LuaQuestProvider.cs, saga-revised/Abstraction/Saga.Map.Data.LuaQuest/ScenarioLuaQuest.cs, saga-revised/Abstraction/Saga.Map.Data.LuaQuest/Properties/AssemblyInfo.cs, saga-revised/Saga.Scripting/Forest of Echos/Trader.cs, saga-revised/Saga.Scripting/Forest of Echos/Eglon.cs, saga-revised/Saga.Scripting/Interfaces/OpenBox.cs, saga-revised/Saga.Scripting/Spells/Spells Clown/Self Heal.cs。根据以上分析，用一句话概括程序的整体功能。
 
 | 文件路径                                                    | 功能                                                         |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -321,7 +315,6 @@ SMSG_01_LOGINAWNSER.cs | 登录响应消息类，处理登录请求的响应
 
 根据以上分析，该程序的整体功能是实现了角色技能和效果集合，其中包括各种不同种类的药水技能、刺客职业的技能以及其他额外功能。
 
-> 用一张Markdown表格简要描述以下文件的功能：saga-revised/Saga.Scripting/Spells/Spells Thief/Assassination Stance.cs, saga-revised/Saga.Scripting/Spells/Spells Thief/Armor Smash.cs, saga-revised/Saga.Scripting/Spells/Spells Thief/Disguise.cs, saga-revised/Saga.Scripting/Spells/Spells Thief/Shadow Step.cs, saga-revised/Saga.Scripting/Spells/Spells Swordsman/Quicken Attack.cs, saga-revised/Saga.Scripting/Spells/Spells Swordsman/Provoke.cs, saga-revised/Saga.Scripting/Spells/Spells Swordsman/Internal Injury.cs, saga-revised/Saga.Scripting/Spells/Spells Swordsman/Long sword.cs, saga-revised/Saga.Scripting/Spells/Spells Swordsman/Courageous Assault.cs, saga-revised/Saga.Scripting/Spells/Spells Swordsman/Charge Attack.cs, saga-revised/Saga.Scripting/Spells/Spells Swordsman/Magnum Break.cs, saga-revised/Saga.Scripting/Spells/Spells Swordsman/Poking.cs, saga-revised/Saga.Scripting/Spells/Spells Swordsman/Shield Charge.cs, saga-revised/Saga.Scripting/Spells/Spells Swordsman/Mocking Blow.cs, saga-revised/Saga.Scripting/Spells/Spells Swordsman/Shield Block.cs, saga-revised/Saga.Scripting/Spells/Spells Swordsman/Defensive Stance.cs。根据以上分析，用一句话概括程序的整体功能。
 
 | 文件路径 | 功能简述 |
 |-------------|---------|
@@ -344,7 +337,6 @@ SMSG_01_LOGINAWNSER.cs | 登录响应消息类，处理登录请求的响应
 
 综合以上分析，该程序实现了角色扮演游戏中不同职业的技能，包括刺客职业和剑士职业的各种技能。它提供了技能使用、效果应用、状态切换等方面的额外功能。
 
-> 用一张Markdown表格简要描述以下文件的功能：saga-revised/Saga.Scripting/Spells/Spells General/Barefists.cs, saga-revised/Saga.Scripting/Spells/Spells General/Promise Stone.cs, saga-revised/Saga.Scripting/Spells/Spells General/MonsterNormalAttack.cs, saga-revised/Saga.Scripting/Spells/Spells General/Curse.cs, saga-revised/Saga.Scripting/Spells/Spells Recruit/Luring Shot.cs, saga-revised/Saga.Scripting/Spells/Spells Recruit/Tracking.cs, saga-revised/Saga.Scripting/Spells/Spells Recruit/Freezing Shot.cs, saga-revised/Saga.Scripting/Spells/Spells Recruit/Final Blow.cs, saga-revised/Saga.Scripting/Spells/Spells Recruit/Designation.cs, saga-revised/Saga.Scripting/Spells/Spells Recruit/Aiming Shot.cs, saga-revised/Saga.Scripting/Spells/Spells Recruit/Dampflinte.cs, saga-revised/Saga.Scripting/Spells/Spells Recruit/Flinte Slam.cs, saga-revised/Saga.Scripting/Spells/Spells Recruit/Disarm.cs, saga-revised/Saga.Scripting/Spells/Spells Recruit/Polleo Shot.cs, saga-revised/Saga.Scripting/Spells/Spells Recruit/Piercing Shot.cs, saga-revised/Saga.Scripting/Spells/Spells Recruit/Rotating FireShot.cs。根据以上分析，用一句话概括程序的整体功能。
 
 |文件路径|功能|
 |--------|----|
@@ -390,7 +382,6 @@ SMSG_01_LOGINAWNSER.cs | 登录响应消息类，处理登录请求的响应
 
 程序整体功能是实现了不同职业的技能效果，包括Recruit和Enchanter职业的技能。
 
-> 用一张Markdown表格简要描述以下文件的功能：saga-revised/Saga.Scripting/Spells/Spells Enchanter/Memorize.cs, saga-revised/Saga.Scripting/Spells/Spells Enchanter/Fire Resistance.cs, saga-revised/Saga.Scripting/Spells/Spells Enchanter/Sinister Strike.cs, saga-revised/Saga.Scripting/Spells/Spells Enchanter/Weapon Blessing.cs, saga-revised/Saga.Scripting/Spells/Spells Enchanter/Lightning Strike.cs, saga-revised/Saga.Scripting/Spells/Spells Enchanter/Mental Training.cs, saga-revised/Saga.Scripting/Spells/Spells Enchanter/Ice Resistance.cs, saga-revised/Saga.Scripting/Spells/Spells Enchanter/Mental Power.cs, saga-revised/Saga.Scripting/Spells/Spells Enchanter/Sword Stick Stance.cs, saga-revised/Saga.Scripting/Cave of Emir B2/Trader.cs, saga-revised/Saga.Scripting/Item - Templates/Templates.ActionObject.cs, saga-revised/Saga.Scripting/Item - Templates/Templates.InteractiveItem.cs, saga-revised/Saga.Scripting/Item - Templates/Templates.QuestBoard.cs, saga-revised/Saga.Scripting/Item - Templates/Templates.MailBox.cs, saga-revised/Saga.Scripting/Item - Templates/Templates.KaftraMailbox.cs, saga-revised/Saga.Scripting/Item - Templates/Templates.Book.cs。根据以上分析，用一句话概括程序的整体功能。
 
 | 文件                                                         | 功能                                                         |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -413,7 +404,6 @@ SMSG_01_LOGINAWNSER.cs | 登录响应消息类，处理登录请求的响应
 
 整体功能：该项目是一个角色扮演游戏的源代码，包括不同职业的技能和效果实现，地图中的可交互物品和角色，以及任务面板、商人和邮箱等功能。
 
-> 用一张Markdown表格简要描述以下文件的功能：saga-revised/Saga.Scripting/Dummy Templates/NpcWithMysql.cs, saga-revised/Saga.Scripting/Alfheim/Eglon.cs, saga-revised/Saga.Scripting/Templates/Blacksmith.Waynedi.cs, saga-revised/Saga.Scripting/Console/gmcommands.cs, saga-revised/Saga.Scripting/Console/Console.WarpToNpc.cs, saga-revised/Saga.Scripting/Mobs - Templates/Class1.cs, saga-revised/Saga.Scripting/Mobs - Templates/Templates.RandomizedMonster.cs, saga-revised/Saga.Scripting/Mobs - Templates/Templates.FrozenMonster.cs, saga-revised/Saga.Scripting/Npc - Templates/Template.Shop.cs, saga-revised/Saga.Scripting/Npc - Templates/Template.Blacksmith.cs, saga-revised/Saga.Scripting/Npc - Templates/Template.Warper.cs, saga-revised/Saga.Scripting/Npc - Templates/Template.Catheleya.cs, saga-revised/Saga.Scripting/Npc - Templates/Template.Skillmaster.cs, saga-revised/Saga.Scripting/Npc - Templates/Template.EquipmentTrader.cs, saga-revised/Saga.Scripting/Npc - Templates/Template.Ship.cs, saga-revised/Saga.Scripting/Npc - Templates/Template.Kaftra.cs。根据以上分析，用一句话概括程序的整体功能。
 
 | 文件路径                                                  | 功能描述                                                     |
 | ------------------------------------------------------- | ------------------------------------------------------------ |
@@ -436,7 +426,6 @@ SMSG_01_LOGINAWNSER.cs | 登录响应消息类，处理登录请求的响应
 
 整体而言，该程序实现了一个角色扮演游戏，包括了不同职业的技能和效果、地图中的可交互物品和角色、任务面板、商人和邮箱等功能。
 
-> 用一张Markdown表格简要描述以下文件的功能：saga-revised/Saga.Scripting/Npc - Templates/Template.Auctioneer.cs, saga-revised/Saga.Scripting/Npc - Templates/Template.Npc.cs, saga-revised/Saga.Scripting/Npc - Templates/Template.Guide.cs, saga-revised/Saga.Scripting/Npc - Templates/Template.ShopableTrader.cs, saga-revised/Saga.Scripting/Npc - Templates/Template.Trader.cs, saga-revised/Saga.Scripting/Properties/AssemblyInfo.cs, saga-revised/Saga.Scripting/Zones/ShipZone.cs, saga-revised/Saga.Scripting/Zones/IndoorMap.cs。根据以上分析，用一句话概括程序的整体功能。
 
 文件路径 | 功能描述
 --- | ---
