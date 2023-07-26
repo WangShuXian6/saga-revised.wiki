@@ -2112,3 +2112,87 @@
 | Saga.Map/Packets/0x12/SMSG_SCREENSHOTALLOWED.cs            | 处理服务器对于截图请求的响应信息                     |
 | Saga.Map/Packets/0x12/CMSG_FRIENDLIST_UNREGISTER.cs        | 发送删除好友注册请求到服务器                       |
 
+
+
+### Saga.Map.Utils
+
+| 文件                                              | 功能                                             |
+| ------------------------------------------------- | ------------------------------------------------ |
+| Utils/Resources/SingletonNotificationStrings.resx                 | 存储预加载的通知消息字符串资源                   |
+| Utils/Resources/SingletonNotificationStrings.Designer.cs|查找本地化字符串的资源文件。|
+| Utils/Interfaces/IArtificialIntelligence.cs                        | 定义处理人工智能行为的接口                         |
+| Utils/Interfaces/OpenBook.cs                                       | 定义用于处理打开书籍的接口                       |
+| Utils/Interfaces/IDatabase.cs                                      | 定义数据管理接口，用于连接和交互数据库             |
+| Utils/Interfaces/ISelectable.cs                                    | 定义可选择对象的能力接口                           |
+| Utils/Interfaces/ILootable.cs                                      | 标记对象是否为战利品的接口                         |
+| Utils/Interfaces/IQueryProvider.cs                                 | 定义查询提供程序接口                               |
+| Utils/Definitions/IO/ShopReader.cs                                     | 读取商店信息的工具类                             |
+| Utils/Definitions/IO/TraderReader.cs                                   | 读取交易者信息的工具类                           |
+| Utils/Definitions/IO/GuideReader.cs                                    | 读取指南信息的工具类                             |
+| Utils/Definitions/IO/DialogReader.cs                                   | 读取对话框信息的工具类                           |
+| Utils/Definitions/Paths/Path.Waypoints.cs                                 | 处理路径的类，包含路径点信息                       |
+| Utils/Definitions/Misc/TradeSession.cs                                   | 处理交易会话的类                                 |
+| Utils/Definitions/Misc/CommaDelimitedString.cs                           | 处理逗号分隔字符串的类                             |
+| Utils/Definitions/Misc/BoundingBox.cs                                    | 创建边界框并进行碰撞检测的类                       |
+| Utils/Definitions/Misc/AuctionArgument.cs                                | 用于拍卖的参数类                                 |
+| Utils/Definitions/Misc/Rag2Container.cs                   | 提供资源管理和路径处理的功能                              |
+| Utils/Definitions/Misc/AdditionState.cs                   | 表示附加状态并具有更新和过期功能                          |
+| Utils/Definitions/Misc/MediumReference.cs                 | 提供缓存和自动销毁机制的功能                              |
+| Utils/Definitions/Misc/QueryParameterCollection.cs        | 用于传递数据库查询参数的集合类                            |
+| Utils/Definitions/Misc/Skill.cs                           | 表示游戏技能的相关信息                                    |
+| Utils/Definitions/Misc/ShipZone.cs                        | 管理船舶区域的乘客和船上乘客的信息                        |
+| Utils/Definitions/Misc/MarketSearchArgument.cs            | 存储市场搜索的参数值                                      |
+| Utils/Definitions/Misc/Mail.cs                            | 表示邮件的相关信息，包括收件人、主题、内容等              |
+| Utils/Definitions/Misc/PartySession.cs                    | 管理团队会话，包含多个角色                              |
+| Utils/Definitions/Misc/SpellArgument.cs                   | 处理技能相关参数和逻辑                                    |
+| Utils/Definitions/Misc/Pool.cs                            | 对象池管理的泛型类                                        |
+| Utils/Definitions/Misc/MailItem.cs                        | 表示邮件的物品附件                                        |
+| Utils/Definitions/Misc/Heightmap.cs                       | 存储地图的高度信息                                        |
+| Utils/Definitions/Misc/Matrix.cs                          | 执行矩阵转换操作                                          |
+| Utils/Structures/EventItem.cs                       | 用于在数据库参数中使用的结构体                            |
+| Utils/Structures/HateCollection.cs                  | 管理对象的仇恨级别                                        |
+| Utils/Structures/AdditionTypes.cs | 定义了用于加法运算的两个结构体 |
+| Utils/Structures/GMCommand.cs | 定义了GM指令的结构体和属性 |
+| Utils/Structures/Rag2Collection.cs | 实现了用于存储和管理Rag2Items的集合类 |
+| Utils/Structures/TradelistContainer.cs | 提供了交易列表容器的功能 |
+| Utils/Structures/BaseTradelist.cs | 定义了基础的交易列表类和结构体 |
+| Utils/Structures/NpcFunction.cs | 包含了NPC函数的基类和相关方法 |
+| Utils/Structures/ShopCollection.cs | 实现了商店集合的功能 |
+| Utils/Structures/Rotator.cs | 定义了旋转器结构和相关方法 |
+| Utils/Structures/BaseShopCollection.cs | 提供了基础的商店集合类 |
+| Utils/Structures/WeaponCollection.cs | 用于管理武器的集合类 |
+| Utils/Structures/Shoplist.cs | 实现了商店列表的功能 |
+| Utils/Structures/Structures.cs | 定义了多个结构体和类，包含角色、商店等相关信息 |
+| Utils/Structures/JobChangeCollection.cs | 处理角色职业转换的集合类 |
+| Utils/Structures/Point.cs | 定义了三维坐标点的结构体 |
+| Utils/Structures/BookstoreCollection.cs | 实现了书店集合的功能 |
+| Utils/Enumarations/DialogTypes.cs | 定义了对话框按钮类型的枚举 |
+| Utils/Enumarations/AdditionBonus.cs | 定义生成数字和对应值的包含在字典中的附加奖励的枚举类型 |
+| Utils/Enumarations/GeneralErrors.cs | 定义一系列通用错误的枚举值，如角色等级不够、性别不匹配等 |
+| Utils/Enumarations/PartyErrors.cs | 定义与团队有关的错误情况的枚举值，如加入团队被拒绝、团队不存在等 |
+| Utils/Enumarations/TradeResults.cs | 定义交易结果的枚举类型，包括成功交易、物品不足等 |
+| Utils/Enumarations/JobTypes.cs | 列出不同职业类型的枚举值 |
+| Utils/Enumarations/SkillContext.cs | 定义技能的不同上下文的枚举类型 |
+| Utils/Enumarations/ZoneType.cs | 定义地图的类型的枚举值，如地牢、村庄等 |
+| Utils/Enumarations/ItemUpdateReasons.cs | 定义物品更新的原因的枚举值，如获得职业等级、经验等 |
+| Utils/Enumarations/WeaponTypes.cs | 列举不同的武器类型的枚举值 |
+| Utils/Enumarations/Reasons_CharInfo.cs | 定义角色更新原因的枚举值，如获得职业等级、经验等 |
+| Utils/Enumarations/WeatherTypes.cs | 列举不同天气类型的枚举值 |
+| Utils/Enumarations/TradeSupplyErrors.cs | 定义交易供应错误的枚举值，如物品不足、金钱不足等 |
+| Utils/Enumarations/Stances.cs | 定义不同姿势的枚举值，如站立、坐下、躺下等 |
+| Utils/Enumarations/Reasons_TakeDamage.cs | 定义造成伤害的原因的枚举值，如摔倒、窒息等 |
+| Utils/Enumarations/SearchFlags.cs | 标识不同搜索条件的枚举值，如角色、地图物品等 |
+| Utils/Library/CommonFunctions.cs | 提供了一系列常用功能方法，包括处理NPC对话、更新角色信息、发送战斗状态等 |
+|Utils/Library/Common.Experience.cs|处理角色经验和升级的相关操作。|
+|Utils/Library/Common.Items.cs|管理角色物品和添加物品的公共功能。|
+|Utils/Library/Common.Special.cs|提供一些特殊功能，如获取购物清单、传送表和战利品列表。|
+|Utils/Library/CommonDialogs.cs|打开对话框显示特殊技能列表的功能。|
+|Utils/Library/Common.Actions.cs|执行特定操作，如踢出角色、设置GM级别等。|
+|Utils/Library/Generator.Random.cs|生成随机数的工具类。|
+|Utils/Library/Mathemetics.Yaw.cs|处理角度值的转换和范围判断的数学工具类。|
+|Utils/Library/Common.Errors.cs|处理错误信息的公共方法。|
+|Utils/Library/Common.Durabillity.cs|管理角色武器和装备的耐久度。|
+|Utils/Library/Common.Skills.cs|处理角色技能的相关操作。|
+|Utils/Library/Common.Internal.cs|提供一些内部方法，处理角色相关功能。|
+|Utils/Library/Mathemetics.Vector.cs|处理向量和距离计算的数学工具类。|
+
