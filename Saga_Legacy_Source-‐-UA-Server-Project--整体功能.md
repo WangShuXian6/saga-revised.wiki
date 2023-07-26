@@ -836,7 +836,7 @@
 | SagaMap/Skills/Additions/Global/DefaultStance.cs | 处理全局技能附加效果：默认姿态        |
 | SagaMap/Skills/Additions/Global/DefaultPassiveSkill.cs | 处理全局技能附加效果：默认被动技能    |
 | --- | --- |
-| SagaMap/Skills/Additions/Novice/ShortSwordMastery.cs | 处理剑士技能：短剑精通               |
+| SagaMap/Skills/Additions/Novice/ShortSwordMastery.cs | 处理初心者技能：短剑精通               |
 | SagaMap/Skills/Additions/Novice/Integritas.cs | 处理初心者技能：坚韧                   |
 | --士兵- | --- |
 | SagaMap/Skills/Additions/Recruit/CloseOrderDrill.cs | 处理士兵技能：紧凑阵型训练           |
