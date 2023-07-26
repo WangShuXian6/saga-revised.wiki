@@ -918,8 +918,12 @@
 
 
 
+
 ### xml
+
+
 | 文件名                                                   | 功能                                                         |
+| --- | --- |
 | Saga_Legacy_Source/ConfigFiles/MapConfig.xml       | 存储地图配置信息的XML文件                             |
 | Saga_Legacy_Source/ConfigFiles/CharConfig.xml       | 存储角色配置信息的XML文件                            |
 | Saga_Legacy_Source/SagaLogin/bin/Debug/Db4objects.Db4o.xml | Db4o数据库配置文件                                      |
