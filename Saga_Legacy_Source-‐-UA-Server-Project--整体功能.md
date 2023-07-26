@@ -602,3 +602,313 @@
 | SagaMap/SagaMap_vs2008.csproj | 一个用于管理和组织Saga游戏中不同职业的技能类型、角色事件和任务的C#控制台应用程序项目。 |
 | SagaMap/SagaMap.csproj        | 一个用于处理与地图相关的操作，包括角色移动、技能施放和任务完成等功能的C#控制台应用程序项目。 |
 
+
+
+
+
+### SagaScripts
+
+| 文件路径 | 功能描述 |
+| --- | --- |
+| SagaScripts/npcs/KafraMailBox.cs | 实现了可点击的Kafra邮箱，用于处理任务和物品交易。 |
+| SagaScripts/npcs/Hod_f01/Tevez.cs | 定义了NPC Tevez，用于与玩家进行对话和交互。 |
+| SagaScripts/npcs/Hod_f01/Menno.cs | 定义了NPC Menno，处理物品制作和交换规则。 |
+| SagaScripts/npcs/Hod_f01/Arolas.cs | 定义了NPC Arolas Botolph，处理任务和对话交互。 |
+| SagaScripts/npcs/Hod_f01/Denev.cs | 定义了NPC Denev，实现了一系列对话和导航点设置。 |
+| SagaScripts/npcs/Hod_f01/Ivo.cs | 定义了NPC Ivo Stover，实现了与玩家的对话交互和特定对话文本的显示。 |
+| SagaScripts/npcs/Hod_f01/Nolang.cs | 定义了NPC Nolang，实现了一系列初始化方法和按钮点击事件的处理。 |
+| SagaScripts/npcs/Hod_f01/Az.cs | 定义了NPC Az Askew，实现了与玩家的对话交互和任务步骤的处理。 |
+| SagaScripts/npcs/Hod_f01/Zarko.cs | 定义了NPC Zarko，包含了与玩家交互和任务奖励等逻辑的脚本。 |
+| SagaScripts/npcs/Hod_f01/Shelphy.cs | 实现了NPC Shelphy，用于处理对话和一些属性的设置。 |
+| SagaScripts/npcs/Hod_f01/Clerd.cs | 定义了NPC Clerd，包含了对话和任务处理的方法。 |
+| SagaScripts/npcs/Hod_f01/Vester.cs | 定义了NPC Vester，用于与玩家进行对话交互，并设置了相关属性。 |
+| SagaScripts/npcs/Hod_f01/Alfons.cs | 定义了NPC Alfons，实现了与玩家的对话交互和任务处理。 |
+| SagaScripts/npcs/Hod_f01/Scacciano.cs | 控制Scacciano Morrigan NPC的行为，并处理任务和奖励逻辑。 |
+| SagaScripts/npcs/Hod_f01/Eind.cs | 实现了NPC Eind，用于与玩家进行对话交互，并设置了相关属性。 |
+| SagaScripts/npcs/Hod_f01/Knightdagger.cs | 定义了NPC Knightdagger，包含了一些初始化和按钮点击的逻辑。 |
+| SagaScripts/npcs/Hod_f01/QuestHandlers/6.cs                         | 处理任务编号为6的任务步骤                        |
+| SagaScripts/npcs/Hod_f01/QuestHandlers/333.cs                       | 处理任务编号为333的任务步骤                      |
+| SagaScripts/npcs/Hod_f01/QuestHandlers/334.cs                       | 处理任务编号为334的任务步骤                      |
+| SagaScripts/npcs/Hod_f01/QuestHandlers/25.cs                        | 处理任务编号为25的任务步骤                       |
+| SagaScripts/npcs/Hod_f01/Mailboxes/KafraMailBoxes.cs                 | 定义了角色NPC与玩家之间的邮件交互功能和处理       |
+| SagaScripts/npcs/Hod_f01/MapItems/MapItems.cs                        | 定义了地图中各种物体的属性和行为                  |
+| SagaScripts/npcs/Hod_f01/QuestBoards/MissionBoard.cs                 | 定义了任务面板的属性和行为                        |
+| SagaScripts/npcs/Hod_f01/Shops/Averro.cs                             | 定义了NPC商店Averro的交易和功能                    |
+| SagaScripts/npcs/Hod_f01/Shops/Klaret.cs                             | 定义了NPC商店Klaret的交易和任务奖励                |
+| SagaScripts/npcs/Hod_f01/Shops/Misha.cs                              | 定义了NPC商店Misha的交易和任务处理逻辑             |
+| SagaScripts/npcs/Hod_f01/Warpers/MartinJay.cs                        | 定义了NPC角色Martin Jay的传送和交互功能             |
+| SagaScripts/npcs/Hod_f01/Warpers/ErskineLyndon.cs                    | 定义了NPC角色Erskine Lyndon的传送和交互功能        |
+| SagaScripts/npcs/Hod_f01/Warpers/ChrisSeidel.cs                      | 定义了NPC角色Chris Seidel的传送和交互功能          |
+| SagaScripts/npcs/Hod_f01/Skillmaster/Miroslav.cs                      | 定义了NPC角色Miroslav的技能训练和交互功能           |
+| SagaScripts/npcs/cog_f01_02/Sneaker.cs                               | 定义了NPC角色Sneaker的行为和交互                   |
+| SagaScripts/npcs/cog_f01_02/Heisude.cs                               | 定义了NPC角色Heisude的行为和交互                   |
+| SagaScripts/npcs/cog_f01_02/Sef.cs | 实现了游戏角色NPC "Sef Coward" 的任务处理和对话功能。 |
+| SagaScripts/npcs/cog_f01_02/Hanna.cs | 实现了游戏角色NPC "Hanna" 的每日对话功能。 |
+| SagaScripts/npcs/cog_f01_02/Maien.cs | 实现了游戏角色NPC "Maien" 的初始化和对话功能。 |
+| SagaScripts/npcs/cog_f01_02/Jacques.cs | 定义了游戏角色NPC "Jacques" 的初始化和交互功能。 |
+| SagaScripts/npcs/cog_f01_02/Yan.cs | 实现了游戏角色NPC "Yan" 的对话和交互功能。 |
+| SagaScripts/npcs/cog_f01_02/Berickson.cs | 实现了游戏角色NPC "Berickson" 的初始化和对话按钮功能。 |
+| SagaScripts/npcs/cog_f01_02/Tobi.cs | 实现了游戏角色NPC "Tobi Hull" 的初始化和对话触发功能。 |
+| SagaScripts/npcs/cog_f01_02/Emiel.cs | 实现了游戏角色NPC "Emiel" 的初始化和对话按钮功能。 |
+| SagaScripts/npcs/cog_f01_02/Ireyneal.cs | 实现了游戏角色NPC "Ireyneal" 的交互、任务触发和奖励功能。 |
+| SagaScripts/npcs/cog_f01_02/Fabian.cs | 实现了游戏角色NPC "Fabian" 的初始化和按钮点击响应功能。 |
+| SagaScripts/npcs/cog_f01_02/Evy.cs | 实现了游戏角色NPC "Evy" 的初始化和对话按钮功能。 |
+| SagaScripts/npcs/cog_f01_02/Seberin.cs | 实现了游戏角色NPC "Seberin" 的初始化和对话按钮功能。 |
+| SagaScripts/npcs/cog_f01_02/Moritz.cs | 实现了游戏角色NPC "Moritz Blauvelt" 的对话、任务触发和奖励功能。 |
+| SagaScripts/npcs/cog_f01_02/Edmund.cs | 实现了游戏角色NPC "Edmund" 的初始化和对话按钮功能。 |
+| SagaScripts/npcs/cog_f01_02/Alef.cs | 实现了游戏角色NPC "Alef" 的初始化和对话功能。 |
+| SagaScripts/npcs/cog_f01_02/Oliver.cs | 实现了游戏角色NPC "Oliver" 的初始化和对话按钮功能。 |
+| SagaScripts/npcs/cog_f01_02/Ruud.cs   | 实现游戏中角色NPC Ruud 的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/cog_f01_02/Benjei.cs | 实现游戏中角色NPC Benjei 的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/cog_f01_02/Quill.cs  | 实现游戏中角色NPC Quill 的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/cog_f01_02/Mailboxes/MailBox.cs | 实现游戏中邮箱 MailBox 的初始化和消息处理功能。             |
+| SagaScripts/npcs/cog_f01_02/Mailboxes/KafraMailBoxes.cs | 实现游戏中邮局邮箱 KafraMailBox 的初始化和消息处理功能。      |
+| SagaScripts/npcs/cog_f01_02/MapItems/MapItems.cs | 实现游戏中地图物品的初始化和相关操作功能。                     |
+| SagaScripts/npcs/cog_f01_02/QuestBoards/MissionBoard.cs | 实现游戏中任务公告板的初始化和任务处理功能。                 |
+| SagaScripts/npcs/cog_f01_02/Shops/Dereck.cs | 实现游戏中商店 NPC Dereck 的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/cog_f01_02/Shops/Gretchel.cs | 实现游戏中商店 NPC Gretchel 的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/cog_f01_02/Warpers/BenjaminMeier.cs | 实现游戏中传送 NPC Benjamin Meier 的初始化、对话、交互和传送功能。 |
+| SagaScripts/npcs/Prt_f03/Glasshood.cs | 实现游戏中角色NPC Glasshood 的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f03/Parios.cs   | 实现游戏中角色NPC Parios 的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f03/Warpers/BillSlinger.cs | 实现游戏中传送 NPC BillSlinger 的初始化、对话、交互和传送功能。 |
+| SagaScripts/npcs/Prt_f03/Warpers/BenjaminMeier.cs | 实现游戏中传送 NPC Benjamin Meier 的初始化、对话、交互和传送功能。 |
+| SagaScripts/npcs/Prt_f03/Skillmaster/Thara.cs | 实现游戏中技能大师 NPC Thara 的初始化、对话、交互、技能学习和技能重置等功能。 |
+| SagaScripts/npcs/Prt_f04/Kuno.cs      | 实现游戏中角色NPC Kuno 的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f04/Shantos.cs            | 实现了游戏中Shantos NPC的初始化、对话、任务触发和奖励功能   |
+| SagaScripts/npcs/Prt_f04/Arno.cs               | 实现了游戏中Arno NPC的初始化、对话、任务触发和奖励功能      |
+| SagaScripts/npcs/Prt_f04/Rufus.cs              | 实现了游戏中Rufus NPC的初始化、对话、任务触发和奖励功能     |
+| SagaScripts/npcs/Prt_f04/Mailboxes/KafraMailBoxes.cs | 实现了游戏中凯夫拉邮箱的功能，包括邮箱的位置和交互         |
+| SagaScripts/npcs/Prt_f04/MapItems.cs           | 实现了游戏中地图物品的初始化和交互功能                    |
+| SagaScripts/npcs/Prt_f04/QuestBoards/MissionBoard.cs | 实现了游戏中任务板的初始化和任务接受功能                    |
+| SagaScripts/npcs/Prt_f04/Warpers/NicholasSid.cs  | 实现了游戏中NicholasSid角色的初始化和交互功能               |
+| SagaScripts/npcs/Prt_f04/Warpers/CymonLucy.cs   | 实现了游戏中CymonLucy角色的初始化和交互功能                |
+| SagaScripts/npcs/Prt_f04/Warpers/OliverGraf.cs  | 实现了游戏中OliverGraf角色的初始化和交互功能               |
+| SagaScripts/npcs/Prt_f04/Warpers/RodrigoDiaz.cs | 实现了游戏中RodrigoDiaz角色的初始化和交互功能              |
+| SagaScripts/npcs/Prt_f04/Skillmaster/Thara.cs   | 实现了游戏中技能大师Thara角色的初始化和交互功能            |
+| SagaScripts/npcs/Hod_d02/LentzBartul.cs        | 实现了游戏中LentzBartulNPC的初始化和交互功能                |
+| SagaScripts/npcs/Hod_d02/Shops/CorinaOrgden.cs | 实现了游戏中CorinaOrgdenNPC的商店功能                      |
+| SagaScripts/npcs/cog_f01_01/Silvia.cs         | 实现了游戏中Silvia NPC角色的初始化和交互功能               |
+| SagaScripts/npcs/cog_f01_01/Claus.cs          | 实现了游戏中Claus NPC角色的初始化和交互功能                |
+| SagaScripts/npcs/cog_f01_01/Otto.cs           | 实现了游戏中Otto NPC角色的初始化和交互功能                 |
+| SagaScripts/npcs/cog_f01_01/Mikel.cs                           | 实现了一个NPC角色的初始化和交互功能       |
+| SagaScripts/npcs/cog_f01_01/Lungberk.cs                        | 实现了另一个NPC角色的初始化和交互功能     |
+| SagaScripts/npcs/cog_f01_01/BenjaminMeier.cs                   | 实现了NPC角色的初始化、对话和任务触发功能 |
+| SagaScripts/npcs/cog_f01_01/Rita.cs                            | 实现了NPC角色的对话和交互功能             |
+| SagaScripts/npcs/cog_f01_01/JojeffHofman.cs                    | 实现了NPC角色的初始化、对话和交互功能     |
+| SagaScripts/npcs/cog_f01_01/Tilo.cs                            | 实现了NPC角色的初始化和交互功能           |
+| SagaScripts/npcs/cog_f01_01/Bruger.cs                          | 实现了NPC角色的初始化、对话和交互功能     |
+| SagaScripts/npcs/cog_f01_01/Rossen.cs                          | 实现了NPC角色的初始化、对话和交互功能     |
+| SagaScripts/npcs/cog_f01_01/Heidi.cs                           | 实现了NPC角色的初始化、对话和交互功能     |
+| SagaScripts/npcs/cog_f01_01/HeinzSchtufelt.cs                  | 实现了NPC角色的初始化、对话和交互功能     |
+| SagaScripts/npcs/cog_f01_01/Pretan.cs                          | 实现了NPC角色的初始化、对话和交互功能     |
+| SagaScripts/npcs/cog_f01_01/Artnaf.cs                          | 实现了NPC角色的初始化、对话和交互功能     |
+| SagaScripts/npcs/cog_f01_01/Alix.cs                            | 实现了NPC角色的初始化、对话和交互功能     |
+| SagaScripts/npcs/cog_f01_01/Anche.cs                           | 实现了NPC角色的初始化、对话和交互功能     |
+| SagaScripts/npcs/cog_f01_01/Yosef.cs                           | 实现了NPC角色的初始化和交互功能           |
+| SagaScripts/npcs/cog_f01_01/Mastis.cs                          | 实现了NPC角色的初始化、对话和交互功能     |
+| SagaScripts/npcs/cog_f01_01/Chest.cs | 定义了一个Chest类，继承自Npc类，用于实现游戏中的宝箱角色的初始化和交互功能。 |
+| SagaScripts/npcs/cog_f01_01/Holstein.cs | 定义了一个Holstein类，继承自Npc类，用于实现游戏中的Holstein角色的初始化和交互功能。 |
+| SagaScripts/npcs/cog_f01_01/Mailboxes/MailBox.cs | 定义了一个MailBox类，继承自MapItem类，用于实现游戏中的邮局信箱角色的初始化和交互功能。 |
+| SagaScripts/npcs/cog_f01_01/Mailboxes/KafraMailBoxes.cs | 定义了几个邮局信箱类，分别对应不同的位置，用于实现游戏中的邮局信箱角色的初始化和交互功能。 |
+| SagaScripts/npcs/cog_f01_01/MapItems/MapItems.cs | 定义了多个地图物品的初始化数据，用于丰富游戏地图中的物品和交互体验。 |
+| SagaScripts/npcs/cog_f01_01/QuestBoards/MissionBoard.cs | 定义了几个任务板类，用于实现游戏中的任务板角色的初始化和任务触发功能。 |
+| SagaScripts/npcs/cog_f01_01/Shops/Chayenne.cs | 定义了一个Chayenne类，继承自Npc类，用于实现游戏中的商店角色的初始化和交互功能。 |
+| SagaScripts/npcs/cog_f01_01/Skillmaster/Jurgen.cs | 定义了一个Jurgen类，继承自Npc类，用于实现游戏中的技能大师角色的初始化和交互功能。 |
+| SagaScripts/npcs/cog_f01_01/Skillmaster/Alina.cs | 定义了一个Alina类，继承自Npc类，用于实现游戏中的技能大师角色的初始化和交互功能。 |
+| SagaScripts/npcs/Alf_f02/BrionacJungteibe.cs | 定义了一个BrionacJungteibe类，继承自Npc类，用于实现游戏中的BrionacJungteibe角色的初始化和交互功能。 |
+| SagaScripts/npcs/Alf_f02/AzothHohenheim.cs | 定义了一个AzothHohenheim类，继承自Npc类，用于实现游戏中的AzothHohenheim角色的初始化和交互功能。 |
+| SagaScripts/npcs/Alf_f02/LimeSasha.cs | 定义了一个LimeSasha类，继承自Npc类，用于实现游戏中的LimeSasha角色的初始化和交互功能。 |
+| SagaScripts/npcs/Alf_f02/Warpers/Mel.cs | 定义了一个Mel类，继承自Npc类，用于实现游戏中的传送NPC角色的初始化和交互功能。 |
+| SagaScripts/npcs/Alf_f02/Warpers/Trianoton.cs | 定义了一个Trianoton类，继承自Npc类，用于实现游戏中的传送NPC角色的初始化和交互功能。 |
+| SagaScripts/npcs/Alf_f02/Warpers/Pran.cs | 定义了一个Pran类，继承自Npc类，用于实现游戏中的传送NPC角色的初始化和交互功能。 |
+| SagaScripts/npcs/Alf_f02/Warpers/Ivadel.cs | 定义了一个Ivadel类，继承自Npc类，用于实现游戏中的传送NPC角色的初始化和交互功能。 |
+| SagaScripts/npcs/Alf_f02/Skillmaster/EitriVin.cs | 该文件实现了Alf_f02地图上的技能大师NPC角色的初始化、对话、交互和任务触发功能。 |
+| SagaScripts/npcs/Custom Scripts/ChiiReset.cs | 该文件是一个自定义脚本，用于重置角色的统计数据。                 |
+| SagaScripts/npcs/Ships/CogniToPron.cs | 该文件实现了从Cogni（科格尼）到Pron（普隆）的船只交通功能。           |
+| SagaScripts/npcs/Ships/PronToCogni.cs | 该文件实现了从Pron（普隆）到Cogni（科格尼）的船只交通功能。           |
+| SagaScripts/npcs/Ships/PronToHode.cs | 该文件实现了从Pron（普隆）到Hode（霍德）的船只交通功能。             |
+| SagaScripts/npcs/Ships/HodeToPron.cs | 该文件实现了从Hode（霍德）到Pron（普隆）的船只交通功能。             |
+| SagaScripts/npcs/cog_f02/Isidor.cs | 该文件实现了cog_f02地图上的Isidor NPC角色的初始化、对话、任务触发和奖励等功能。 |
+| SagaScripts/npcs/cog_f02/Lucia.cs | 该文件实现了cog_f02地图上的Lucia NPC角色的初始化、对话、任务触发和奖励等功能。 |
+| SagaScripts/npcs/cog_f02/Dieter.cs | 该文件实现了cog_f02地图上的Dieter NPC角色的初始化、对话、任务触发和奖励等功能。 |
+| SagaScripts/npcs/cog_f02/Mailboxes/KafraMailBoxes.cs | 该文件实现了cog_f02地图上的Kafra邮箱功能。                       |
+| SagaScripts/npcs/cog_f02/MapItems/MapItems.cs | 该文件实现了cog_f02地图上的地图物品功能。                         |
+| SagaScripts/npcs/cog_f02/QuestBoards/MissionBoard.cs | 该文件实现了cog_f02地图上的任务板功能。                           |
+| SagaScripts/npcs/cog_f02/Warpers/MattSinclair.cs | 该文件实现了cog_f02地图上的Warpers角色Matt Sinclair的初始化、对话和传送功能。 |
+| SagaScripts/npcs/cog_f02/Warpers/BobbyGrant.cs | 该文件实现了cog_f02地图上的Warpers角色Bobby Grant的初始化、对话和传送功能。 |
+| SagaScripts/npcs/cog_f02/Skillmaster/Julia.cs | 该文件实现了cog_f02地图上的技能大师NPC角色的初始化、对话、交互和任务触发功能。 |
+| SagaScripts/npcs/XmasTrees/1269-Cognito_f02.cs | 该文件实现了1269-Cognito_f02地图上的圣诞树NPC角色的初始化、对话和奖励功能。 |
+| SagaScripts/npcs/XmasTrees/1269-Prontera.cs | 实现1269号NPC角色的初始化和交互功能 |
+| SagaScripts/npcs/XmasTrees/1269-Hodemimes.cs | 实现1269号NPC角色的初始化和特定对话功能 |
+| SagaScripts/npcs/XmasTrees/1269-Alfheim.cs | 实现1269号NPC角色的初始化和特定对话功能 |
+| SagaScripts/npcs/TempWarpers/PronToHodem.cs | 实现从Prontera传送到Hodemimes的传送功能 |
+| SagaScripts/npcs/TempWarpers/CognToPront.cs | 实现从Cognito传送到Prontera的传送功能 |
+| SagaScripts/npcs/TempWarpers/PronToCognito.cs | 实现从Prontera传送到Cognito的传送功能 |
+| SagaScripts/npcs/TempWarpers/HodeToPron.cs | 实现从Hodemimes传送到Prontera的传送功能 |
+| SagaScripts/npcs/Alf_f03/SeahIconium.cs | 实现特定地图上SeahIconium NPC的初始化和交互功能 |
+| SagaScripts/npcs/Alf_f03/Skillmaster/BrueckeWalter.cs | 实现特定地图上BrueckeWalter NPC的初始化和技能交互功能 |
+| SagaScripts/npcs/Prt_f02/Sabena.cs | 实现Prt_f02地图上Sabena NPC的初始化、对话和任务功能 |
+| SagaScripts/npcs/Prt_f02/Lothair.cs | 实现Prt_f02地图上Lothair NPC的初始化和交互功能 |
+| SagaScripts/npcs/Prt_f02/Mitzi.cs | 实现Prt_f02地图上Mitzi NPC的初始化、对话和任务功能 |
+| SagaScripts/npcs/Prt_f02/Quadro.cs | 实现Prt_f02地图上Quadro NPC的初始化、对话和任务功能 |
+| SagaScripts/npcs/Prt_f02/Henna.cs | 实现Prt_f02地图上Henna NPC的初始化和任务功能 |
+| SagaScripts/npcs/Prt_f02/Alment.cs | 实现Prt_f02地图上Alment NPC的初始化、对话和任务功能 |
+| SagaScripts/npcs/Prt_f02/Orak.cs | 实现Prt_f02地图上Orak NPC的初始化和交互功能 |
+| SagaScripts/npcs/Prt_f02/Hanne.cs        | 初始化、对话和交互功能的NPC角色类。                            |
+| SagaScripts/npcs/Prt_f02/Achim.cs        | 初始化、对话和任务处理的NPC角色类。                            |
+| SagaScripts/npcs/Prt_f02/Nernst.cs       | 初始化、按钮点击和任务处理的NPC角色类。                        |
+| SagaScripts/npcs/Prt_f02/Mailboxes/KafraMailBoxes.cs | 包含多个邮局信箱类，用于处理信箱操作。                        |
+| SagaScripts/npcs/Prt_f02/MapItems/MapItems.cs        | 定义了不同的地图物品类，实现地图物品的初始化和操作。            |
+| SagaScripts/npcs/Prt_f02/QuestBoards/MissionBoard.cs   | 定义了多个任务看板类，用于任务的接收和处理。                    |
+| SagaScripts/npcs/Prt_f02/Warpers/SamRamon.cs          | 实现传送NPC角色类，可以将玩家传送到指定地点。                  |
+| SagaScripts/npcs/Prt_f02/Warpers/JasonQuincy.cs       | 实现传送NPC角色类，可以将玩家传送到指定地点。                  |
+| SagaScripts/npcs/Prt_f02/Warpers/DickHenry.cs         | 实现传送NPC角色类，可以将玩家传送到指定地点。                  |
+| SagaScripts/npcs/Prt_f02/Skillmaster/Adrian.cs        | 技能训练师NPC角色类，提供玩家角色技能训练相关功能。            |
+| SagaScripts/npcs/Hod_f00/Waynedi.cs        | 初始化、对话和任务处理的NPC角色类。                            |
+| SagaScripts/npcs/Hod_f00/Whitney.cs        | 初始化、对话和任务处理的NPC角色类。                            |
+| SagaScripts/npcs/Hod_f00/Aigor.cs          | 初始化、对话和任务处理的NPC角色类。                            |
+| SagaScripts/npcs/Hod_f00/Redick.cs         | 初始化、对话和任务处理的NPC角色类。                            |
+| SagaScripts/npcs/Hod_f00/Sally.cs          | 初始化、对话和任务处理的NPC角色类。                            |
+| SagaScripts/npcs/Hod_f00/Birscha.cs        | 初始化、对话和任务处理的NPC角色类。                            |
+| SagaScripts/npcs/Hod_f00/Kwanto.cs | 实现了Kwanto NPC角色的初始化、对话和交互功能。 |
+| SagaScripts/npcs/Hod_f00/Cody.cs | 实现了Cody NPC角色的初始化、对话和交互功能，包括任务触发和奖励。 |
+| SagaScripts/npcs/Hod_f00/Conrad.cs | 实现了Conrad NPC角色的初始化、对话和交互功能，含有任务触发和商店功能。 |
+| SagaScripts/npcs/Hod_f00/KafraMailBoxes.cs | 实现了Kafra邮件箱的功能，用于处理玩家邮件系统。 |
+| SagaScripts/npcs/Hod_f00/MapItems.cs | 实现了地图上各种物品的功能，包括初始化、交互等。 |
+| SagaScripts/npcs/Hod_f00/MissionBoard.cs | 实现了任务面板的功能，用于显示和处理任务相关的信息。 |
+| SagaScripts/npcs/Hod_f00/Sez.cs | 实现了Sez NPC角色的功能，包括每日对话和任务触发等功能。 |
+| SagaScripts/npcs/Hod_f00/Noel.cs | 实现了技能大师NPC Noel的功能，包括技能学习和购买相关物品。 |
+| SagaScripts/npcs/Prt_f01/Oscar.cs | 实现了Oscar NPC角色的功能，包括对话、任务和商店功能。 |
+| SagaScripts/npcs/Prt_f01/Prado.cs | 实现了Prado NPC角色的功能，包括对话、任务和商店功能。 |
+| SagaScripts/npcs/Prt_f01/Pelshia.cs | 实现了Pelshia NPC角色的功能，包括对话、任务和商店功能。 |
+| SagaScripts/npcs/Prt_f01/Mr.Pitt.cs | 实现了Mr.Pitt NPC角色的功能，包括对话和任务功能。 |
+| SagaScripts/npcs/Prt_f01/Monika.cs | 实现了Monika NPC角色的功能，包括对话和任务功能。 |
+| SagaScripts/npcs/Prt_f01/Elisa.cs | 实现了Elisa NPC角色的功能，包括对话、任务和商店功能。 |
+| SagaScripts/npcs/Prt_f01/Joachim.cs | 实现了Joachim NPC角色的功能，包括对话、任务和商店功能。 |
+| SagaScripts/npcs/Prt_f01/Bonifaz.cs | 实现了Bonifaz NPC角色的功能，包括对话和任务功能。 |
+| SagaScripts/npcs/Prt_f01/Magnilda.cs | 实现了基于地图的游戏NPC角色系统中的Magnilda角色的初始化、对话、交互和任务触发等功能。 |
+| SagaScripts/npcs/Prt_f01/Polix.cs    | 实现了基于地图的游戏NPC角色系统中的Polix角色的初始化、对话、交互和任务触发等功能。    |
+| SagaScripts/npcs/Prt_f01/Kurt.cs     | 实现了基于地图的游戏NPC角色系统中的Kurt角色的初始化、对话、交互和任务触发等功能。     |
+| SagaScripts/npcs/Prt_f01/Zilbert.cs  | 实现了基于地图的游戏NPC角色系统中的Zilbert角色的初始化、对话、交互和任务触发等功能。  |
+| SagaScripts/npcs/Prt_f01/Pikas.cs    | 实现了基于地图的游戏NPC角色系统中的Pikas角色的初始化、对话、交互和任务触发等功能。    |
+| SagaScripts/npcs/Prt_f01/Regina.cs   | 实现了基于地图的游戏NPC角色系统中的Regina角色的初始化、对话、交互和任务触发等功能。   |
+| SagaScripts/npcs/Prt_f01/Toska.cs    | 实现了基于地图的游戏NPC角色系统中的Toska角色的初始化、对话、交互和任务触发等功能。    |
+| SagaScripts/npcs/Prt_f01/Zoschka.cs  | 实现了基于地图的游戏NPC角色系统中的Zoschka角色的初始化、对话、交互和任务触发等功能。  |
+| SagaScripts/npcs/Prt_f01/Sophie.cs   | 实现了基于地图的游戏NPC角色系统中的Sophie角色的初始化、对话、交互和任务触发等功能。   |
+| SagaScripts/npcs/Prt_f01/Rekard.cs   | 实现了基于地图的游戏NPC角色系统中的Rekard角色的初始化、对话、交互和任务触发等功能。   |
+| SagaScripts/npcs/Prt_f01/Paskel.cs   | 实现了基于地图的游戏NPC角色系统中的Paskel角色的初始化、对话、交互和任务触发等功能。   |
+| SagaScripts/npcs/Prt_f01/Seraphina.cs | 实现了基于地图的游戏NPC角色系统中的Seraphina角色的初始化、对话、交互和任务触发等功能。 |
+| SagaScripts/npcs/Prt_f01/Miu.cs      | 实现了基于地图的游戏NPC角色系统中的Miu角色的初始化、对话、交互和任务触发等功能。      |
+| SagaScripts/npcs/Prt_f01/Nikki.cs    | 实现了基于地图的游戏NPC角色系统中的Nikki角色的初始化、对话、交互和任务触发等功能。    |
+| SagaScripts/npcs/Prt_f01/Ditrahel.cs | 实现了基于地图的游戏NPC角色系统中的Ditrahel角色的初始化、对话、交互和任务触发等功能。 |
+| SagaScripts/npcs/Prt_f01/Binta.cs    | 实现了基于地图的游戏NPC角色系统中的Binta角色的初始化、对话、交互和任务触发等功能。    |
+| SagaScripts/npcs/Prt_f01/HolGran.cs | 实现了一个名为HolGran的NPC角色，具备初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f01/Zipu.cs | 实现了一个名为Zipu的NPC角色，具备初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f01/Irma.cs | 实现了一个名为Irma的NPC角色，具备初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f01/Egon.cs | 实现了一个名为Egon的NPC角色，具备初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f01/Vanda.cs | 实现了一个名为Vanda的NPC角色，具备初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f01/Nado.cs | 实现了一个名为Nado的NPC角色，具备初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f01/Mayer.cs | 实现了一个名为Mayer的NPC角色，具备初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f01/Dodd.cs | 实现了一个名为Dodd的NPC角色，具备初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f01/Emma.cs | 实现了一个名为Emma的NPC角色，具备初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f01/Volker.cs | 实现了一个名为Volker的NPC角色，具备初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f01/Anne.cs | 实现了一个名为Anne的NPC角色，具备初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f01/Ludwig.cs | 实现了一个名为Ludwig的NPC角色，具备初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/Prt_f01/Mailboxes/MailBox.cs | 实现了一个名为MailBox的邮筒类，用于处理玩家与邮筒的交互。 |
+| SagaScripts/npcs/Prt_f01/Mailboxes/KafraMailBoxes.cs | 实现了KafraMailBoxes类，用于定义多个邮件信箱，每个信箱有不同的功能和位置。 |
+| SagaScripts/npcs/Prt_f01/MapItems/MapItems.cs | 定义了游戏地图上的物品类，每个物品有不同的属性和功能。 |
+| SagaScripts/npcs/Prt_f01/QuestBoards/MissionBoard.cs | 定义了任务公告板类，用于管理任务的发布和接受。 |
+| SagaScripts/npcs/Prt_f01/Shops/Magnet.cs | 实现了游戏中一个特定NPC角色的初始化、对话、交互、任务触发和奖励等功能，以及管理邮筒、地图物品和任务公告板等辅助功能，增强了玩家与NPC的交互体验。 |
+| SagaScripts/npcs/Prt_f01/Shops/Mainhared.cs | 实现了游戏中一个特定商店NPC角色的初始化、对话、交互、任务触发和奖励等功能，以及管理商店商品的功能，增加了玩家购买和出售物品的体验。 |
+| SagaScripts/npcs/Prt_f01/Warpers/GaborKlein.cs | 实现了游戏中一个特定传送NPC角色的初始化、对话、交互功能，以及传送玩家到不同地图的功能，方便玩家在游戏世界中移动。 |
+| SagaScripts/npcs/Prt_f01/Warpers/Davemaul.cs | 实现了游戏中一个特定传送NPC角色的初始化、对话、交互功能，以及传送玩家到不同地图的功能，方便玩家在游戏世界中移动。 |
+| SagaScripts/npcs/Prt_f01/Warpers/JoaquinBaumann.cs | 实现了游戏中一个特定传送NPC角色的初始化、对话、交互功能，以及传送玩家到不同地图的功能，方便玩家在游戏世界中移动。 |
+| SagaScripts/npcs/Prt_f01/Warpers/WillhelmHowke.cs | 实现了游戏中一个特定传送NPC角色的初始化、对话、交互功能，以及传送玩家到不同地图的功能，方便玩家在游戏世界中移动。 |
+| SagaScripts/npcs/Prt_f01/Warpers/FredyFink.cs | 实现了游戏中一个特定传送NPC角色的初始化、对话、交互功能，以及传送玩家到不同地图的功能，方便玩家在游戏世界中移动。 |
+| SagaScripts/npcs/Prt_f01/Skillmaster/Heinrich.cs | 实现了游戏中一个特定技能大师NPC角色的初始化、对话、交互功能，以及技能学习和更新的功能，提供了玩家技能系统的支持。 |
+| SagaScripts/npcs/Prt_f01/Skillmaster/Adrian.cs | 实现了游戏中一个特定技能大师NPC角色的初始化、对话、交互功能，以及技能学习和更新的功能，提供了玩家技能系统的支持。 |
+| SagaScripts/npcs/Alf_f01_t/Eglon1.cs | 实现了游戏中一个特定NPC角色的初始化、对话、交互、任务触发和奖励等功能，以及管理邮筒、地图物品和任务公告板等辅助功能，增强了玩家与NPC的交互体验。 |
+| SagaScripts/npcs/Alf_f01_t/NetyrRid.cs | 实现了游戏中一个特定NPC角色的初始化、对话、交互、任务触发和奖励等功能，以及管理邮筒、地图物品和任务公告板等辅助功能，增强了玩家与NPC的交互体验。 |
+| SagaScripts/npcs/Alf_f01_t/Eglon7.cs | 实现了游戏中一个特定NPC角色的初始化、对话、交互、任务触发和奖励等功能，以及管理邮筒、地图物品和任务公告板等辅助功能，增强了玩家与NPC的交互体验。 |
+| SagaScripts/npcs/Alf_f01_t/LetteEir.cs | 实现了游戏中一个特定NPC角色的初始化、对话、交互、任务触发和奖励等功能，以及管理邮筒、地图物品和任务公告板等辅助功能，增强了玩家与NPC的交互体验。 |
+| SagaScripts/npcs/Alf_f01_t/MigoAlfred.cs | 实现了游戏中一个特定NPC角色的初始化、对话、交互、任务触发和奖励等功能，以及管理邮筒、地图物品和任务公告板等辅助功能，增强了玩家与NPC的交互体验。 |
+| SagaScripts/npcs/Alf_f01_t/WittMaxen.cs | 实现了游戏中一个特定NPC角色的初始化、对话、交互、任务触发和奖励等功能，以及管理邮筒、地图物品和任务公告板等辅助功能，增强了玩家与NPC的交互体验。 |
+| SagaScripts/npcs/Alf_f01_t/Eglon3.cs | 实现了游戏中一个特定NPC角色的初始化、对话、交互、任务触发和奖励等功能，以及管理邮筒、地图物品和任务公告板等辅助功能，增强了玩家与NPC的交互体验。 |
+| SagaScripts/npcs/Alf_f01_t/Hozent.cs               | 初始化Hozent NPC角色并设置对话和交互功能                                |
+| SagaScripts/npcs/Alf_f01_t/Siglet.cs               | 初始化Siglet NPC角色并设置对话和交互功能                                |
+| SagaScripts/npcs/Alf_f01_t/HoondMakkus.cs        | 初始化HoondMakkus NPC角色并设置对话和交互功能                           |
+| SagaScripts/npcs/Alf_f01_t/OphelIconium.cs       | 初始化OphelIconium NPC角色并设置对话和交互功能                          |
+| SagaScripts/npcs/Alf_f01_t/MessahGath.cs         | 初始化MessahGath NPC角色并设置对话和交互功能                             |
+| SagaScripts/npcs/Alf_f01_t/AstorEim.cs              | 初始化AstorEim NPC角色并设置商店、传送和技能大师等功能                  |
+| SagaScripts/npcs/Alf_f01_t/Eglon6.cs                  | 初始化Eglon6 NPC角色并设置对话和交互功能                                |
+| SagaScripts/npcs/Alf_f01_t/AnglachelFalchion.cs | 初始化AnglachelFalchion NPC角色并设置对话和交互功能                 |
+| SagaScripts/npcs/Alf_f01_t/ClairLyster.cs            | 初始化ClairLyster NPC角色并设置对话和交互功能                           |
+| SagaScripts/npcs/Alf_f01_t/TarosMaskald.cs       | 初始化TarosMaskald NPC角色并设置对话和交互功能                          |
+| SagaScripts/npcs/Alf_f01_t/Eglon8.cs                  | 初始化Eglon8 NPC角色并设置对话和交互功能                                |
+| SagaScripts/npcs/Alf_f01_t/HelgiPhilippus.cs      | 初始化HelgiPhilippus NPC角色并设置对话和交互功能                       |
+| SagaScripts/npcs/Alf_f01_t/Eglon5.cs                  | 初始化Eglon5 NPC角色并设置对话和交互功能                                |
+| SagaScripts/npcs/Alf_f01_t/Eglon2.cs                  | 初始化Eglon2 NPC角色并设置对话和交互功能                                |
+| SagaScripts/npcs/Alf_f01_t/Eglon4.cs                  | 初始化Eglon4 NPC角色并设置对话和交互功能                                |
+| SagaScripts/npcs/Alf_f01_t/Angelinne.cs               | 初始化Angelinne NPC角色并设置对话和交互功能                             |
+| SagaScripts/npcs/Alf_f01_t/MeilianLindi.cs                                                        | 实现NPC角色MeilianLindi的初始化、对话、交互、任务触发和奖励等功能 |
+| SagaScripts/npcs/Alf_f01_t/HarotSabirine.cs                                                        | 实现NPC角色HarotSabirine的初始化、对话、交互、任务触发和奖励等功能 |
+| SagaScripts/npcs/Alf_f01_t/GromwellBartus.cs                                                       | 实现NPC角色GromwellBartus的初始化、对话、交互、任务触发和奖励等功能 |
+| SagaScripts/npcs/Alf_f01_t/NokkbiKarl.cs                                                           | 实现NPC角色NokkbiKarl的初始化、对话、交互、任务触发和奖励等功能   |
+| SagaScripts/npcs/Alf_f01_t/RaidNifingr.cs                                                          | 实现NPC角色RaidNifingr的商店功能和交互                           |
+| SagaScripts/npcs/Alf_f01_t/HugoHelfried.cs                                                         | 实现NPC角色HugoHelfried的商店功能和交互                          |
+| SagaScripts/npcs/Alf_f01_t/EliasRasch.cs                                                           | 实现NPC角色EliasRasch的传送功能和交互                           |
+| SagaScripts/npcs/Alf_f01_t/NoahStauffer.cs                                                         | 实现NPC角色NoahStauffer的传送功能和交互                         |
+| SagaScripts/npcs/Alf_f01_t/RuisLainmeire.cs                                                        | 实现NPC角色RuisLainmeire的技能大师功能和交互                     |
+| SagaScripts/npcs/echo_f01/Dubaba.cs                                                               | 实现NPC角色Dubaba的初始化、对话、交互、任务触发和奖励等功能      |
+| SagaScripts/npcs/echo_f01/EmmentalCole.cs                                                         | 实现NPC角色EmmentalCole的初始化、对话、交互、任务触发和奖励等功能 |
+| SagaScripts/npcs/echo_f01/NannaEtan.cs                                                            | 实现NPC角色NannaEtan的初始化、对话、交互、任务触发和奖励等功能   |
+| SagaScripts/npcs/echo_f01/KareemAbdul.cs                                                          | 实现NPC角色KareemAbdul的初始化、对话、交互、任务触发和奖励等功能  |
+| SagaScripts/npcs/echo_f01/MysteriousCat.cs                                                        | 实现NPC角色MysteriousCat的初始化、对话、交互、任务触发和奖励等功能 |
+| SagaScripts/npcs/echo_f01/Pablo.cs                                                                | 实现NPC角色Pablo的初始化、对话、交互、任务触发和奖励等功能       |
+| SagaScripts/npcs/echo_f01/LatziYobb.cs                                                            | 实现NPC角色LatziYobb的初始化、对话、交互、任务触发和奖励等功能    |
+| SagaScripts/npcs/echo_f01/PritzLeodolf.cs | 初始化和管理NPC角色PritzLeodolf的功能 |
+| SagaScripts/npcs/echo_f01/Irpa.cs | 初始化和管理NPC角色Irpa的功能 |
+| SagaScripts/npcs/echo_f01/Roy.cs | 初始化和管理NPC角色Roy的功能 |
+| SagaScripts/npcs/echo_f01/LattiYobb.cs | 初始化和管理NPC角色LattiYobb的功能 |
+| SagaScripts/npcs/echo_f01/Yordi.cs | 初始化和管理NPC角色Yordi的功能 |
+| SagaScripts/npcs/echo_f01/VictorHajelm.cs | 初始化和管理NPC角色VictorHajelm的功能 |
+| SagaScripts/npcs/echo_f01/Konze.cs | 初始化和管理NPC角色Konze的功能 |
+| SagaScripts/npcs/echo_f01/Gogonyak.cs | 初始化和管理NPC角色Gogonyak的功能 |
+| SagaScripts/npcs/echo_f01/NegusTradjie.cs | 管理商店角色NegusTradji的功能 |
+| SagaScripts/npcs/echo_f01/MulderLouth.cs | 管理传送角色MulderLouth的功能 |
+| SagaScripts/npcs/echo_f01/IvanMoulton.cs | 管理传送角色IvanMoulton的功能 |
+| SagaScripts/npcs/echo_f01/EmileSkinner.cs | 初始化和管理NPC角色EmileSkinner的功能 |
+| SagaScripts/npcs/echo_f01/Ercert.cs | 初始化和管理技能大师NPC角色Ercert的功能 |
+| SagaScripts/npcs/Hod_f02/Mann.cs | 初始化和管理NPC角色Mann的功能 |
+| SagaScripts/npcs/Hod_f02/Sill.cs | 初始化和管理NPC角色Sill的功能 |
+| SagaScripts/npcs/Hod_f02/Teos.cs | 初始化和管理NPC角色Teos的功能 |
+| SagaScripts/npcs/Hod_f02/Donas.cs               | 定义游戏中的NPC Donas，实现初始化、对话和交互等功能             |
+| SagaScripts/npcs/Hod_f02/Dunstan.cs         | 定义游戏中的NPC Dunstan，实现初始化和按钮点击等功能             |
+| SagaScripts/npcs/Hod_f02/Mailboxes/KafraMailBoxes.cs | 定义游戏中的Kafra邮箱，包括初始化和存储邮件等功能                 |
+| SagaScripts/npcs/Hod_f02/MapItems/MapItems.cs          | 定义游戏中的地图物品，包括初始化和位置信息等功能                 |
+| SagaScripts/npcs/Hod_f02/QuestBoards/MissionBoard.cs | 定义游戏中的任务面板，包括任务初始化和按钮点击等功能             |
+| SagaScripts/npcs/Hod_f02/Warpers/KarleKohler.cs        | 定义游戏中的传送NPC KarleKohler，实现初始化和传送功能             |
+| SagaScripts/npcs/Hod_f02/Warpers/MartinJay.cs          | 定义游戏中的传送NPC MartinJay，实现初始化和传送功能               |
+| SagaScripts/npcs/Hod_f02/Warpers/XenoMiller.cs         | 定义游戏中的传送NPC XenoMiller，实现初始化和传送功能               |
+| SagaScripts/npcs/Hod_f02/Warpers/FrankBurbley.cs       | 定义游戏中的传送NPC FrankBurbley，实现初始化和传送功能             |
+| SagaScripts/npcs/Hod_f02/Skillmaster/Riam.cs          | 定义游戏中的技能大师NPC Riam，实现初始化和技能奖励功能             |
+| SagaScripts/npcs/Startzone/Echlo.cs        | 定义游戏开始地图的NPC Echlo，实现与玩家的对话功能                 |
+| SagaScripts/npcs/Startzone/Rein.cs         | 定义游戏开始地图的NPC Rein，实现初始化、任务和奖励等功能         |
+| SagaScripts/npcs/Startzone/Dein.cs          | 定义游戏开始地图的NPC Dein，实现初始化、对话和任务等功能         |
+| SagaScripts/npcs/Startzone/MapItems/MapItems.cs           | 定义游戏开始地图的地图物品，包括初始化和位置信息等功能               |
+| SagaScripts/npcs/Startzone/Warpers/RaulDietrich.cs     | 定义游戏开始地图的传送NPC RaulDietrich，实现初始化和传送功能       |
+| SagaScripts/npcs/Startzone/Warpers/TiboPascal.cs       | 定义游戏开始地图的传送NPC TiboPascal，实现初始化和传送功能           |
+| SagaScripts/npcs/cog_f03/Sandor.cs | 实现了NPC角色Sandor的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/cog_f03/Aili.cs | 实现了NPC角色Aili的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/cog_f03/Lia.cs | 实现了NPC角色Lia的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/cog_f03/Mark.cs | 实现了NPC角色Mark的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/cog_f03/Binta.cs | 实现了NPC角色Binta的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/cog_f03/KafraMailBoxes.cs | 管理商店、传送和技能大师等特定NPC角色的功能，增强了玩家与NPC的交互体验。 |
+| SagaScripts/npcs/cog_f03/MapItems.cs | 实现了在地图上放置多个物品的位置信息，增强了玩家与物品的交互体验。 |
+| SagaScripts/npcs/cog_f03/MissionBoard.cs | 实现了任务板的功能，提供了任务信息和交互功能。 |
+| SagaScripts/npcs/cog_f03/ChesterCook.cs | 实现了NPC角色ChesterCook的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/npcs/cog_f03/Gerad.cs | 实现了NPC角色Gerad的初始化、对话、交互、任务触发和奖励等功能。 |
+| SagaScripts/Properties/AssemblyInfo.cs | 设置程序集的一些信息，如名称、描述、公司、版权等。 |
+| SagaScripts/Scenario/Scenario.cs | 根据地图和角色变化执行不同的逻辑操作，增强了玩家与游戏环境的交互体验。 |
+| SagaScripts/SagaScripts_vs2008.csproj | 构建SagaScripts库项目的一个项目文件。 |
+| SagaScripts/SagaScripts.csproj | 构建SagaScripts库项目的一个项目文件。 |
