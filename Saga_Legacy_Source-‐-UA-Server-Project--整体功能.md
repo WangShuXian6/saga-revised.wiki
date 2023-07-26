@@ -2,6 +2,9 @@
 
 | 文件路径                                   | 功能                                                         |
 | ------------------------------------------ | ------------------------------------------------------------ |
+| Saga.sln                                                 | 整个Saga游戏的解决方案，包含了多个项目                        |
+| Saga_vs2008.sln                                          | 整个Saga游戏的解决方案，包含了多个项目                        |
+| SagaMONO.bat                                             | 用于编译和构建SagaLegacy项目的批处理脚本                      |
 | additionDB.xml | additionDB.xml文件用于存储数据              |
 | DB Editor/LoginConfig.cs                    | 定义和管理登录配置信息的类                                     |
 | DB Editor/WorldConfig.cs                    | 定义和管理世界服务器的配置信息的类                             |
@@ -912,3 +915,98 @@
 | SagaScripts/Scenario/Scenario.cs | 根据地图和角色变化执行不同的逻辑操作，增强了玩家与游戏环境的交互体验。 |
 | SagaScripts/SagaScripts_vs2008.csproj | 构建SagaScripts库项目的一个项目文件。 |
 | SagaScripts/SagaScripts.csproj | 构建SagaScripts库项目的一个项目文件。 |
+
+
+
+### xml
+| 文件名                                                   | 功能                                                         |
+| Saga_Legacy_Source/ConfigFiles/MapConfig.xml       | 存储地图配置信息的XML文件                             |
+| Saga_Legacy_Source/ConfigFiles/CharConfig.xml       | 存储角色配置信息的XML文件                            |
+| Saga_Legacy_Source/SagaLogin/bin/Debug/Db4objects.Db4o.xml | Db4o数据库配置文件                                      |
+| Saga_Legacy_Source/SagaLogin/bin/Debug/SagaDB.xml  | SagaDB程序集文档注释                                |
+| Saga_Legacy_Source/SagaLogin/bin/Debug/SagaLib.xml   | 程序集中Packet类的描述文档                            |
+| Saga_Legacy_Source/SagaLogin/bin/x86/Release/Db4objects.Db4o.xml | Db4o数据库配置文件（Release版本）               |
+| Saga_Legacy_Source/DB/portalDB.xml                               | 存储门户信息的XML文件                                  |
+| Saga_Legacy_Source/DB/itemDB.xml                                    | 存储物品信息的XML文件                                   |
+| Saga_Legacy_Source/DB/skillDB.xml                                   | 存储技能信息的XML文件                                   |
+| Saga_Legacy_Source/DB/weaponInfo.xml                             | 存储武器信息的XML文件                                  |
+| Saga_Legacy_Source/DB/MapInfo.xml                                | 存储地图信息的XML配置文件                             |
+| Saga_Legacy_Source/DB/MobDB.xml                                  | 存储怪物属性的XML文件                                   |
+| Saga_Legacy_Source/DB/exp.xml                                        | 存储角色经验值的XML文件                                |
+| Saga_Legacy_Source/DB/additionDB.xml                                | 存储附加属性信息的XML文件                             |
+| Saga_Legacy_Source/DB/spawntemplates.xml                       | 存储生成点模板信息的XML文件                           |
+| Saga_Legacy_Source/DB/spawns/cog_f03.xml                    | 特定地图中敌人生成点的XML文件                      |
+| DB/spawns/Hod_f00.xml                            | 定义Hod地图上角色的生成点和属性                           |
+| DB/spawns/echo_d01.xml                           | 定义特定区域生成对象的位置和属性                           |
+| DB/spawns/echo_f01.xml                           | 定义特定区域生成对象的位置和属性                           |
+| DB/spawns/Hod_f02.xml                            | 定义Hod地图2上怪物的生成点和属性                         |
+| DB/spawns/Prt_f01.xml                            | 定义Prt地图1上生成的角色和对象位置和属性                 |
+| DB/spawns/Hod_d02.xml                            | 定义Hod地图2上生成的怪物的位置和属性                     |
+| DB/spawns/Prt_f03.xml                            | 定义Prt地图3上生成的怪物的位置和属性                     |
+| DB/spawns/Alf_f02.xml                            | 定义Alf地图2上生成的怪物的位置和属性                     |
+| DB/spawns/cog_d01.xml                            | 定义在cog地图上怪物的生成点和属性                         |
+| DB/spawns/Hod_d01.xml                            | 定义Hod地图上怪物的生成点和属性                           |
+| DB/spawns/Prt_d01.xml                            | 定义Prt地图上怪物的生成点和属性                           |
+| DB/spawns/rag2startzone_01.xml                   | 定义在startzone地图上怪物的生成点和属性                   |
+| DB/spawns/Alf_d01.xml                            | 定义Alf地图上生成的怪物的位置和属性                       |
+| DB/spawns/Prt_f04.xml                            | 定义Prt地图4上生成的怪物的位置和属性                       |
+| DB/spawns/Alf_f03.xml                            | 定义Alf地图3上生成的怪物的位置和属性                       |
+| DB/spawns/Prt_f02.xml                            | 定义Prt地图2上生成的怪物的位置和属性                       |
+| DB/spawns/Hod_d03.xml | 定义Hod_d03地图中敌人的生成点、位置和属性 |
+| DB/spawns/cog_f02.xml | 定义cog_f02地图中角色的生成点、位置和属性 |
+| Diagrams/bin/Release/Db4objects.Db4o.xml | Db4objects.Db4o程序集的文档注释 |
+| Diagrams/bin/Release/SagaLogin.xml | SagaLogin项目的代码成员和注释 |
+| Diagrams/bin/Release/SagaDB.xml | SagaDB项目中关于数据库操作的成员和注释 |
+| Diagrams/bin/Release/SagaLib.xml | SagaLib程序集中一些类、方法和属性的描述和注释 |
+| Diagrams/bin/Debug/Db4objects.Db4o.xml | Db4objects.Db4o程序集的文档注释 |
+| Diagrams/bin/Debug/SagaLogin.xml | SagaLogin项目的代码成员和注释 |
+| Diagrams/bin/Debug/SagaDB.xml | SagaDB项目中关于数据库操作的成员和注释 |
+| Diagrams/bin/Debug/SagaLib.xml | SagaLib程序集中一些类、方法和属性的描述和注释 |
+| Diagrams/bin/x86/Release/Db4objects.Db4o.xml | Db4objects.Db4o程序集的文档注释 |
+| DB4OServer/Db4objects.Db4o.Tools.xml | Db4objects.Db4o.Tools程序集的文档 |
+| DB4OServer/Db4objects.Db4o.xml | Db4objects.Db4o程序集的文档 |
+| SagaGateWay/bin/Release/SagaLib.xml | SagaGateWay程序集中一些类、方法和属性的描述和注释 |
+| SagaGateWay/bin/Debug/SagaLib.xml | SagaGateWay程序集中一些类、方法和属性的描述和注释 |
+| SagaDB/Db4objects.Db4o.Tools.xml | Db4objects.Db4o.Tools程序集的文档 |
+| SagaDB/Db4objects.Db4o.xml | 定义Saga Legacy游戏中各地图上角色、怪物和对象的生成点、位置和属性的数据库映射文件。 |
+| SagaDB/bin/Debug/Db4objects.Db4o.xml | 同上，但位于Debug目录中。 |
+| SagaDB/bin/Debug/SagaLib.xml | 描述SagaLib命名空间下的类和方法的XML文档。 |
+| SagaDB/bin/x86/Release/Db4objects.Db4o.xml | 同上，但位于Release目录中。 |
+| SQL Files/MySQL/Update-sagamap-294.sql | 在MySQL数据库的"char"表中更新列定义，包括属性和默认值修改。 |
+| SQL Files/MySQL/Update-sagamap-425.sql | 创建或更新MySQL数据库中的"quest"表，添加或修改列定义。 |
+| SQL Files/MySQL/sagalogin.sql | 创建MySQL数据库中的"login"表，用于用户登录认证。 |
+| SQL Files/MySQL/Update-sagamap-548.sql | 创建或更新MySQL数据库中的"storage"表，包括增加或修改列定义。 |
+| SQL Files/MySQL/Update-sagamap-527.sql | 修改MySQL数据库中"inventory"表的列定义。 |
+| SQL Files/MySQL/Update-sagamap-427.sql | 向MySQL数据库的"quest"表添加新的列，并定义其数据类型和约束条件。 |
+| SQL Files/MySQL/Update-sagamap-438.sql | 修改MySQL数据库中的表定义，包括"skills"表和"char"表。 |
+| SQL Files/MySQL/Update-sagalogin-513.sql | 修改MySQL数据库中的"login"表，添加一个新的列。 |
+| SQL Files/MySQL/Update-sagamap-536.sql | 修改MySQL数据库中的表定义，包括"char"表和"MapInfo"表。 |
+| SQL Files/MySQL/Update-sagamap-388..sql | 修改MySQL数据库中的"char"表，添加新的列。 |
+| SQL Files/MySQL/Update-sagalogin-616.sql | 定义MySQL数据库中的存储过程和修改"login"表的索引。 |
+| SQL Files/MySQL/Update-sagamap-467.sql | 更新MySQL数据库的"joblevel"表，添加新的列。 |
+| SQL Files/MySQL/sagamap.sql                           | 创建Saga Legacy游戏的数据库，并定义其结构。                           |
+| SQL Files/MySQL/Update-sagamap-699.sql                | 在database表中添加新的列。                      |
+| SQL Files/MySQL/Update-sagamap-317.sql                | 在shortcuts表中添加新的列以扩展功能。                                |
+| SQL Files/MySQL/Update-sagamap-612.sql           | 更新market表的结构，添加新的列。              |
+| SQL Files/MySQL/Update-sagamap-585.sql                | 更新mail表的结构，添加新的列。                       |
+| SQL Files/MySQL/Update-sagamap-513.sql           | 在char表中添加新的列来扩展功能。                   |
+| SQL Files/MySQL/Update-sagamap-473.sql                | 在weapon表中添加新的列以增强功能。                     |
+| SQL Files/MySQL/Update-sagamap-332.sql           | 在skills表中添加新的列以增加功能。                       |
+| SQL Files/MySQL/Update-sagamap-296.sql                | 更新weapon表的结构以满足项目需求。                    |
+| SQL Files/MySQL/Update-sagamap-616.sql           | 在market表、char表和inventory表上添加索引以改进检索性能。 |
+| SQL Files/MySQL/Update-sagamap-521.sql           | 在quest表中添加新的列以增强功能。                    |
+| SQL Files/MSSQL/saga.sql                              | 创建和删除Saga Legacy游戏中的数据库表。               |
+| DB Editor/DB Editor_vs2008.csproj        | 用于创建和管理数据库的编辑器项目。                         |
+| DB Editor/DB Editor.csproj                      | 用于创建和管理数据库的编辑器项目。                          |
+| SagaLogin/SagaLogin.csproj                 | 用于管理Saga Legacy游戏中的登录功能的项目。           |
+| SagaLogin/SagaLogin_vs2008.csproj     | 用于管理Saga Legacy游戏中的登录功能的项目。           |
+| Diagrams/Diagrams_vs2008.csproj                                   | Saga游戏中的图表功能项目配置文件                               |
+| Diagrams/Diagrams.csproj                                          | Saga游戏中的图表功能项目配置文件                               |
+| DB4OServer/DB4OServer_vs2008.csproj                                 | Saga游戏中的DB4OServer应用程序配置文件                         |
+| DB4OServer/DB4OServer.csproj                                        | Saga游戏中的DB4OServer应用程序配置文件                         |
+| SagaGateWay/SagaGateWay_vs2008.csproj                                | Saga游戏中的网关应用程序配置文件                               |
+| SagaGateWay/SagaGateWay.csproj                                       | Saga游戏中的网关应用程序配置文件                               |
+| SagaDB/SagaDB_vs2008.csproj                                     | Saga游戏中的数据库应用程序配置文件                             |
+| SagaDB/SagaDB.csproj                                            | Saga游戏中的数据库应用程序配置文件                             |
+| SagaLib/SagaLib.csproj                                           | Saga游戏中的库项目配置文件                                    |
+| SagaLib/SagaLib_vs2008.csproj                                    | Saga游戏中的库项目配置文件                                    |
