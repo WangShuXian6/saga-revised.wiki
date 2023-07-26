@@ -2234,3 +2234,77 @@
 | `Shared/Saga.Shared/Clients/Client.cs` | 定义了一个基本的客户端类，用于处理连接和数据传输。 |
 | `Shared/Saga.Shared/Clients/EncryptedClient.cs` | 定义了一个加密客户端类，用于处理加密连接和数据传输。 |
 | `Shared/Saga.Shared/Encoding/Encoding.cs` | 提供了一些方法用于解析编码的字节数组。 |
+
+
+
+
+### Tools
+
+
+| 文件路径 | 功能描述 |
+| ------- | ------- |
+| Tools/Build.Documentation.proj                    | 构建项目文档                                                  |
+| Tools/Saga.Tools.Tasks/test.xml | 存储客户端请求数据包信息的XML文件 |
+| Tools/Pre-compiled/MSBuild.Community.Tasks.xml | MSBuild.Community.Tasks库的预编译文件 |
+| Tools/Saga.Tools.DBInstaller/Saga.Tools.DBInstaller.csproj | 数据库安装程序的C#项目文件 |
+| Tools/Saga.Tools.QuestIndexer/Saga.Tools.QuestIndexer.csproj | 任务索引工具的C#项目文件 |
+| Tools/Saga.Tools.QuestExtractor/Saga.Tools.QuestExtractor.csproj | 任务提取工具的C#项目文件 |
+| Tools/Saga.Tools.TableRestruction/Saga.Tools.TableRestruction.csproj | 表重构工具的C#项目文件 |
+| Tools/Saga.Tools.Tasks/Saga.Tools.Tasks.csproj | 任务工具的C#项目文件 |
+| Tools/Saga.Tools.DBEquipement/Saga.Tools.DBEquipement.csproj | 数据库装备工具的C#项目文件 |
+| Tools/Saga.Tools.sln | 包含多个项目的Visual Studio解决方案文件 |
+| Tools/Saga.Tools.DBInstaller/Installation.lua | 数据库安装脚本 |
+| Tools/Saga.Tools.DBInstaller/bin/Debug/Installation.lua | 数据库安装脚本的调试版本 |
+| Tools/Saga.Tools.DBEquipement/Form2.resx | 程序界面中的一个资源文件 |
+| Tools/Saga.Tools.DBEquipement/Form5.resx | 程序界面中的一个资源文件 |
+| Tools/Saga.Tools.DBEquipement/Form3.resx | 程序界面中的一个资源文件 |
+| Tools/Saga.Tools.DBEquipement/Form4.resx | 程序界面中的一个资源文件 |
+| Tools/Saga.Tools.DBEquipement/Form1.resx | 程序界面中的一个资源文件 |
+| Tools/Saga.Tools.DBEquipement/Properties/Resources.resx                                      | 存储和管理程序中使用的各种资源，如字符串、颜色、图片等         |
+| Tools/Saga.Documentation/techdoc.commandline.map.xhtml                       | 描述SAGA Map服务器的命令行接口的文档                           |
+| Tools/Saga.Documentation/techdoc.warper.xhtml                                | 用于配置NPC功能'WarperConversation'的NPC的warp位置              |
+| Tools/Saga.Documentation/eula.xhtml                                          | 包含软件许可协议，规定了使用Saga软件的条款和条件                |
+| Tools/Saga.Documentation/techdoc.shop.xhtml                                  | 描述NPC商店对话的文件格式和使用方法                             |
+| Tools/Saga.Documentation/toc.techdoc.xhtml                                   | 列出了技术文档中的主要内容和文件路径                             |
+| Tools/Saga.Documentation/techdoc.guides.xhtml                                | 提供了有关特定功能的技术文档，包括创建NPC、配置warper和商店等功能 |
+| Tools/Saga.Documentation/techdoc.scripting.squests.xhtml                     | 描述了Lua脚本函数用于任务系统的使用和示例                       |
+| Tools/Saga.Documentation/techdoc.guide_to_create_a_npc.xhtml                 | 介绍如何创建一个自定义NPC和相关的NPC函数                         |
+| Tools/Saga.Documentation/Introduction.xhtml                                 | 简要介绍Saga项目以及其在Ragnarok Online 2服务器项目中的应用       |
+| Tools/Saga.Documentation/techdoc.commandline.auth.xhtml                      | 描述命令行身份验证服务器的命令行接口的文档                       |
+| Tools/Saga.Documentation/techdoc.skill.xhtml                                 | 技能系统的参考文档，包含技能矩阵和相关计算函数                  |
+| Tools/Saga.Documentation/techdoc.gmcommands.xhtml                            | 游戏管理指令的参考文档                                         |
+| Tools/Saga.Documentation/Features.xhtml                                      | 描述游戏工具的功能特点                                         |
+| Tools/Saga.Documentation/techdoc.scripting.quests.xhtml                      | 记录了任务相关的函数和示例代码                                 |
+| Tools/Saga.Documentation/techdoc.loot.xhtml                                  | 描述游戏中的战利品收集，包含战利品项和drop率                        |
+| Tools/Saga.Documentation/techdoc.guide.quest.xhtml                        | 任务脚本技术指南文档                                         |
+| Tools/Saga.Documentation/Todo.xhtml                                      | 记录待办任务列表的文档                                       |
+| Tools/Saga.Documentation/Npc scripting.xhtml                            | NPC脚本文档                                                  |
+| Tools/Saga.Documentation/Changelog.xhtml                               | 记录文件更改历史的文档                                        |
+| Tools/Saga.Documentation/techdoc.bookstore.xhtml                       | 书店文件格式和配置文档                                        |
+| Tools/Saga.Documentation/techdoc.trader.xhtml                           | 交易者配置信息文档                                            |
+| Tools/Saga.Tools.Tasks/Debug.proj                                     | Saga.Tools.Tasks项目的Debug版本构建项目                        |
+| Tools/Saga.Tools.Tasks/bin/Debug/Debug.proj                       | Debug版本构建项目                                              |
+| Tools/Saga.Tools.DBInstaller/Saga.Tools.DBInstaller/Program.cs   | Saga.Tools.DBInstaller项目的源代码文件                         |
+| Tools/Saga.Tools.DBInstaller/Properties/AssemblyInfo.cs | Saga.Tools.DBInstaller项目的程序集属性文件                       |
+| Tools/Saga.Tools.QuestIndexer/Program.cs      | Saga.Tools.QuestIndexer工具程序，用于任务索引                  |
+| Tools/Saga.Tools.QuestIndexer/Properties/AssemblyInfo.cs  | Saga.Tools.QuestIndexer项目的程序集属性文件                    |
+| Tools/Saga.Tools.QuestExtractor/Program.cs   | Saga.Tools.QuestExtractor工具程序，用于任务信息提取             |
+| Tools/Saga.Tools.QuestExtractor/Properties/AssemblyInfo.cs | Saga.Tools.QuestExtractor项目的程序集属性文件                  |
+| Tools/Saga.Tools.TableRestruction/Program.cs | 表重构工具程序                                                |
+| --- | --- |
+| Tools/Saga.Tools.TableRestruction/Properties/AssemblyInfo.cs | 定义程序集的标题、描述、版本等属性信息 |
+| Tools/Saga.Tools.Tasks/PacketDocumentation.cs | 生成数据包文档的任务 |
+| Tools/Saga.Tools.Tasks/Form5.Designer.cs | 窗体设计文件，包含生成数据包文档的界面 |
+| Tools/Saga.Tools.DBEquipement/Form1.Designer.cs | 窗体设计文件，用于任务管理和NPC功能配置 |
+| Tools/Saga.Tools.DBEquipement/Form3.Designer.cs | 窗体设计文件，用于商店设计和资源管理 |
+| Tools/Saga.Tools.DBEquipement/Form3.cs | 窗体类文件，实现商店设计和资源管理的相关功能 |
+| Tools/Saga.Tools.DBEquipement/Form2.Designer.cs | 窗体设计文件，用于任务管理和NPC功能配置 |
+| Tools/Saga.Tools.DBEquipement/Form2.cs | 窗体类文件，实现任务管理和NPC功能配置的相关功能 |
+| Tools/Saga.Tools.DBEquipement/Form4.Designer.cs | 窗体设计文件，用于数据库操作 |
+| Tools/Saga.Tools.DBEquipement/Form5.cs | 窗体类文件，实现生成数据包文档的相关功能 |
+| Tools/Saga.Tools.DBEquipement/Form1.cs | 窗体类文件，实现任务管理和NPC功能配置的相关功能 |
+| Tools/Saga.Tools.DBEquipement/Form4.cs | 窗体类文件，实现数据库操作的相关功能 |
+| Tools/Saga.Tools.DBEquipement/Program.cs | 包含主要的程序入口点 |
+| Tools/Saga.Tools.DBEquipement/Properties/AssemblyInfo.cs | 定义程序集的属性，如版本和版权信息 |
+| Tools/Saga.Tools.DBEquipement/Properties/Resources.Designer.cs | 强类型资源类，用于访问本地化资源 |
+| Tools/Saga.Tools.DBEquipement/Properties/Settings.Designer.cs               | 存储应用程序的设置信息                     |
