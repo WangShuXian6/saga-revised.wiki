@@ -863,16 +863,16 @@
 | SagaMap/Skills/SkillTypes/Novice/WhiteShortSwordMastery.cs | 处理和管理初心者角色的白色短剑技能 |
 | SagaMap/Skills/SkillTypes/Novice/Tension.cs | 处理和管理初心者角色的紧张技能 |
 | --士兵- | --- |
-| SagaMap/Skills/SkillTypes/Recruit/PiercingShot.cs | 处理和管理招募角色的穿刺射击技能 |
-| SagaMap/Skills/SkillTypes/Recruit/StrongMind.cs | 处理和管理招募角色的坚强心智技能 |
-| SagaMap/Skills/SkillTypes/Recruit/PredatorFocus.cs | 处理和管理招募角色的猎杀专注技能 |
-| SagaMap/Skills/SkillTypes/Recruit/CloseOrderDrill.cs | 处理和管理招募角色的集结演练技能 |
-| SagaMap/Skills/SkillTypes/Recruit/Tracking.cs | 处理和管理招募角色的追踪技能 |
-| SagaMap/Skills/SkillTypes/Recruit/Designation.cs | 处理和管理招募角色的指派技能 |
-| SagaMap/Skills/SkillTypes/Recruit/BayonetStance.cs | 处理和管理招募角色的刺刀姿态技能 |
-| SagaMap/Skills/SkillTypes/Recruit/FreezingShot.cs | 处理和管理招募角色的冰冻射击技能 |
-| SagaMap/Skills/SkillTypes/Recruit/Disarm.cs | 处理和管理招募角色的解除武装技能 |
-| SagaMap/Skills/SkillTypes/Recruit/LuringShot.cs | 处理和管理招募角色的诱导射击技能 |
+| SagaMap/Skills/SkillTypes/Recruit/PiercingShot.cs | 处理和管理士兵的穿刺射击技能 |
+| SagaMap/Skills/SkillTypes/Recruit/StrongMind.cs | 处理和管理士兵的坚强心智技能 |
+| SagaMap/Skills/SkillTypes/Recruit/PredatorFocus.cs | 处理和管理士兵的猎杀专注技能 |
+| SagaMap/Skills/SkillTypes/Recruit/CloseOrderDrill.cs | 处理和管理士兵的集结演练技能 |
+| SagaMap/Skills/SkillTypes/Recruit/Tracking.cs | 处理和管理士兵的追踪技能 |
+| SagaMap/Skills/SkillTypes/Recruit/Designation.cs | 处理和管理士兵的指派技能 |
+| SagaMap/Skills/SkillTypes/Recruit/BayonetStance.cs | 处理和管理士兵的刺刀姿态技能 |
+| SagaMap/Skills/SkillTypes/Recruit/FreezingShot.cs | 处理和管理士兵的冰冻射击技能 |
+| SagaMap/Skills/SkillTypes/Recruit/Disarm.cs | 处理和管理士兵的解除武装技能 |
+| SagaMap/Skills/SkillTypes/Recruit/LuringShot.cs | 处理和管理士兵的诱导射击技能 |
 | SagaMap/Skills/SkillTypes/Recruit/RotatingFireShot.cs                               | 处理旋转射击技能的效果                                                                                 |
 | SagaMap/Skills/SkillTypes/Recruit/FocusShot.cs                                      | 处理专注射击技能的效果                                                                                 |
 | SagaMap/Skills/SkillTypes/Recruit/DampRifleMastery.cs                               | 处理阻尼步枪精通技能的效果                                                                              |
@@ -938,12 +938,6 @@
 | SagaMap/ActorEventHandlers/NPC_EventHandler.cs            | 处理和管理NPC角色事件                         |
 | SagaMap/Quest/QuestsManager.cs                            | 管理游戏中的任务                              |
 | SagaMap/PC/PC.cs                                         | 处理和管理玩家角色相关的逻辑                  |
-
-
-
-
-
-
 
 
 ### xml
