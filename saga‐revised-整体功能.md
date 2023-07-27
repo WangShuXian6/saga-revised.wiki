@@ -1,4 +1,17 @@
 
+### 项目依赖关系：
+
+1. `Saga.Shared.NetworkCore` 和 `Saga.Shared.Definitions` 没有依赖其他项目。
+2. `Saga.Authentication` 依赖 `Saga.Shared.Definitions` 和 `Saga.Shared.NetworkCore`。
+3. `Saga.Gateway` 依赖 `Saga.Shared.Definitions` 和 `Saga.Shared.NetworkCore`。
+4. `Saga.Authentication.Data.Mysql` 和 `Saga.Map.Data.LuaQuest` 没有依赖其他项目。
+5. `Saga.Map.Plugins` 和 `Saga.Map.Data.Mysql` 没有依赖其他项目。
+6. `Saga.Map` 依赖 `Saga.Shared.Definitions` 和 `Saga.Shared.NetworkCore`。
+7. `Saga.Tools.QuestIndexer`、`Saga.Tools.Tasks`、`Saga.Tools.TableRestruction`、`Saga.Tools.QuestExtractor`、`Saga.Tools.DBInstaller` 和 `Saga.Tools.DBEquipement` 没有依赖其他项目。
+8. `Saga.Scripting` 依赖 `Saga.Map` 和 `Saga.Shared.Definitions`。
+
+>这些依赖关系说明了各个项目之间的关系。要构建一个项目，你需要首先构建它所依赖的所有项目。例如，如果你想构建 `Saga.Authentication`，你需要首先构建 `Saga.Shared.Definitions` 和 `Saga.Shared.NetworkCore`。
+
 ### root
 
 | 文件路径 | 功能描述 |
